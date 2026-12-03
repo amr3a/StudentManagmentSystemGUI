@@ -58,5 +58,14 @@ namespace SimpleStudentManagementSystemScreen
             NewStudent.AddNew();
             this.Close();
         }
+
+        private void cmbNewGender_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            if(ofdBrowseStudentImage.FileName == "")
+            {
+                GetDefaultImage();
+            }
+            
+        }
     }
 }

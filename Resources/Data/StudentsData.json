@@ -12,5 +12,19 @@
     "_EnrollmentDate": "2022-09-03T00:00:00",
     "_Status": "Active",
     "_PhotoLocation": "E:\\Users\\amr7a\\Desktop\\My Files\\photo.jpg"
+  },
+  {
+    "_ID": "ST-0002",
+    "_Name": "Hend Mohammed Thabit Ali",
+    "_Brithdate": "2001-11-25T00:00:00",
+    "_Gender": "Female",
+    "_Email": "hendmohammed@gmail.com",
+    "_PhoneNumber": "+967730231123",
+    "_Address": "Taiz - Softeel",
+    "_Department": "Business Administration",
+    "_AcademicLevel": "Postgraduated",
+    "_EnrollmentDate": "2022-09-03T00:00:00",
+    "_Status": "Graduated",
+    "_PhotoLocation": "E:\\Users\\amr7a\\Desktop\\ProgrammingAdviceCourse\\Course14\\SimpleStudentManagementSystemScreen\\Resources\\Images\\FemaleStudent.jpg"
   }
 ]

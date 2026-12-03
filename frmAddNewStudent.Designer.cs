@@ -30,8 +30,54 @@
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmAddNewStudent));
             this.pnlFooter = new System.Windows.Forms.Panel();
+            this.btnCancel = new System.Windows.Forms.Button();
+            this.btnSave = new System.Windows.Forms.Button();
             this.pnlLeftContainer = new System.Windows.Forms.Panel();
-            this.pnlRightContainer = new System.Windows.Forms.Panel();
+            this.panel37 = new System.Windows.Forms.Panel();
+            this.panel38 = new System.Windows.Forms.Panel();
+            this.cmbNewStatus = new System.Windows.Forms.ComboBox();
+            this.panel39 = new System.Windows.Forms.Panel();
+            this.lblNewStatus = new System.Windows.Forms.Label();
+            this.panel34 = new System.Windows.Forms.Panel();
+            this.panel35 = new System.Windows.Forms.Panel();
+            this.dtpNewEnrollmentDate = new System.Windows.Forms.DateTimePicker();
+            this.panel36 = new System.Windows.Forms.Panel();
+            this.lblNewEnrollmentDate = new System.Windows.Forms.Label();
+            this.panel31 = new System.Windows.Forms.Panel();
+            this.panel32 = new System.Windows.Forms.Panel();
+            this.cmbNewAdemicLevel = new System.Windows.Forms.ComboBox();
+            this.panel33 = new System.Windows.Forms.Panel();
+            this.lblNewAcdemicLevel = new System.Windows.Forms.Label();
+            this.panel28 = new System.Windows.Forms.Panel();
+            this.panel29 = new System.Windows.Forms.Panel();
+            this.cmbNewDepartments = new System.Windows.Forms.ComboBox();
+            this.panel30 = new System.Windows.Forms.Panel();
+            this.lblNewDepartment = new System.Windows.Forms.Label();
+            this.panel25 = new System.Windows.Forms.Panel();
+            this.panel26 = new System.Windows.Forms.Panel();
+            this.txtNewAddress = new System.Windows.Forms.TextBox();
+            this.panel27 = new System.Windows.Forms.Panel();
+            this.lblNewAddress = new System.Windows.Forms.Label();
+            this.panel22 = new System.Windows.Forms.Panel();
+            this.panel23 = new System.Windows.Forms.Panel();
+            this.txtNewPhoneNumber = new System.Windows.Forms.TextBox();
+            this.panel24 = new System.Windows.Forms.Panel();
+            this.lblNewPhoneNumber = new System.Windows.Forms.Label();
+            this.panel19 = new System.Windows.Forms.Panel();
+            this.panel20 = new System.Windows.Forms.Panel();
+            this.txtNewEmail = new System.Windows.Forms.TextBox();
+            this.panel21 = new System.Windows.Forms.Panel();
+            this.lblNewEmail = new System.Windows.Forms.Label();
+            this.panel16 = new System.Windows.Forms.Panel();
+            this.panel17 = new System.Windows.Forms.Panel();
+            this.cmbNewGender = new System.Windows.Forms.ComboBox();
+            this.panel18 = new System.Windows.Forms.Panel();
+            this.lblGender = new System.Windows.Forms.Label();
+            this.panel13 = new System.Windows.Forms.Panel();
+            this.panel14 = new System.Windows.Forms.Panel();
+            this.dtpNewBrithdate = new System.Windows.Forms.DateTimePicker();
+            this.panel15 = new System.Windows.Forms.Panel();
+            this.lblNewBrithdate = new System.Windows.Forms.Label();
             this.panel10 = new System.Windows.Forms.Panel();
             this.panel11 = new System.Windows.Forms.Panel();
             this.txtNewFourthName = new System.Windows.Forms.TextBox();
@@ -52,61 +98,41 @@
             this.txtNewFirstName = new System.Windows.Forms.TextBox();
             this.panel3 = new System.Windows.Forms.Panel();
             this.lblFirstName = new System.Windows.Forms.Label();
-            this.panel13 = new System.Windows.Forms.Panel();
-            this.panel14 = new System.Windows.Forms.Panel();
-            this.panel15 = new System.Windows.Forms.Panel();
-            this.lblNewBrithdate = new System.Windows.Forms.Label();
-            this.panel16 = new System.Windows.Forms.Panel();
-            this.panel17 = new System.Windows.Forms.Panel();
-            this.panel18 = new System.Windows.Forms.Panel();
-            this.lblGender = new System.Windows.Forms.Label();
-            this.panel19 = new System.Windows.Forms.Panel();
-            this.panel20 = new System.Windows.Forms.Panel();
-            this.txtNewEmail = new System.Windows.Forms.TextBox();
-            this.panel21 = new System.Windows.Forms.Panel();
-            this.lblNewEmail = new System.Windows.Forms.Label();
-            this.panel22 = new System.Windows.Forms.Panel();
-            this.panel23 = new System.Windows.Forms.Panel();
-            this.txtNewPhoneNumber = new System.Windows.Forms.TextBox();
-            this.panel24 = new System.Windows.Forms.Panel();
-            this.lblNewPhoneNumber = new System.Windows.Forms.Label();
-            this.panel25 = new System.Windows.Forms.Panel();
-            this.panel26 = new System.Windows.Forms.Panel();
-            this.txtNewAddress = new System.Windows.Forms.TextBox();
-            this.panel27 = new System.Windows.Forms.Panel();
-            this.lblNewAddress = new System.Windows.Forms.Label();
-            this.panel28 = new System.Windows.Forms.Panel();
-            this.panel29 = new System.Windows.Forms.Panel();
-            this.panel30 = new System.Windows.Forms.Panel();
-            this.lblNewDepartment = new System.Windows.Forms.Label();
-            this.panel31 = new System.Windows.Forms.Panel();
-            this.panel32 = new System.Windows.Forms.Panel();
-            this.panel33 = new System.Windows.Forms.Panel();
-            this.lblNewAcdemicLevel = new System.Windows.Forms.Label();
-            this.panel34 = new System.Windows.Forms.Panel();
-            this.panel35 = new System.Windows.Forms.Panel();
-            this.panel36 = new System.Windows.Forms.Panel();
-            this.lblNewEnrollmentDate = new System.Windows.Forms.Label();
-            this.panel37 = new System.Windows.Forms.Panel();
-            this.panel38 = new System.Windows.Forms.Panel();
-            this.panel39 = new System.Windows.Forms.Panel();
-            this.lblNewStatus = new System.Windows.Forms.Label();
-            this.dtpNewBrithdate = new System.Windows.Forms.DateTimePicker();
-            this.dtpNewEnrollmentDate = new System.Windows.Forms.DateTimePicker();
-            this.cmbNewDepartments = new System.Windows.Forms.ComboBox();
-            this.cmbNewStatus = new System.Windows.Forms.ComboBox();
-            this.cmbNewGender = new System.Windows.Forms.ComboBox();
-            this.cmbNewAdemicLevel = new System.Windows.Forms.ComboBox();
-            this.btnSave = new System.Windows.Forms.Button();
-            this.btnCancel = new System.Windows.Forms.Button();
+            this.pnlRightContainer = new System.Windows.Forms.Panel();
             this.gbStudentPhoto = new System.Windows.Forms.GroupBox();
-            this.pbNewImage = new System.Windows.Forms.PictureBox();
-            this.btnBrowse = new System.Windows.Forms.Button();
             this.btnRemove = new System.Windows.Forms.Button();
+            this.btnBrowse = new System.Windows.Forms.Button();
+            this.pbNewImage = new System.Windows.Forms.PictureBox();
             this.ofdBrowseStudentImage = new System.Windows.Forms.OpenFileDialog();
             this.pnlFooter.SuspendLayout();
             this.pnlLeftContainer.SuspendLayout();
-            this.pnlRightContainer.SuspendLayout();
+            this.panel37.SuspendLayout();
+            this.panel38.SuspendLayout();
+            this.panel39.SuspendLayout();
+            this.panel34.SuspendLayout();
+            this.panel35.SuspendLayout();
+            this.panel36.SuspendLayout();
+            this.panel31.SuspendLayout();
+            this.panel32.SuspendLayout();
+            this.panel33.SuspendLayout();
+            this.panel28.SuspendLayout();
+            this.panel29.SuspendLayout();
+            this.panel30.SuspendLayout();
+            this.panel25.SuspendLayout();
+            this.panel26.SuspendLayout();
+            this.panel27.SuspendLayout();
+            this.panel22.SuspendLayout();
+            this.panel23.SuspendLayout();
+            this.panel24.SuspendLayout();
+            this.panel19.SuspendLayout();
+            this.panel20.SuspendLayout();
+            this.panel21.SuspendLayout();
+            this.panel16.SuspendLayout();
+            this.panel17.SuspendLayout();
+            this.panel18.SuspendLayout();
+            this.panel13.SuspendLayout();
+            this.panel14.SuspendLayout();
+            this.panel15.SuspendLayout();
             this.panel10.SuspendLayout();
             this.panel11.SuspendLayout();
             this.panel12.SuspendLayout();
@@ -119,33 +145,7 @@
             this.panel1.SuspendLayout();
             this.panel2.SuspendLayout();
             this.panel3.SuspendLayout();
-            this.panel13.SuspendLayout();
-            this.panel14.SuspendLayout();
-            this.panel15.SuspendLayout();
-            this.panel16.SuspendLayout();
-            this.panel17.SuspendLayout();
-            this.panel18.SuspendLayout();
-            this.panel19.SuspendLayout();
-            this.panel20.SuspendLayout();
-            this.panel21.SuspendLayout();
-            this.panel22.SuspendLayout();
-            this.panel23.SuspendLayout();
-            this.panel24.SuspendLayout();
-            this.panel25.SuspendLayout();
-            this.panel26.SuspendLayout();
-            this.panel27.SuspendLayout();
-            this.panel28.SuspendLayout();
-            this.panel29.SuspendLayout();
-            this.panel30.SuspendLayout();
-            this.panel31.SuspendLayout();
-            this.panel32.SuspendLayout();
-            this.panel33.SuspendLayout();
-            this.panel34.SuspendLayout();
-            this.panel35.SuspendLayout();
-            this.panel36.SuspendLayout();
-            this.panel37.SuspendLayout();
-            this.panel38.SuspendLayout();
-            this.panel39.SuspendLayout();
+            this.pnlRightContainer.SuspendLayout();
             this.gbStudentPhoto.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pbNewImage)).BeginInit();
             this.SuspendLayout();
@@ -161,6 +161,40 @@
             this.pnlFooter.Padding = new System.Windows.Forms.Padding(0, 0, 10, 0);
             this.pnlFooter.Size = new System.Drawing.Size(605, 46);
             this.pnlFooter.TabIndex = 0;
+            // 
+            // btnCancel
+            // 
+            this.btnCancel.BackColor = System.Drawing.SystemColors.ActiveBorder;
+            this.btnCancel.FlatAppearance.BorderColor = System.Drawing.SystemColors.ActiveBorder;
+            this.btnCancel.FlatStyle = System.Windows.Forms.FlatStyle.System;
+            this.btnCancel.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.btnCancel.ImeMode = System.Windows.Forms.ImeMode.NoControl;
+            this.btnCancel.Location = new System.Drawing.Point(489, 7);
+            this.btnCancel.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.btnCancel.Name = "btnCancel";
+            this.btnCancel.Size = new System.Drawing.Size(101, 31);
+            this.btnCancel.TabIndex = 3;
+            this.btnCancel.Text = "Cancel";
+            this.btnCancel.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
+            this.btnCancel.UseVisualStyleBackColor = false;
+            this.btnCancel.Click += new System.EventHandler(this.btnCancel_Click);
+            // 
+            // btnSave
+            // 
+            this.btnSave.BackColor = System.Drawing.SystemColors.Control;
+            this.btnSave.FlatAppearance.BorderColor = System.Drawing.Color.RoyalBlue;
+            this.btnSave.FlatStyle = System.Windows.Forms.FlatStyle.System;
+            this.btnSave.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.btnSave.ForeColor = System.Drawing.Color.White;
+            this.btnSave.ImeMode = System.Windows.Forms.ImeMode.NoControl;
+            this.btnSave.Location = new System.Drawing.Point(383, 7);
+            this.btnSave.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.btnSave.Name = "btnSave";
+            this.btnSave.Size = new System.Drawing.Size(101, 31);
+            this.btnSave.TabIndex = 2;
+            this.btnSave.Text = "Save";
+            this.btnSave.UseVisualStyleBackColor = false;
+            this.btnSave.Click += new System.EventHandler(this.btnSave_Click);
             // 
             // pnlLeftContainer
             // 
@@ -184,15 +218,472 @@
             this.pnlLeftContainer.Size = new System.Drawing.Size(376, 447);
             this.pnlLeftContainer.TabIndex = 1;
             // 
-            // pnlRightContainer
+            // panel37
             // 
-            this.pnlRightContainer.Controls.Add(this.gbStudentPhoto);
-            this.pnlRightContainer.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pnlRightContainer.Location = new System.Drawing.Point(376, 0);
-            this.pnlRightContainer.Name = "pnlRightContainer";
-            this.pnlRightContainer.Padding = new System.Windows.Forms.Padding(10, 12, 15, 18);
-            this.pnlRightContainer.Size = new System.Drawing.Size(229, 447);
-            this.pnlRightContainer.TabIndex = 2;
+            this.panel37.Controls.Add(this.panel38);
+            this.panel37.Controls.Add(this.panel39);
+            this.panel37.Dock = System.Windows.Forms.DockStyle.Top;
+            this.panel37.Location = new System.Drawing.Point(10, 403);
+            this.panel37.Name = "panel37";
+            this.panel37.Size = new System.Drawing.Size(356, 30);
+            this.panel37.TabIndex = 11;
+            // 
+            // panel38
+            // 
+            this.panel38.Controls.Add(this.cmbNewStatus);
+            this.panel38.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.panel38.Location = new System.Drawing.Point(101, 0);
+            this.panel38.Name = "panel38";
+            this.panel38.Padding = new System.Windows.Forms.Padding(1, 0, 0, 0);
+            this.panel38.Size = new System.Drawing.Size(255, 30);
+            this.panel38.TabIndex = 1;
+            // 
+            // cmbNewStatus
+            // 
+            this.cmbNewStatus.Dock = System.Windows.Forms.DockStyle.Right;
+            this.cmbNewStatus.FormattingEnabled = true;
+            this.cmbNewStatus.Items.AddRange(new object[] {
+            "Active",
+            "Inactive",
+            "Suspended",
+            "Graduated"});
+            this.cmbNewStatus.Location = new System.Drawing.Point(8, 0);
+            this.cmbNewStatus.Name = "cmbNewStatus";
+            this.cmbNewStatus.Size = new System.Drawing.Size(247, 25);
+            this.cmbNewStatus.TabIndex = 2;
+            // 
+            // panel39
+            // 
+            this.panel39.Controls.Add(this.lblNewStatus);
+            this.panel39.Dock = System.Windows.Forms.DockStyle.Left;
+            this.panel39.Location = new System.Drawing.Point(0, 0);
+            this.panel39.Name = "panel39";
+            this.panel39.Padding = new System.Windows.Forms.Padding(2, 3, 0, 0);
+            this.panel39.Size = new System.Drawing.Size(101, 30);
+            this.panel39.TabIndex = 0;
+            // 
+            // lblNewStatus
+            // 
+            this.lblNewStatus.AutoSize = true;
+            this.lblNewStatus.Dock = System.Windows.Forms.DockStyle.Left;
+            this.lblNewStatus.Location = new System.Drawing.Point(2, 3);
+            this.lblNewStatus.Name = "lblNewStatus";
+            this.lblNewStatus.Size = new System.Drawing.Size(43, 17);
+            this.lblNewStatus.TabIndex = 0;
+            this.lblNewStatus.Text = "Status";
+            // 
+            // panel34
+            // 
+            this.panel34.Controls.Add(this.panel35);
+            this.panel34.Controls.Add(this.panel36);
+            this.panel34.Dock = System.Windows.Forms.DockStyle.Top;
+            this.panel34.Location = new System.Drawing.Point(10, 373);
+            this.panel34.Name = "panel34";
+            this.panel34.Size = new System.Drawing.Size(356, 30);
+            this.panel34.TabIndex = 11;
+            // 
+            // panel35
+            // 
+            this.panel35.Controls.Add(this.dtpNewEnrollmentDate);
+            this.panel35.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.panel35.Location = new System.Drawing.Point(101, 0);
+            this.panel35.Name = "panel35";
+            this.panel35.Padding = new System.Windows.Forms.Padding(1, 0, 0, 0);
+            this.panel35.Size = new System.Drawing.Size(255, 30);
+            this.panel35.TabIndex = 1;
+            // 
+            // dtpNewEnrollmentDate
+            // 
+            this.dtpNewEnrollmentDate.Dock = System.Windows.Forms.DockStyle.Right;
+            this.dtpNewEnrollmentDate.Format = System.Windows.Forms.DateTimePickerFormat.Short;
+            this.dtpNewEnrollmentDate.Location = new System.Drawing.Point(8, 0);
+            this.dtpNewEnrollmentDate.MaxDate = new System.DateTime(2026, 11, 25, 0, 0, 0, 0);
+            this.dtpNewEnrollmentDate.MinDate = new System.DateTime(1990, 1, 1, 0, 0, 0, 0);
+            this.dtpNewEnrollmentDate.Name = "dtpNewEnrollmentDate";
+            this.dtpNewEnrollmentDate.Size = new System.Drawing.Size(247, 25);
+            this.dtpNewEnrollmentDate.TabIndex = 1;
+            this.dtpNewEnrollmentDate.Value = new System.DateTime(2026, 11, 25, 0, 0, 0, 0);
+            // 
+            // panel36
+            // 
+            this.panel36.Controls.Add(this.lblNewEnrollmentDate);
+            this.panel36.Dock = System.Windows.Forms.DockStyle.Left;
+            this.panel36.Location = new System.Drawing.Point(0, 0);
+            this.panel36.Name = "panel36";
+            this.panel36.Padding = new System.Windows.Forms.Padding(2, 3, 0, 0);
+            this.panel36.Size = new System.Drawing.Size(101, 30);
+            this.panel36.TabIndex = 0;
+            // 
+            // lblNewEnrollmentDate
+            // 
+            this.lblNewEnrollmentDate.AutoSize = true;
+            this.lblNewEnrollmentDate.Dock = System.Windows.Forms.DockStyle.Left;
+            this.lblNewEnrollmentDate.Location = new System.Drawing.Point(2, 3);
+            this.lblNewEnrollmentDate.Name = "lblNewEnrollmentDate";
+            this.lblNewEnrollmentDate.Size = new System.Drawing.Size(101, 17);
+            this.lblNewEnrollmentDate.TabIndex = 0;
+            this.lblNewEnrollmentDate.Text = "Enrollment Date";
+            // 
+            // panel31
+            // 
+            this.panel31.Controls.Add(this.panel32);
+            this.panel31.Controls.Add(this.panel33);
+            this.panel31.Dock = System.Windows.Forms.DockStyle.Top;
+            this.panel31.Location = new System.Drawing.Point(10, 343);
+            this.panel31.Name = "panel31";
+            this.panel31.Size = new System.Drawing.Size(356, 30);
+            this.panel31.TabIndex = 12;
+            // 
+            // panel32
+            // 
+            this.panel32.Controls.Add(this.cmbNewAdemicLevel);
+            this.panel32.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.panel32.Location = new System.Drawing.Point(101, 0);
+            this.panel32.Name = "panel32";
+            this.panel32.Padding = new System.Windows.Forms.Padding(1, 0, 0, 0);
+            this.panel32.Size = new System.Drawing.Size(255, 30);
+            this.panel32.TabIndex = 1;
+            // 
+            // cmbNewAdemicLevel
+            // 
+            this.cmbNewAdemicLevel.Dock = System.Windows.Forms.DockStyle.Right;
+            this.cmbNewAdemicLevel.FormattingEnabled = true;
+            this.cmbNewAdemicLevel.Items.AddRange(new object[] {
+            "First Level",
+            "Second Level",
+            "Third Level",
+            "Fourth Level",
+            "Postgraduated"});
+            this.cmbNewAdemicLevel.Location = new System.Drawing.Point(8, 0);
+            this.cmbNewAdemicLevel.Name = "cmbNewAdemicLevel";
+            this.cmbNewAdemicLevel.Size = new System.Drawing.Size(247, 25);
+            this.cmbNewAdemicLevel.TabIndex = 1;
+            // 
+            // panel33
+            // 
+            this.panel33.Controls.Add(this.lblNewAcdemicLevel);
+            this.panel33.Dock = System.Windows.Forms.DockStyle.Left;
+            this.panel33.Location = new System.Drawing.Point(0, 0);
+            this.panel33.Name = "panel33";
+            this.panel33.Padding = new System.Windows.Forms.Padding(2, 3, 0, 0);
+            this.panel33.Size = new System.Drawing.Size(101, 30);
+            this.panel33.TabIndex = 0;
+            // 
+            // lblNewAcdemicLevel
+            // 
+            this.lblNewAcdemicLevel.AutoSize = true;
+            this.lblNewAcdemicLevel.Dock = System.Windows.Forms.DockStyle.Left;
+            this.lblNewAcdemicLevel.Location = new System.Drawing.Point(2, 3);
+            this.lblNewAcdemicLevel.Name = "lblNewAcdemicLevel";
+            this.lblNewAcdemicLevel.Size = new System.Drawing.Size(90, 17);
+            this.lblNewAcdemicLevel.TabIndex = 0;
+            this.lblNewAcdemicLevel.Text = "Acdemic Level";
+            // 
+            // panel28
+            // 
+            this.panel28.Controls.Add(this.panel29);
+            this.panel28.Controls.Add(this.panel30);
+            this.panel28.Dock = System.Windows.Forms.DockStyle.Top;
+            this.panel28.Location = new System.Drawing.Point(10, 313);
+            this.panel28.Name = "panel28";
+            this.panel28.Size = new System.Drawing.Size(356, 30);
+            this.panel28.TabIndex = 11;
+            // 
+            // panel29
+            // 
+            this.panel29.Controls.Add(this.cmbNewDepartments);
+            this.panel29.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.panel29.Location = new System.Drawing.Point(101, 0);
+            this.panel29.Name = "panel29";
+            this.panel29.Padding = new System.Windows.Forms.Padding(1, 0, 0, 0);
+            this.panel29.Size = new System.Drawing.Size(255, 30);
+            this.panel29.TabIndex = 1;
+            // 
+            // cmbNewDepartments
+            // 
+            this.cmbNewDepartments.Dock = System.Windows.Forms.DockStyle.Right;
+            this.cmbNewDepartments.FormattingEnabled = true;
+            this.cmbNewDepartments.Items.AddRange(new object[] {
+            "Computer Science",
+            "Information Technology",
+            "Software Engineering",
+            "Electrical Engineering",
+            "Business Administration",
+            "Architecture"});
+            this.cmbNewDepartments.Location = new System.Drawing.Point(8, 0);
+            this.cmbNewDepartments.Name = "cmbNewDepartments";
+            this.cmbNewDepartments.Size = new System.Drawing.Size(247, 25);
+            this.cmbNewDepartments.TabIndex = 1;
+            // 
+            // panel30
+            // 
+            this.panel30.Controls.Add(this.lblNewDepartment);
+            this.panel30.Dock = System.Windows.Forms.DockStyle.Left;
+            this.panel30.Location = new System.Drawing.Point(0, 0);
+            this.panel30.Name = "panel30";
+            this.panel30.Padding = new System.Windows.Forms.Padding(2, 3, 0, 0);
+            this.panel30.Size = new System.Drawing.Size(101, 30);
+            this.panel30.TabIndex = 0;
+            // 
+            // lblNewDepartment
+            // 
+            this.lblNewDepartment.AutoSize = true;
+            this.lblNewDepartment.Dock = System.Windows.Forms.DockStyle.Left;
+            this.lblNewDepartment.Location = new System.Drawing.Point(2, 3);
+            this.lblNewDepartment.Name = "lblNewDepartment";
+            this.lblNewDepartment.Size = new System.Drawing.Size(77, 17);
+            this.lblNewDepartment.TabIndex = 0;
+            this.lblNewDepartment.Text = "Department";
+            // 
+            // panel25
+            // 
+            this.panel25.Controls.Add(this.panel26);
+            this.panel25.Controls.Add(this.panel27);
+            this.panel25.Dock = System.Windows.Forms.DockStyle.Top;
+            this.panel25.Location = new System.Drawing.Point(10, 253);
+            this.panel25.Name = "panel25";
+            this.panel25.Size = new System.Drawing.Size(356, 60);
+            this.panel25.TabIndex = 11;
+            // 
+            // panel26
+            // 
+            this.panel26.Controls.Add(this.txtNewAddress);
+            this.panel26.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.panel26.Location = new System.Drawing.Point(101, 0);
+            this.panel26.Name = "panel26";
+            this.panel26.Padding = new System.Windows.Forms.Padding(1, 0, 0, 10);
+            this.panel26.Size = new System.Drawing.Size(255, 60);
+            this.panel26.TabIndex = 1;
+            // 
+            // txtNewAddress
+            // 
+            this.txtNewAddress.Dock = System.Windows.Forms.DockStyle.Right;
+            this.txtNewAddress.Location = new System.Drawing.Point(8, 0);
+            this.txtNewAddress.Multiline = true;
+            this.txtNewAddress.Name = "txtNewAddress";
+            this.txtNewAddress.Size = new System.Drawing.Size(247, 50);
+            this.txtNewAddress.TabIndex = 0;
+            // 
+            // panel27
+            // 
+            this.panel27.Controls.Add(this.lblNewAddress);
+            this.panel27.Dock = System.Windows.Forms.DockStyle.Left;
+            this.panel27.Location = new System.Drawing.Point(0, 0);
+            this.panel27.Name = "panel27";
+            this.panel27.Padding = new System.Windows.Forms.Padding(2, 3, 0, 0);
+            this.panel27.Size = new System.Drawing.Size(101, 60);
+            this.panel27.TabIndex = 0;
+            // 
+            // lblNewAddress
+            // 
+            this.lblNewAddress.AutoSize = true;
+            this.lblNewAddress.Dock = System.Windows.Forms.DockStyle.Left;
+            this.lblNewAddress.Location = new System.Drawing.Point(2, 3);
+            this.lblNewAddress.Name = "lblNewAddress";
+            this.lblNewAddress.Size = new System.Drawing.Size(56, 17);
+            this.lblNewAddress.TabIndex = 0;
+            this.lblNewAddress.Text = "Address";
+            // 
+            // panel22
+            // 
+            this.panel22.Controls.Add(this.panel23);
+            this.panel22.Controls.Add(this.panel24);
+            this.panel22.Dock = System.Windows.Forms.DockStyle.Top;
+            this.panel22.Location = new System.Drawing.Point(10, 223);
+            this.panel22.Name = "panel22";
+            this.panel22.Size = new System.Drawing.Size(356, 30);
+            this.panel22.TabIndex = 11;
+            // 
+            // panel23
+            // 
+            this.panel23.Controls.Add(this.txtNewPhoneNumber);
+            this.panel23.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.panel23.Location = new System.Drawing.Point(101, 0);
+            this.panel23.Name = "panel23";
+            this.panel23.Padding = new System.Windows.Forms.Padding(1, 0, 0, 0);
+            this.panel23.Size = new System.Drawing.Size(255, 30);
+            this.panel23.TabIndex = 1;
+            // 
+            // txtNewPhoneNumber
+            // 
+            this.txtNewPhoneNumber.Dock = System.Windows.Forms.DockStyle.Right;
+            this.txtNewPhoneNumber.Location = new System.Drawing.Point(8, 0);
+            this.txtNewPhoneNumber.Name = "txtNewPhoneNumber";
+            this.txtNewPhoneNumber.Size = new System.Drawing.Size(247, 25);
+            this.txtNewPhoneNumber.TabIndex = 0;
+            // 
+            // panel24
+            // 
+            this.panel24.Controls.Add(this.lblNewPhoneNumber);
+            this.panel24.Dock = System.Windows.Forms.DockStyle.Left;
+            this.panel24.Location = new System.Drawing.Point(0, 0);
+            this.panel24.Name = "panel24";
+            this.panel24.Padding = new System.Windows.Forms.Padding(2, 3, 0, 0);
+            this.panel24.Size = new System.Drawing.Size(101, 30);
+            this.panel24.TabIndex = 0;
+            // 
+            // lblNewPhoneNumber
+            // 
+            this.lblNewPhoneNumber.AutoSize = true;
+            this.lblNewPhoneNumber.Dock = System.Windows.Forms.DockStyle.Left;
+            this.lblNewPhoneNumber.Location = new System.Drawing.Point(2, 3);
+            this.lblNewPhoneNumber.Name = "lblNewPhoneNumber";
+            this.lblNewPhoneNumber.Size = new System.Drawing.Size(96, 17);
+            this.lblNewPhoneNumber.TabIndex = 0;
+            this.lblNewPhoneNumber.Text = "Phone Number";
+            // 
+            // panel19
+            // 
+            this.panel19.Controls.Add(this.panel20);
+            this.panel19.Controls.Add(this.panel21);
+            this.panel19.Dock = System.Windows.Forms.DockStyle.Top;
+            this.panel19.Location = new System.Drawing.Point(10, 193);
+            this.panel19.Name = "panel19";
+            this.panel19.Size = new System.Drawing.Size(356, 30);
+            this.panel19.TabIndex = 11;
+            // 
+            // panel20
+            // 
+            this.panel20.Controls.Add(this.txtNewEmail);
+            this.panel20.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.panel20.Location = new System.Drawing.Point(101, 0);
+            this.panel20.Name = "panel20";
+            this.panel20.Padding = new System.Windows.Forms.Padding(1, 0, 0, 0);
+            this.panel20.Size = new System.Drawing.Size(255, 30);
+            this.panel20.TabIndex = 1;
+            // 
+            // txtNewEmail
+            // 
+            this.txtNewEmail.Dock = System.Windows.Forms.DockStyle.Right;
+            this.txtNewEmail.Location = new System.Drawing.Point(8, 0);
+            this.txtNewEmail.Name = "txtNewEmail";
+            this.txtNewEmail.Size = new System.Drawing.Size(247, 25);
+            this.txtNewEmail.TabIndex = 0;
+            // 
+            // panel21
+            // 
+            this.panel21.Controls.Add(this.lblNewEmail);
+            this.panel21.Dock = System.Windows.Forms.DockStyle.Left;
+            this.panel21.Location = new System.Drawing.Point(0, 0);
+            this.panel21.Name = "panel21";
+            this.panel21.Padding = new System.Windows.Forms.Padding(2, 3, 0, 0);
+            this.panel21.Size = new System.Drawing.Size(101, 30);
+            this.panel21.TabIndex = 0;
+            // 
+            // lblNewEmail
+            // 
+            this.lblNewEmail.AutoSize = true;
+            this.lblNewEmail.Dock = System.Windows.Forms.DockStyle.Left;
+            this.lblNewEmail.Location = new System.Drawing.Point(2, 3);
+            this.lblNewEmail.Name = "lblNewEmail";
+            this.lblNewEmail.Size = new System.Drawing.Size(39, 17);
+            this.lblNewEmail.TabIndex = 0;
+            this.lblNewEmail.Text = "Email";
+            // 
+            // panel16
+            // 
+            this.panel16.Controls.Add(this.panel17);
+            this.panel16.Controls.Add(this.panel18);
+            this.panel16.Dock = System.Windows.Forms.DockStyle.Top;
+            this.panel16.Location = new System.Drawing.Point(10, 163);
+            this.panel16.Name = "panel16";
+            this.panel16.Size = new System.Drawing.Size(356, 30);
+            this.panel16.TabIndex = 11;
+            // 
+            // panel17
+            // 
+            this.panel17.Controls.Add(this.cmbNewGender);
+            this.panel17.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.panel17.Location = new System.Drawing.Point(101, 0);
+            this.panel17.Name = "panel17";
+            this.panel17.Padding = new System.Windows.Forms.Padding(1, 0, 0, 0);
+            this.panel17.Size = new System.Drawing.Size(255, 30);
+            this.panel17.TabIndex = 1;
+            // 
+            // cmbNewGender
+            // 
+            this.cmbNewGender.Dock = System.Windows.Forms.DockStyle.Right;
+            this.cmbNewGender.FormattingEnabled = true;
+            this.cmbNewGender.Items.AddRange(new object[] {
+            "Male",
+            "Female"});
+            this.cmbNewGender.Location = new System.Drawing.Point(8, 0);
+            this.cmbNewGender.Name = "cmbNewGender";
+            this.cmbNewGender.Size = new System.Drawing.Size(247, 25);
+            this.cmbNewGender.TabIndex = 2;
+            this.cmbNewGender.SelectedIndexChanged += new System.EventHandler(this.cmbNewGender_SelectedIndexChanged);
+            // 
+            // panel18
+            // 
+            this.panel18.Controls.Add(this.lblGender);
+            this.panel18.Dock = System.Windows.Forms.DockStyle.Left;
+            this.panel18.Location = new System.Drawing.Point(0, 0);
+            this.panel18.Name = "panel18";
+            this.panel18.Padding = new System.Windows.Forms.Padding(2, 3, 0, 0);
+            this.panel18.Size = new System.Drawing.Size(101, 30);
+            this.panel18.TabIndex = 0;
+            // 
+            // lblGender
+            // 
+            this.lblGender.AutoSize = true;
+            this.lblGender.Dock = System.Windows.Forms.DockStyle.Left;
+            this.lblGender.Location = new System.Drawing.Point(2, 3);
+            this.lblGender.Name = "lblGender";
+            this.lblGender.Size = new System.Drawing.Size(51, 17);
+            this.lblGender.TabIndex = 0;
+            this.lblGender.Text = "Gender";
+            // 
+            // panel13
+            // 
+            this.panel13.Controls.Add(this.panel14);
+            this.panel13.Controls.Add(this.panel15);
+            this.panel13.Dock = System.Windows.Forms.DockStyle.Top;
+            this.panel13.Location = new System.Drawing.Point(10, 133);
+            this.panel13.Name = "panel13";
+            this.panel13.Size = new System.Drawing.Size(356, 30);
+            this.panel13.TabIndex = 10;
+            // 
+            // panel14
+            // 
+            this.panel14.Controls.Add(this.dtpNewBrithdate);
+            this.panel14.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.panel14.Location = new System.Drawing.Point(101, 0);
+            this.panel14.Name = "panel14";
+            this.panel14.Padding = new System.Windows.Forms.Padding(1, 0, 0, 0);
+            this.panel14.Size = new System.Drawing.Size(255, 30);
+            this.panel14.TabIndex = 1;
+            // 
+            // dtpNewBrithdate
+            // 
+            this.dtpNewBrithdate.Dock = System.Windows.Forms.DockStyle.Right;
+            this.dtpNewBrithdate.Format = System.Windows.Forms.DateTimePickerFormat.Short;
+            this.dtpNewBrithdate.Location = new System.Drawing.Point(8, 0);
+            this.dtpNewBrithdate.MaxDate = new System.DateTime(2026, 11, 25, 0, 0, 0, 0);
+            this.dtpNewBrithdate.MinDate = new System.DateTime(1990, 1, 1, 0, 0, 0, 0);
+            this.dtpNewBrithdate.Name = "dtpNewBrithdate";
+            this.dtpNewBrithdate.Size = new System.Drawing.Size(247, 25);
+            this.dtpNewBrithdate.TabIndex = 0;
+            this.dtpNewBrithdate.Value = new System.DateTime(2026, 11, 25, 0, 0, 0, 0);
+            // 
+            // panel15
+            // 
+            this.panel15.Controls.Add(this.lblNewBrithdate);
+            this.panel15.Dock = System.Windows.Forms.DockStyle.Left;
+            this.panel15.Location = new System.Drawing.Point(0, 0);
+            this.panel15.Name = "panel15";
+            this.panel15.Padding = new System.Windows.Forms.Padding(2, 3, 0, 0);
+            this.panel15.Size = new System.Drawing.Size(101, 30);
+            this.panel15.TabIndex = 0;
+            // 
+            // lblNewBrithdate
+            // 
+            this.lblNewBrithdate.AutoSize = true;
+            this.lblNewBrithdate.Dock = System.Windows.Forms.DockStyle.Left;
+            this.lblNewBrithdate.Location = new System.Drawing.Point(2, 3);
+            this.lblNewBrithdate.Name = "lblNewBrithdate";
+            this.lblNewBrithdate.Size = new System.Drawing.Size(60, 17);
+            this.lblNewBrithdate.TabIndex = 0;
+            this.lblNewBrithdate.Text = "Brithdate";
             // 
             // panel10
             // 
@@ -386,507 +877,15 @@
             this.lblFirstName.TabIndex = 0;
             this.lblFirstName.Text = "First Name";
             // 
-            // panel13
-            // 
-            this.panel13.Controls.Add(this.panel14);
-            this.panel13.Controls.Add(this.panel15);
-            this.panel13.Dock = System.Windows.Forms.DockStyle.Top;
-            this.panel13.Location = new System.Drawing.Point(10, 133);
-            this.panel13.Name = "panel13";
-            this.panel13.Size = new System.Drawing.Size(356, 30);
-            this.panel13.TabIndex = 10;
-            // 
-            // panel14
-            // 
-            this.panel14.Controls.Add(this.dtpNewBrithdate);
-            this.panel14.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.panel14.Location = new System.Drawing.Point(101, 0);
-            this.panel14.Name = "panel14";
-            this.panel14.Padding = new System.Windows.Forms.Padding(1, 0, 0, 0);
-            this.panel14.Size = new System.Drawing.Size(255, 30);
-            this.panel14.TabIndex = 1;
-            // 
-            // panel15
-            // 
-            this.panel15.Controls.Add(this.lblNewBrithdate);
-            this.panel15.Dock = System.Windows.Forms.DockStyle.Left;
-            this.panel15.Location = new System.Drawing.Point(0, 0);
-            this.panel15.Name = "panel15";
-            this.panel15.Padding = new System.Windows.Forms.Padding(2, 3, 0, 0);
-            this.panel15.Size = new System.Drawing.Size(101, 30);
-            this.panel15.TabIndex = 0;
-            // 
-            // lblNewBrithdate
-            // 
-            this.lblNewBrithdate.AutoSize = true;
-            this.lblNewBrithdate.Dock = System.Windows.Forms.DockStyle.Left;
-            this.lblNewBrithdate.Location = new System.Drawing.Point(2, 3);
-            this.lblNewBrithdate.Name = "lblNewBrithdate";
-            this.lblNewBrithdate.Size = new System.Drawing.Size(60, 17);
-            this.lblNewBrithdate.TabIndex = 0;
-            this.lblNewBrithdate.Text = "Brithdate";
-            // 
-            // panel16
-            // 
-            this.panel16.Controls.Add(this.panel17);
-            this.panel16.Controls.Add(this.panel18);
-            this.panel16.Dock = System.Windows.Forms.DockStyle.Top;
-            this.panel16.Location = new System.Drawing.Point(10, 163);
-            this.panel16.Name = "panel16";
-            this.panel16.Size = new System.Drawing.Size(356, 30);
-            this.panel16.TabIndex = 11;
-            // 
-            // panel17
-            // 
-            this.panel17.Controls.Add(this.cmbNewGender);
-            this.panel17.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.panel17.Location = new System.Drawing.Point(101, 0);
-            this.panel17.Name = "panel17";
-            this.panel17.Padding = new System.Windows.Forms.Padding(1, 0, 0, 0);
-            this.panel17.Size = new System.Drawing.Size(255, 30);
-            this.panel17.TabIndex = 1;
-            // 
-            // panel18
-            // 
-            this.panel18.Controls.Add(this.lblGender);
-            this.panel18.Dock = System.Windows.Forms.DockStyle.Left;
-            this.panel18.Location = new System.Drawing.Point(0, 0);
-            this.panel18.Name = "panel18";
-            this.panel18.Padding = new System.Windows.Forms.Padding(2, 3, 0, 0);
-            this.panel18.Size = new System.Drawing.Size(101, 30);
-            this.panel18.TabIndex = 0;
-            // 
-            // lblGender
-            // 
-            this.lblGender.AutoSize = true;
-            this.lblGender.Dock = System.Windows.Forms.DockStyle.Left;
-            this.lblGender.Location = new System.Drawing.Point(2, 3);
-            this.lblGender.Name = "lblGender";
-            this.lblGender.Size = new System.Drawing.Size(51, 17);
-            this.lblGender.TabIndex = 0;
-            this.lblGender.Text = "Gender";
-            // 
-            // panel19
-            // 
-            this.panel19.Controls.Add(this.panel20);
-            this.panel19.Controls.Add(this.panel21);
-            this.panel19.Dock = System.Windows.Forms.DockStyle.Top;
-            this.panel19.Location = new System.Drawing.Point(10, 193);
-            this.panel19.Name = "panel19";
-            this.panel19.Size = new System.Drawing.Size(356, 30);
-            this.panel19.TabIndex = 11;
-            // 
-            // panel20
-            // 
-            this.panel20.Controls.Add(this.txtNewEmail);
-            this.panel20.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.panel20.Location = new System.Drawing.Point(101, 0);
-            this.panel20.Name = "panel20";
-            this.panel20.Padding = new System.Windows.Forms.Padding(1, 0, 0, 0);
-            this.panel20.Size = new System.Drawing.Size(255, 30);
-            this.panel20.TabIndex = 1;
-            // 
-            // txtNewEmail
-            // 
-            this.txtNewEmail.Dock = System.Windows.Forms.DockStyle.Right;
-            this.txtNewEmail.Location = new System.Drawing.Point(8, 0);
-            this.txtNewEmail.Name = "txtNewEmail";
-            this.txtNewEmail.Size = new System.Drawing.Size(247, 25);
-            this.txtNewEmail.TabIndex = 0;
-            // 
-            // panel21
-            // 
-            this.panel21.Controls.Add(this.lblNewEmail);
-            this.panel21.Dock = System.Windows.Forms.DockStyle.Left;
-            this.panel21.Location = new System.Drawing.Point(0, 0);
-            this.panel21.Name = "panel21";
-            this.panel21.Padding = new System.Windows.Forms.Padding(2, 3, 0, 0);
-            this.panel21.Size = new System.Drawing.Size(101, 30);
-            this.panel21.TabIndex = 0;
-            // 
-            // lblNewEmail
-            // 
-            this.lblNewEmail.AutoSize = true;
-            this.lblNewEmail.Dock = System.Windows.Forms.DockStyle.Left;
-            this.lblNewEmail.Location = new System.Drawing.Point(2, 3);
-            this.lblNewEmail.Name = "lblNewEmail";
-            this.lblNewEmail.Size = new System.Drawing.Size(39, 17);
-            this.lblNewEmail.TabIndex = 0;
-            this.lblNewEmail.Text = "Email";
-            // 
-            // panel22
-            // 
-            this.panel22.Controls.Add(this.panel23);
-            this.panel22.Controls.Add(this.panel24);
-            this.panel22.Dock = System.Windows.Forms.DockStyle.Top;
-            this.panel22.Location = new System.Drawing.Point(10, 223);
-            this.panel22.Name = "panel22";
-            this.panel22.Size = new System.Drawing.Size(356, 30);
-            this.panel22.TabIndex = 11;
-            // 
-            // panel23
-            // 
-            this.panel23.Controls.Add(this.txtNewPhoneNumber);
-            this.panel23.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.panel23.Location = new System.Drawing.Point(101, 0);
-            this.panel23.Name = "panel23";
-            this.panel23.Padding = new System.Windows.Forms.Padding(1, 0, 0, 0);
-            this.panel23.Size = new System.Drawing.Size(255, 30);
-            this.panel23.TabIndex = 1;
-            // 
-            // txtNewPhoneNumber
-            // 
-            this.txtNewPhoneNumber.Dock = System.Windows.Forms.DockStyle.Right;
-            this.txtNewPhoneNumber.Location = new System.Drawing.Point(8, 0);
-            this.txtNewPhoneNumber.Name = "txtNewPhoneNumber";
-            this.txtNewPhoneNumber.Size = new System.Drawing.Size(247, 25);
-            this.txtNewPhoneNumber.TabIndex = 0;
-            // 
-            // panel24
-            // 
-            this.panel24.Controls.Add(this.lblNewPhoneNumber);
-            this.panel24.Dock = System.Windows.Forms.DockStyle.Left;
-            this.panel24.Location = new System.Drawing.Point(0, 0);
-            this.panel24.Name = "panel24";
-            this.panel24.Padding = new System.Windows.Forms.Padding(2, 3, 0, 0);
-            this.panel24.Size = new System.Drawing.Size(101, 30);
-            this.panel24.TabIndex = 0;
-            // 
-            // lblNewPhoneNumber
-            // 
-            this.lblNewPhoneNumber.AutoSize = true;
-            this.lblNewPhoneNumber.Dock = System.Windows.Forms.DockStyle.Left;
-            this.lblNewPhoneNumber.Location = new System.Drawing.Point(2, 3);
-            this.lblNewPhoneNumber.Name = "lblNewPhoneNumber";
-            this.lblNewPhoneNumber.Size = new System.Drawing.Size(96, 17);
-            this.lblNewPhoneNumber.TabIndex = 0;
-            this.lblNewPhoneNumber.Text = "Phone Number";
-            // 
-            // panel25
-            // 
-            this.panel25.Controls.Add(this.panel26);
-            this.panel25.Controls.Add(this.panel27);
-            this.panel25.Dock = System.Windows.Forms.DockStyle.Top;
-            this.panel25.Location = new System.Drawing.Point(10, 253);
-            this.panel25.Name = "panel25";
-            this.panel25.Size = new System.Drawing.Size(356, 60);
-            this.panel25.TabIndex = 11;
-            // 
-            // panel26
-            // 
-            this.panel26.Controls.Add(this.txtNewAddress);
-            this.panel26.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.panel26.Location = new System.Drawing.Point(101, 0);
-            this.panel26.Name = "panel26";
-            this.panel26.Padding = new System.Windows.Forms.Padding(1, 0, 0, 10);
-            this.panel26.Size = new System.Drawing.Size(255, 60);
-            this.panel26.TabIndex = 1;
-            // 
-            // txtNewAddress
-            // 
-            this.txtNewAddress.Dock = System.Windows.Forms.DockStyle.Right;
-            this.txtNewAddress.Location = new System.Drawing.Point(8, 0);
-            this.txtNewAddress.Multiline = true;
-            this.txtNewAddress.Name = "txtNewAddress";
-            this.txtNewAddress.Size = new System.Drawing.Size(247, 50);
-            this.txtNewAddress.TabIndex = 0;
-            // 
-            // panel27
-            // 
-            this.panel27.Controls.Add(this.lblNewAddress);
-            this.panel27.Dock = System.Windows.Forms.DockStyle.Left;
-            this.panel27.Location = new System.Drawing.Point(0, 0);
-            this.panel27.Name = "panel27";
-            this.panel27.Padding = new System.Windows.Forms.Padding(2, 3, 0, 0);
-            this.panel27.Size = new System.Drawing.Size(101, 60);
-            this.panel27.TabIndex = 0;
-            // 
-            // lblNewAddress
-            // 
-            this.lblNewAddress.AutoSize = true;
-            this.lblNewAddress.Dock = System.Windows.Forms.DockStyle.Left;
-            this.lblNewAddress.Location = new System.Drawing.Point(2, 3);
-            this.lblNewAddress.Name = "lblNewAddress";
-            this.lblNewAddress.Size = new System.Drawing.Size(56, 17);
-            this.lblNewAddress.TabIndex = 0;
-            this.lblNewAddress.Text = "Address";
-            // 
-            // panel28
-            // 
-            this.panel28.Controls.Add(this.panel29);
-            this.panel28.Controls.Add(this.panel30);
-            this.panel28.Dock = System.Windows.Forms.DockStyle.Top;
-            this.panel28.Location = new System.Drawing.Point(10, 313);
-            this.panel28.Name = "panel28";
-            this.panel28.Size = new System.Drawing.Size(356, 30);
-            this.panel28.TabIndex = 11;
-            // 
-            // panel29
-            // 
-            this.panel29.Controls.Add(this.cmbNewDepartments);
-            this.panel29.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.panel29.Location = new System.Drawing.Point(101, 0);
-            this.panel29.Name = "panel29";
-            this.panel29.Padding = new System.Windows.Forms.Padding(1, 0, 0, 0);
-            this.panel29.Size = new System.Drawing.Size(255, 30);
-            this.panel29.TabIndex = 1;
-            // 
-            // panel30
-            // 
-            this.panel30.Controls.Add(this.lblNewDepartment);
-            this.panel30.Dock = System.Windows.Forms.DockStyle.Left;
-            this.panel30.Location = new System.Drawing.Point(0, 0);
-            this.panel30.Name = "panel30";
-            this.panel30.Padding = new System.Windows.Forms.Padding(2, 3, 0, 0);
-            this.panel30.Size = new System.Drawing.Size(101, 30);
-            this.panel30.TabIndex = 0;
-            // 
-            // lblNewDepartment
-            // 
-            this.lblNewDepartment.AutoSize = true;
-            this.lblNewDepartment.Dock = System.Windows.Forms.DockStyle.Left;
-            this.lblNewDepartment.Location = new System.Drawing.Point(2, 3);
-            this.lblNewDepartment.Name = "lblNewDepartment";
-            this.lblNewDepartment.Size = new System.Drawing.Size(77, 17);
-            this.lblNewDepartment.TabIndex = 0;
-            this.lblNewDepartment.Text = "Department";
-            // 
-            // panel31
-            // 
-            this.panel31.Controls.Add(this.panel32);
-            this.panel31.Controls.Add(this.panel33);
-            this.panel31.Dock = System.Windows.Forms.DockStyle.Top;
-            this.panel31.Location = new System.Drawing.Point(10, 343);
-            this.panel31.Name = "panel31";
-            this.panel31.Size = new System.Drawing.Size(356, 30);
-            this.panel31.TabIndex = 12;
-            // 
-            // panel32
-            // 
-            this.panel32.Controls.Add(this.cmbNewAdemicLevel);
-            this.panel32.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.panel32.Location = new System.Drawing.Point(101, 0);
-            this.panel32.Name = "panel32";
-            this.panel32.Padding = new System.Windows.Forms.Padding(1, 0, 0, 0);
-            this.panel32.Size = new System.Drawing.Size(255, 30);
-            this.panel32.TabIndex = 1;
-            // 
-            // panel33
-            // 
-            this.panel33.Controls.Add(this.lblNewAcdemicLevel);
-            this.panel33.Dock = System.Windows.Forms.DockStyle.Left;
-            this.panel33.Location = new System.Drawing.Point(0, 0);
-            this.panel33.Name = "panel33";
-            this.panel33.Padding = new System.Windows.Forms.Padding(2, 3, 0, 0);
-            this.panel33.Size = new System.Drawing.Size(101, 30);
-            this.panel33.TabIndex = 0;
-            // 
-            // lblNewAcdemicLevel
-            // 
-            this.lblNewAcdemicLevel.AutoSize = true;
-            this.lblNewAcdemicLevel.Dock = System.Windows.Forms.DockStyle.Left;
-            this.lblNewAcdemicLevel.Location = new System.Drawing.Point(2, 3);
-            this.lblNewAcdemicLevel.Name = "lblNewAcdemicLevel";
-            this.lblNewAcdemicLevel.Size = new System.Drawing.Size(90, 17);
-            this.lblNewAcdemicLevel.TabIndex = 0;
-            this.lblNewAcdemicLevel.Text = "Acdemic Level";
-            // 
-            // panel34
-            // 
-            this.panel34.Controls.Add(this.panel35);
-            this.panel34.Controls.Add(this.panel36);
-            this.panel34.Dock = System.Windows.Forms.DockStyle.Top;
-            this.panel34.Location = new System.Drawing.Point(10, 373);
-            this.panel34.Name = "panel34";
-            this.panel34.Size = new System.Drawing.Size(356, 30);
-            this.panel34.TabIndex = 11;
-            // 
-            // panel35
-            // 
-            this.panel35.Controls.Add(this.dtpNewEnrollmentDate);
-            this.panel35.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.panel35.Location = new System.Drawing.Point(101, 0);
-            this.panel35.Name = "panel35";
-            this.panel35.Padding = new System.Windows.Forms.Padding(1, 0, 0, 0);
-            this.panel35.Size = new System.Drawing.Size(255, 30);
-            this.panel35.TabIndex = 1;
-            // 
-            // panel36
-            // 
-            this.panel36.Controls.Add(this.lblNewEnrollmentDate);
-            this.panel36.Dock = System.Windows.Forms.DockStyle.Left;
-            this.panel36.Location = new System.Drawing.Point(0, 0);
-            this.panel36.Name = "panel36";
-            this.panel36.Padding = new System.Windows.Forms.Padding(2, 3, 0, 0);
-            this.panel36.Size = new System.Drawing.Size(101, 30);
-            this.panel36.TabIndex = 0;
-            // 
-            // lblNewEnrollmentDate
-            // 
-            this.lblNewEnrollmentDate.AutoSize = true;
-            this.lblNewEnrollmentDate.Dock = System.Windows.Forms.DockStyle.Left;
-            this.lblNewEnrollmentDate.Location = new System.Drawing.Point(2, 3);
-            this.lblNewEnrollmentDate.Name = "lblNewEnrollmentDate";
-            this.lblNewEnrollmentDate.Size = new System.Drawing.Size(101, 17);
-            this.lblNewEnrollmentDate.TabIndex = 0;
-            this.lblNewEnrollmentDate.Text = "Enrollment Date";
-            // 
-            // panel37
-            // 
-            this.panel37.Controls.Add(this.panel38);
-            this.panel37.Controls.Add(this.panel39);
-            this.panel37.Dock = System.Windows.Forms.DockStyle.Top;
-            this.panel37.Location = new System.Drawing.Point(10, 403);
-            this.panel37.Name = "panel37";
-            this.panel37.Size = new System.Drawing.Size(356, 30);
-            this.panel37.TabIndex = 11;
-            // 
-            // panel38
-            // 
-            this.panel38.Controls.Add(this.cmbNewStatus);
-            this.panel38.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.panel38.Location = new System.Drawing.Point(101, 0);
-            this.panel38.Name = "panel38";
-            this.panel38.Padding = new System.Windows.Forms.Padding(1, 0, 0, 0);
-            this.panel38.Size = new System.Drawing.Size(255, 30);
-            this.panel38.TabIndex = 1;
-            // 
-            // panel39
-            // 
-            this.panel39.Controls.Add(this.lblNewStatus);
-            this.panel39.Dock = System.Windows.Forms.DockStyle.Left;
-            this.panel39.Location = new System.Drawing.Point(0, 0);
-            this.panel39.Name = "panel39";
-            this.panel39.Padding = new System.Windows.Forms.Padding(2, 3, 0, 0);
-            this.panel39.Size = new System.Drawing.Size(101, 30);
-            this.panel39.TabIndex = 0;
-            // 
-            // lblNewStatus
-            // 
-            this.lblNewStatus.AutoSize = true;
-            this.lblNewStatus.Dock = System.Windows.Forms.DockStyle.Left;
-            this.lblNewStatus.Location = new System.Drawing.Point(2, 3);
-            this.lblNewStatus.Name = "lblNewStatus";
-            this.lblNewStatus.Size = new System.Drawing.Size(43, 17);
-            this.lblNewStatus.TabIndex = 0;
-            this.lblNewStatus.Text = "Status";
-            // 
-            // dtpNewBrithdate
-            // 
-            this.dtpNewBrithdate.Dock = System.Windows.Forms.DockStyle.Right;
-            this.dtpNewBrithdate.Format = System.Windows.Forms.DateTimePickerFormat.Short;
-            this.dtpNewBrithdate.Location = new System.Drawing.Point(8, 0);
-            this.dtpNewBrithdate.MaxDate = new System.DateTime(2026, 11, 25, 0, 0, 0, 0);
-            this.dtpNewBrithdate.MinDate = new System.DateTime(1990, 1, 1, 0, 0, 0, 0);
-            this.dtpNewBrithdate.Name = "dtpNewBrithdate";
-            this.dtpNewBrithdate.Size = new System.Drawing.Size(247, 25);
-            this.dtpNewBrithdate.TabIndex = 0;
-            this.dtpNewBrithdate.Value = new System.DateTime(2026, 11, 25, 0, 0, 0, 0);
-            // 
-            // dtpNewEnrollmentDate
-            // 
-            this.dtpNewEnrollmentDate.Dock = System.Windows.Forms.DockStyle.Right;
-            this.dtpNewEnrollmentDate.Format = System.Windows.Forms.DateTimePickerFormat.Short;
-            this.dtpNewEnrollmentDate.Location = new System.Drawing.Point(8, 0);
-            this.dtpNewEnrollmentDate.MaxDate = new System.DateTime(2026, 11, 25, 0, 0, 0, 0);
-            this.dtpNewEnrollmentDate.MinDate = new System.DateTime(1990, 1, 1, 0, 0, 0, 0);
-            this.dtpNewEnrollmentDate.Name = "dtpNewEnrollmentDate";
-            this.dtpNewEnrollmentDate.Size = new System.Drawing.Size(247, 25);
-            this.dtpNewEnrollmentDate.TabIndex = 1;
-            this.dtpNewEnrollmentDate.Value = new System.DateTime(2026, 11, 25, 0, 0, 0, 0);
-            // 
-            // cmbNewDepartments
-            // 
-            this.cmbNewDepartments.Dock = System.Windows.Forms.DockStyle.Right;
-            this.cmbNewDepartments.FormattingEnabled = true;
-            this.cmbNewDepartments.Items.AddRange(new object[] {
-            "All Departments",
-            "Computer Science",
-            "Information Technology",
-            "Software Engineering",
-            "Electrical Engineering",
-            "Business Administration",
-            "Architecture"});
-            this.cmbNewDepartments.Location = new System.Drawing.Point(8, 0);
-            this.cmbNewDepartments.Name = "cmbNewDepartments";
-            this.cmbNewDepartments.Size = new System.Drawing.Size(247, 25);
-            this.cmbNewDepartments.TabIndex = 1;
-            // 
-            // cmbNewStatus
-            // 
-            this.cmbNewStatus.Dock = System.Windows.Forms.DockStyle.Right;
-            this.cmbNewStatus.FormattingEnabled = true;
-            this.cmbNewStatus.Items.AddRange(new object[] {
-            "Active",
-            "Inactive",
-            "Suspended",
-            "Graduated"});
-            this.cmbNewStatus.Location = new System.Drawing.Point(8, 0);
-            this.cmbNewStatus.Name = "cmbNewStatus";
-            this.cmbNewStatus.Size = new System.Drawing.Size(247, 25);
-            this.cmbNewStatus.TabIndex = 2;
-            // 
-            // cmbNewGender
-            // 
-            this.cmbNewGender.Dock = System.Windows.Forms.DockStyle.Right;
-            this.cmbNewGender.FormattingEnabled = true;
-            this.cmbNewGender.Items.AddRange(new object[] {
-            "Male",
-            "Female"});
-            this.cmbNewGender.Location = new System.Drawing.Point(8, 0);
-            this.cmbNewGender.Name = "cmbNewGender";
-            this.cmbNewGender.Size = new System.Drawing.Size(247, 25);
-            this.cmbNewGender.TabIndex = 2;
-            // 
-            // cmbNewAdemicLevel
-            // 
-            this.cmbNewAdemicLevel.Dock = System.Windows.Forms.DockStyle.Right;
-            this.cmbNewAdemicLevel.FormattingEnabled = true;
-            this.cmbNewAdemicLevel.Items.AddRange(new object[] {
-            "All Levels",
-            "First Level",
-            "Second Level",
-            "Third Level",
-            "Fourth Level",
-            "Postgraduated"});
-            this.cmbNewAdemicLevel.Location = new System.Drawing.Point(8, 0);
-            this.cmbNewAdemicLevel.Name = "cmbNewAdemicLevel";
-            this.cmbNewAdemicLevel.Size = new System.Drawing.Size(247, 25);
-            this.cmbNewAdemicLevel.TabIndex = 1;
-            // 
-            // btnSave
-            // 
-            this.btnSave.BackColor = System.Drawing.SystemColors.Control;
-            this.btnSave.FlatAppearance.BorderColor = System.Drawing.Color.RoyalBlue;
-            this.btnSave.FlatStyle = System.Windows.Forms.FlatStyle.System;
-            this.btnSave.Font = new System.Drawing.Font("Segoe UI", 9F);
-            this.btnSave.ForeColor = System.Drawing.Color.White;
-            this.btnSave.ImeMode = System.Windows.Forms.ImeMode.NoControl;
-            this.btnSave.Location = new System.Drawing.Point(383, 7);
-            this.btnSave.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
-            this.btnSave.Name = "btnSave";
-            this.btnSave.Size = new System.Drawing.Size(101, 31);
-            this.btnSave.TabIndex = 2;
-            this.btnSave.Text = "Save";
-            this.btnSave.UseVisualStyleBackColor = false;
-            this.btnSave.Click += new System.EventHandler(this.btnSave_Click);
-            // 
-            // btnCancel
-            // 
-            this.btnCancel.BackColor = System.Drawing.SystemColors.ActiveBorder;
-            this.btnCancel.FlatAppearance.BorderColor = System.Drawing.SystemColors.ActiveBorder;
-            this.btnCancel.FlatStyle = System.Windows.Forms.FlatStyle.System;
-            this.btnCancel.Font = new System.Drawing.Font("Segoe UI", 9F);
-            this.btnCancel.ImeMode = System.Windows.Forms.ImeMode.NoControl;
-            this.btnCancel.Location = new System.Drawing.Point(489, 7);
-            this.btnCancel.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
-            this.btnCancel.Name = "btnCancel";
-            this.btnCancel.Size = new System.Drawing.Size(101, 31);
-            this.btnCancel.TabIndex = 3;
-            this.btnCancel.Text = "Cancel";
-            this.btnCancel.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
-            this.btnCancel.UseVisualStyleBackColor = false;
-            this.btnCancel.Click += new System.EventHandler(this.btnCancel_Click);
+            // pnlRightContainer
+            // 
+            this.pnlRightContainer.Controls.Add(this.gbStudentPhoto);
+            this.pnlRightContainer.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnlRightContainer.Location = new System.Drawing.Point(376, 0);
+            this.pnlRightContainer.Name = "pnlRightContainer";
+            this.pnlRightContainer.Padding = new System.Windows.Forms.Padding(10, 12, 15, 18);
+            this.pnlRightContainer.Size = new System.Drawing.Size(229, 447);
+            this.pnlRightContainer.TabIndex = 2;
             // 
             // gbStudentPhoto
             // 
@@ -904,17 +903,19 @@
             this.gbStudentPhoto.TabStop = false;
             this.gbStudentPhoto.Text = "StudentPhoto";
             // 
-            // pbNewImage
+            // btnRemove
             // 
-            this.pbNewImage.Dock = System.Windows.Forms.DockStyle.Top;
-            this.pbNewImage.Image = global::SimpleStudentManagementSystemScreen.Properties.Resources.MaleStudent;
-            this.pbNewImage.ImeMode = System.Windows.Forms.ImeMode.NoControl;
-            this.pbNewImage.Location = new System.Drawing.Point(13, 23);
-            this.pbNewImage.Name = "pbNewImage";
-            this.pbNewImage.Size = new System.Drawing.Size(181, 187);
-            this.pbNewImage.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
-            this.pbNewImage.TabIndex = 2;
-            this.pbNewImage.TabStop = false;
+            this.btnRemove.BackColor = System.Drawing.SystemColors.ActiveBorder;
+            this.btnRemove.FlatAppearance.BorderColor = System.Drawing.SystemColors.ActiveBorder;
+            this.btnRemove.FlatStyle = System.Windows.Forms.FlatStyle.System;
+            this.btnRemove.ForeColor = System.Drawing.Color.Black;
+            this.btnRemove.Location = new System.Drawing.Point(106, 219);
+            this.btnRemove.Name = "btnRemove";
+            this.btnRemove.Size = new System.Drawing.Size(88, 31);
+            this.btnRemove.TabIndex = 4;
+            this.btnRemove.Text = "Remove";
+            this.btnRemove.UseVisualStyleBackColor = false;
+            this.btnRemove.Click += new System.EventHandler(this.btnRemove_Click);
             // 
             // btnBrowse
             // 
@@ -930,19 +931,17 @@
             this.btnBrowse.UseVisualStyleBackColor = false;
             this.btnBrowse.Click += new System.EventHandler(this.btnBrowse_Click);
             // 
-            // btnRemove
+            // pbNewImage
             // 
-            this.btnRemove.BackColor = System.Drawing.SystemColors.ActiveBorder;
-            this.btnRemove.FlatAppearance.BorderColor = System.Drawing.SystemColors.ActiveBorder;
-            this.btnRemove.FlatStyle = System.Windows.Forms.FlatStyle.System;
-            this.btnRemove.ForeColor = System.Drawing.Color.Black;
-            this.btnRemove.Location = new System.Drawing.Point(106, 219);
-            this.btnRemove.Name = "btnRemove";
-            this.btnRemove.Size = new System.Drawing.Size(88, 31);
-            this.btnRemove.TabIndex = 4;
-            this.btnRemove.Text = "Remove";
-            this.btnRemove.UseVisualStyleBackColor = false;
-            this.btnRemove.Click += new System.EventHandler(this.btnRemove_Click);
+            this.pbNewImage.Dock = System.Windows.Forms.DockStyle.Top;
+            this.pbNewImage.Image = global::SimpleStudentManagementSystemScreen.Properties.Resources.MaleStudent;
+            this.pbNewImage.ImeMode = System.Windows.Forms.ImeMode.NoControl;
+            this.pbNewImage.Location = new System.Drawing.Point(13, 23);
+            this.pbNewImage.Name = "pbNewImage";
+            this.pbNewImage.Size = new System.Drawing.Size(181, 187);
+            this.pbNewImage.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.pbNewImage.TabIndex = 2;
+            this.pbNewImage.TabStop = false;
             // 
             // frmAddNewStudent
             // 
@@ -965,7 +964,45 @@
             this.Text = "Add New Student";
             this.pnlFooter.ResumeLayout(false);
             this.pnlLeftContainer.ResumeLayout(false);
-            this.pnlRightContainer.ResumeLayout(false);
+            this.panel37.ResumeLayout(false);
+            this.panel38.ResumeLayout(false);
+            this.panel39.ResumeLayout(false);
+            this.panel39.PerformLayout();
+            this.panel34.ResumeLayout(false);
+            this.panel35.ResumeLayout(false);
+            this.panel36.ResumeLayout(false);
+            this.panel36.PerformLayout();
+            this.panel31.ResumeLayout(false);
+            this.panel32.ResumeLayout(false);
+            this.panel33.ResumeLayout(false);
+            this.panel33.PerformLayout();
+            this.panel28.ResumeLayout(false);
+            this.panel29.ResumeLayout(false);
+            this.panel30.ResumeLayout(false);
+            this.panel30.PerformLayout();
+            this.panel25.ResumeLayout(false);
+            this.panel26.ResumeLayout(false);
+            this.panel26.PerformLayout();
+            this.panel27.ResumeLayout(false);
+            this.panel27.PerformLayout();
+            this.panel22.ResumeLayout(false);
+            this.panel23.ResumeLayout(false);
+            this.panel23.PerformLayout();
+            this.panel24.ResumeLayout(false);
+            this.panel24.PerformLayout();
+            this.panel19.ResumeLayout(false);
+            this.panel20.ResumeLayout(false);
+            this.panel20.PerformLayout();
+            this.panel21.ResumeLayout(false);
+            this.panel21.PerformLayout();
+            this.panel16.ResumeLayout(false);
+            this.panel17.ResumeLayout(false);
+            this.panel18.ResumeLayout(false);
+            this.panel18.PerformLayout();
+            this.panel13.ResumeLayout(false);
+            this.panel14.ResumeLayout(false);
+            this.panel15.ResumeLayout(false);
+            this.panel15.PerformLayout();
             this.panel10.ResumeLayout(false);
             this.panel11.ResumeLayout(false);
             this.panel11.PerformLayout();
@@ -986,45 +1023,7 @@
             this.panel2.PerformLayout();
             this.panel3.ResumeLayout(false);
             this.panel3.PerformLayout();
-            this.panel13.ResumeLayout(false);
-            this.panel14.ResumeLayout(false);
-            this.panel15.ResumeLayout(false);
-            this.panel15.PerformLayout();
-            this.panel16.ResumeLayout(false);
-            this.panel17.ResumeLayout(false);
-            this.panel18.ResumeLayout(false);
-            this.panel18.PerformLayout();
-            this.panel19.ResumeLayout(false);
-            this.panel20.ResumeLayout(false);
-            this.panel20.PerformLayout();
-            this.panel21.ResumeLayout(false);
-            this.panel21.PerformLayout();
-            this.panel22.ResumeLayout(false);
-            this.panel23.ResumeLayout(false);
-            this.panel23.PerformLayout();
-            this.panel24.ResumeLayout(false);
-            this.panel24.PerformLayout();
-            this.panel25.ResumeLayout(false);
-            this.panel26.ResumeLayout(false);
-            this.panel26.PerformLayout();
-            this.panel27.ResumeLayout(false);
-            this.panel27.PerformLayout();
-            this.panel28.ResumeLayout(false);
-            this.panel29.ResumeLayout(false);
-            this.panel30.ResumeLayout(false);
-            this.panel30.PerformLayout();
-            this.panel31.ResumeLayout(false);
-            this.panel32.ResumeLayout(false);
-            this.panel33.ResumeLayout(false);
-            this.panel33.PerformLayout();
-            this.panel34.ResumeLayout(false);
-            this.panel35.ResumeLayout(false);
-            this.panel36.ResumeLayout(false);
-            this.panel36.PerformLayout();
-            this.panel37.ResumeLayout(false);
-            this.panel38.ResumeLayout(false);
-            this.panel39.ResumeLayout(false);
-            this.panel39.PerformLayout();
+            this.pnlRightContainer.ResumeLayout(false);
             this.gbStudentPhoto.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.pbNewImage)).EndInit();
             this.ResumeLayout(false);

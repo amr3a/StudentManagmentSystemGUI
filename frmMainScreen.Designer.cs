@@ -34,12 +34,11 @@
             this.btnAddNewStudent = new System.Windows.Forms.Button();
             this.btnRefresh = new System.Windows.Forms.Button();
             this.panel3 = new System.Windows.Forms.Panel();
-            this.pnlTotalStudent = new System.Windows.Forms.Panel();
+            this.panel36 = new System.Windows.Forms.Panel();
             this.lblStudentNumbers = new System.Windows.Forms.Label();
-            this.lblTotalStudent = new System.Windows.Forms.Label();
+            this.btnTotalStudents = new System.Windows.Forms.Button();
             this.panel2 = new System.Windows.Forms.Panel();
             this.panel1 = new System.Windows.Forms.Panel();
-            this.pnlSearchFilterContainer = new System.Windows.Forms.Panel();
             this.pnlStudentListContainer = new System.Windows.Forms.Panel();
             this.lvwStudentsList = new System.Windows.Forms.ListView();
             this.chStudentID = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
@@ -50,10 +49,13 @@
             this.chAcademicLevel = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
             this.chPhoneNumber = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
             this.chStatus = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
+            this.pnlSearchFilterContainer = new System.Windows.Forms.Panel();
+            this.panel5 = new System.Windows.Forms.Panel();
+            this.panel16 = new System.Windows.Forms.Panel();
             this.gbSearchFilter = new System.Windows.Forms.GroupBox();
             this.panel32 = new System.Windows.Forms.Panel();
-            this.button2 = new System.Windows.Forms.Button();
-            this.panel16 = new System.Windows.Forms.Panel();
+            this.btnClear = new System.Windows.Forms.Button();
+            this.panel18 = new System.Windows.Forms.Panel();
             this.panel30 = new System.Windows.Forms.Panel();
             this.cmbAdemicLevelFilter = new System.Windows.Forms.ComboBox();
             this.panel31 = new System.Windows.Forms.Panel();
@@ -64,15 +66,16 @@
             this.panel29 = new System.Windows.Forms.Panel();
             this.lblDepartmentFilter = new System.Windows.Forms.Label();
             this.pnlStudentIDFIlter = new System.Windows.Forms.Panel();
-            this.panel18 = new System.Windows.Forms.Panel();
-            this.txtStudentIDFilter = new System.Windows.Forms.TextBox();
             this.panel23 = new System.Windows.Forms.Panel();
+            this.txtStudentIDFilter = new System.Windows.Forms.TextBox();
+            this.panel34 = new System.Windows.Forms.Panel();
             this.lblStudentIDFilter = new System.Windows.Forms.Label();
             this.pnlNameFilterContainer = new System.Windows.Forms.Panel();
-            this.panel5 = new System.Windows.Forms.Panel();
-            this.textBox1 = new System.Windows.Forms.TextBox();
+            this.panel35 = new System.Windows.Forms.Panel();
+            this.txtNameFilter = new System.Windows.Forms.TextBox();
             this.pnlLabelFilter = new System.Windows.Forms.Panel();
             this.lblNameFilter = new System.Windows.Forms.Label();
+            this.panel4 = new System.Windows.Forms.Panel();
             this.gbStudentInfo = new System.Windows.Forms.GroupBox();
             this.pnlThirdDataContainer = new System.Windows.Forms.Panel();
             this.panel17 = new System.Windows.Forms.Panel();
@@ -127,7 +130,7 @@
             this.lblBridthdate = new System.Windows.Forms.Label();
             this.pblNameContainer = new System.Windows.Forms.Panel();
             this.lblStudentName = new System.Windows.Forms.Label();
-            this.panel4 = new System.Windows.Forms.Panel();
+            this.panel33 = new System.Windows.Forms.Panel();
             this.pnlButtonContainer = new System.Windows.Forms.Panel();
             this.btnViewFullDetials = new System.Windows.Forms.Button();
             this.pnlPictureContainer = new System.Windows.Forms.Panel();
@@ -135,24 +138,27 @@
             this.pnlHeader.SuspendLayout();
             this.pnlBtnsHeader.SuspendLayout();
             this.panel3.SuspendLayout();
-            this.pnlTotalStudent.SuspendLayout();
+            this.panel36.SuspendLayout();
             this.panel1.SuspendLayout();
-            this.pnlSearchFilterContainer.SuspendLayout();
             this.pnlStudentListContainer.SuspendLayout();
+            this.pnlSearchFilterContainer.SuspendLayout();
+            this.panel5.SuspendLayout();
+            this.panel16.SuspendLayout();
             this.gbSearchFilter.SuspendLayout();
             this.panel32.SuspendLayout();
-            this.panel16.SuspendLayout();
+            this.panel18.SuspendLayout();
             this.panel30.SuspendLayout();
             this.panel31.SuspendLayout();
             this.panel27.SuspendLayout();
             this.panel28.SuspendLayout();
             this.panel29.SuspendLayout();
             this.pnlStudentIDFIlter.SuspendLayout();
-            this.panel18.SuspendLayout();
             this.panel23.SuspendLayout();
+            this.panel34.SuspendLayout();
             this.pnlNameFilterContainer.SuspendLayout();
-            this.panel5.SuspendLayout();
+            this.panel35.SuspendLayout();
             this.pnlLabelFilter.SuspendLayout();
+            this.panel4.SuspendLayout();
             this.gbStudentInfo.SuspendLayout();
             this.pnlThirdDataContainer.SuspendLayout();
             this.panel17.SuspendLayout();
@@ -185,7 +191,7 @@
             this.pnlEmailContainer.SuspendLayout();
             this.pnlBrithdateContainer.SuspendLayout();
             this.pblNameContainer.SuspendLayout();
-            this.panel4.SuspendLayout();
+            this.panel33.SuspendLayout();
             this.pnlButtonContainer.SuspendLayout();
             this.pnlPictureContainer.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
@@ -225,19 +231,17 @@
             // 
             // panel3
             // 
-            this.panel3.Controls.Add(this.pnlTotalStudent);
+            this.panel3.Controls.Add(this.panel36);
             resources.ApplyResources(this.panel3, "panel3");
             this.panel3.Name = "panel3";
             // 
-            // pnlTotalStudent
+            // panel36
             // 
-            resources.ApplyResources(this.pnlTotalStudent, "pnlTotalStudent");
-            this.pnlTotalStudent.BackColor = System.Drawing.Color.White;
-            this.pnlTotalStudent.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.pnlTotalStudent.Controls.Add(this.lblStudentNumbers);
-            this.pnlTotalStudent.Controls.Add(this.lblTotalStudent);
-            this.pnlTotalStudent.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.pnlTotalStudent.Name = "pnlTotalStudent";
+            this.panel36.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.panel36.Controls.Add(this.lblStudentNumbers);
+            this.panel36.Controls.Add(this.btnTotalStudents);
+            resources.ApplyResources(this.panel36, "panel36");
+            this.panel36.Name = "panel36";
             // 
             // lblStudentNumbers
             // 
@@ -246,11 +250,15 @@
             this.lblStudentNumbers.ForeColor = System.Drawing.Color.RoyalBlue;
             this.lblStudentNumbers.Name = "lblStudentNumbers";
             // 
-            // lblTotalStudent
+            // btnTotalStudents
             // 
-            resources.ApplyResources(this.lblTotalStudent, "lblTotalStudent");
-            this.lblTotalStudent.BackColor = System.Drawing.Color.White;
-            this.lblTotalStudent.Name = "lblTotalStudent";
+            this.btnTotalStudents.BackColor = System.Drawing.Color.White;
+            resources.ApplyResources(this.btnTotalStudents, "btnTotalStudents");
+            this.btnTotalStudents.FlatAppearance.BorderSize = 0;
+            this.btnTotalStudents.FlatAppearance.MouseDownBackColor = System.Drawing.Color.White;
+            this.btnTotalStudents.FlatAppearance.MouseOverBackColor = System.Drawing.Color.White;
+            this.btnTotalStudents.Name = "btnTotalStudents";
+            this.btnTotalStudents.UseVisualStyleBackColor = false;
             // 
             // panel2
             // 
@@ -260,17 +268,10 @@
             // 
             // panel1
             // 
+            this.panel1.Controls.Add(this.pnlStudentListContainer);
             this.panel1.Controls.Add(this.pnlSearchFilterContainer);
-            this.panel1.Controls.Add(this.gbStudentInfo);
             resources.ApplyResources(this.panel1, "panel1");
             this.panel1.Name = "panel1";
-            // 
-            // pnlSearchFilterContainer
-            // 
-            this.pnlSearchFilterContainer.Controls.Add(this.pnlStudentListContainer);
-            this.pnlSearchFilterContainer.Controls.Add(this.gbSearchFilter);
-            resources.ApplyResources(this.pnlSearchFilterContainer, "pnlSearchFilterContainer");
-            this.pnlSearchFilterContainer.Name = "pnlSearchFilterContainer";
             // 
             // pnlStudentListContainer
             // 
@@ -280,7 +281,7 @@
             // 
             // lvwStudentsList
             // 
-            this.lvwStudentsList.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            resources.ApplyResources(this.lvwStudentsList, "lvwStudentsList");
             this.lvwStudentsList.Columns.AddRange(new System.Windows.Forms.ColumnHeader[] {
             this.chStudentID,
             this.chStudentName,
@@ -293,8 +294,9 @@
             this.lvwStudentsList.FullRowSelect = true;
             this.lvwStudentsList.GridLines = true;
             this.lvwStudentsList.HideSelection = false;
-            resources.ApplyResources(this.lvwStudentsList, "lvwStudentsList");
+            this.lvwStudentsList.MultiSelect = false;
             this.lvwStudentsList.Name = "lvwStudentsList";
+            this.lvwStudentsList.Scrollable = false;
             this.lvwStudentsList.UseCompatibleStateImageBehavior = false;
             this.lvwStudentsList.View = System.Windows.Forms.View.Details;
             // 
@@ -330,11 +332,32 @@
             // 
             resources.ApplyResources(this.chStatus, "chStatus");
             // 
+            // pnlSearchFilterContainer
+            // 
+            this.pnlSearchFilterContainer.BackColor = System.Drawing.Color.Gainsboro;
+            this.pnlSearchFilterContainer.Controls.Add(this.panel5);
+            this.pnlSearchFilterContainer.Controls.Add(this.panel4);
+            resources.ApplyResources(this.pnlSearchFilterContainer, "pnlSearchFilterContainer");
+            this.pnlSearchFilterContainer.Name = "pnlSearchFilterContainer";
+            // 
+            // panel5
+            // 
+            this.panel5.Controls.Add(this.panel16);
+            resources.ApplyResources(this.panel5, "panel5");
+            this.panel5.Name = "panel5";
+            // 
+            // panel16
+            // 
+            this.panel16.BackColor = System.Drawing.Color.White;
+            this.panel16.Controls.Add(this.gbSearchFilter);
+            resources.ApplyResources(this.panel16, "panel16");
+            this.panel16.Name = "panel16";
+            // 
             // gbSearchFilter
             // 
             this.gbSearchFilter.BackColor = System.Drawing.Color.White;
             this.gbSearchFilter.Controls.Add(this.panel32);
-            this.gbSearchFilter.Controls.Add(this.panel16);
+            this.gbSearchFilter.Controls.Add(this.panel18);
             this.gbSearchFilter.Controls.Add(this.panel27);
             this.gbSearchFilter.Controls.Add(this.pnlStudentIDFIlter);
             this.gbSearchFilter.Controls.Add(this.pnlNameFilterContainer);
@@ -345,24 +368,24 @@
             // 
             // panel32
             // 
-            this.panel32.Controls.Add(this.button2);
+            this.panel32.Controls.Add(this.btnClear);
             resources.ApplyResources(this.panel32, "panel32");
             this.panel32.Name = "panel32";
             // 
-            // button2
+            // btnClear
             // 
-            resources.ApplyResources(this.button2, "button2");
-            this.button2.BackColor = System.Drawing.Color.Gainsboro;
-            this.button2.ForeColor = System.Drawing.Color.Black;
-            this.button2.Name = "button2";
-            this.button2.UseVisualStyleBackColor = false;
+            this.btnClear.BackColor = System.Drawing.Color.Gainsboro;
+            resources.ApplyResources(this.btnClear, "btnClear");
+            this.btnClear.ForeColor = System.Drawing.Color.Black;
+            this.btnClear.Name = "btnClear";
+            this.btnClear.UseVisualStyleBackColor = false;
             // 
-            // panel16
+            // panel18
             // 
-            this.panel16.Controls.Add(this.panel30);
-            this.panel16.Controls.Add(this.panel31);
-            resources.ApplyResources(this.panel16, "panel16");
-            this.panel16.Name = "panel16";
+            this.panel18.Controls.Add(this.panel30);
+            this.panel18.Controls.Add(this.panel31);
+            resources.ApplyResources(this.panel18, "panel18");
+            this.panel18.Name = "panel18";
             // 
             // panel30
             // 
@@ -436,16 +459,16 @@
             // 
             // pnlStudentIDFIlter
             // 
-            this.pnlStudentIDFIlter.Controls.Add(this.panel18);
             this.pnlStudentIDFIlter.Controls.Add(this.panel23);
+            this.pnlStudentIDFIlter.Controls.Add(this.panel34);
             resources.ApplyResources(this.pnlStudentIDFIlter, "pnlStudentIDFIlter");
             this.pnlStudentIDFIlter.Name = "pnlStudentIDFIlter";
             // 
-            // panel18
+            // panel23
             // 
-            this.panel18.Controls.Add(this.txtStudentIDFilter);
-            resources.ApplyResources(this.panel18, "panel18");
-            this.panel18.Name = "panel18";
+            this.panel23.Controls.Add(this.txtStudentIDFilter);
+            resources.ApplyResources(this.panel23, "panel23");
+            this.panel23.Name = "panel23";
             // 
             // txtStudentIDFilter
             // 
@@ -453,11 +476,11 @@
             this.txtStudentIDFilter.ForeColor = System.Drawing.Color.DarkGray;
             this.txtStudentIDFilter.Name = "txtStudentIDFilter";
             // 
-            // panel23
+            // panel34
             // 
-            this.panel23.Controls.Add(this.lblStudentIDFilter);
-            resources.ApplyResources(this.panel23, "panel23");
-            this.panel23.Name = "panel23";
+            this.panel34.Controls.Add(this.lblStudentIDFilter);
+            resources.ApplyResources(this.panel34, "panel34");
+            this.panel34.Name = "panel34";
             // 
             // lblStudentIDFilter
             // 
@@ -467,22 +490,22 @@
             // 
             // pnlNameFilterContainer
             // 
-            this.pnlNameFilterContainer.Controls.Add(this.panel5);
+            this.pnlNameFilterContainer.Controls.Add(this.panel35);
             this.pnlNameFilterContainer.Controls.Add(this.pnlLabelFilter);
             resources.ApplyResources(this.pnlNameFilterContainer, "pnlNameFilterContainer");
             this.pnlNameFilterContainer.Name = "pnlNameFilterContainer";
             // 
-            // panel5
+            // panel35
             // 
-            this.panel5.Controls.Add(this.textBox1);
-            resources.ApplyResources(this.panel5, "panel5");
-            this.panel5.Name = "panel5";
+            this.panel35.Controls.Add(this.txtNameFilter);
+            resources.ApplyResources(this.panel35, "panel35");
+            this.panel35.Name = "panel35";
             // 
-            // textBox1
+            // txtNameFilter
             // 
-            resources.ApplyResources(this.textBox1, "textBox1");
-            this.textBox1.ForeColor = System.Drawing.Color.DarkGray;
-            this.textBox1.Name = "textBox1";
+            resources.ApplyResources(this.txtNameFilter, "txtNameFilter");
+            this.txtNameFilter.ForeColor = System.Drawing.Color.DarkGray;
+            this.txtNameFilter.Name = "txtNameFilter";
             // 
             // pnlLabelFilter
             // 
@@ -496,13 +519,20 @@
             this.lblNameFilter.ForeColor = System.Drawing.Color.Black;
             this.lblNameFilter.Name = "lblNameFilter";
             // 
+            // panel4
+            // 
+            this.panel4.BackColor = System.Drawing.Color.White;
+            this.panel4.Controls.Add(this.gbStudentInfo);
+            resources.ApplyResources(this.panel4, "panel4");
+            this.panel4.Name = "panel4";
+            // 
             // gbStudentInfo
             // 
             this.gbStudentInfo.BackColor = System.Drawing.Color.White;
             this.gbStudentInfo.Controls.Add(this.pnlThirdDataContainer);
             this.gbStudentInfo.Controls.Add(this.pnlSecondDataContainer);
             this.gbStudentInfo.Controls.Add(this.pnlFirstDataContainer);
-            this.gbStudentInfo.Controls.Add(this.panel4);
+            this.gbStudentInfo.Controls.Add(this.panel33);
             this.gbStudentInfo.Controls.Add(this.pnlPictureContainer);
             resources.ApplyResources(this.gbStudentInfo, "gbStudentInfo");
             this.gbStudentInfo.ForeColor = System.Drawing.Color.RoyalBlue;
@@ -857,11 +887,11 @@
             this.lblStudentName.ForeColor = System.Drawing.Color.DimGray;
             this.lblStudentName.Name = "lblStudentName";
             // 
-            // panel4
+            // panel33
             // 
-            this.panel4.Controls.Add(this.pnlButtonContainer);
-            resources.ApplyResources(this.panel4, "panel4");
-            this.panel4.Name = "panel4";
+            this.panel33.Controls.Add(this.pnlButtonContainer);
+            resources.ApplyResources(this.panel33, "panel33");
+            this.panel33.Name = "panel33";
             // 
             // pnlButtonContainer
             // 
@@ -906,15 +936,16 @@
             this.pnlHeader.ResumeLayout(false);
             this.pnlBtnsHeader.ResumeLayout(false);
             this.panel3.ResumeLayout(false);
-            this.panel3.PerformLayout();
-            this.pnlTotalStudent.ResumeLayout(false);
-            this.pnlTotalStudent.PerformLayout();
+            this.panel36.ResumeLayout(false);
+            this.panel36.PerformLayout();
             this.panel1.ResumeLayout(false);
-            this.pnlSearchFilterContainer.ResumeLayout(false);
             this.pnlStudentListContainer.ResumeLayout(false);
+            this.pnlSearchFilterContainer.ResumeLayout(false);
+            this.panel5.ResumeLayout(false);
+            this.panel16.ResumeLayout(false);
             this.gbSearchFilter.ResumeLayout(false);
             this.panel32.ResumeLayout(false);
-            this.panel16.ResumeLayout(false);
+            this.panel18.ResumeLayout(false);
             this.panel30.ResumeLayout(false);
             this.panel31.ResumeLayout(false);
             this.panel31.PerformLayout();
@@ -923,15 +954,16 @@
             this.panel29.ResumeLayout(false);
             this.panel29.PerformLayout();
             this.pnlStudentIDFIlter.ResumeLayout(false);
-            this.panel18.ResumeLayout(false);
-            this.panel18.PerformLayout();
             this.panel23.ResumeLayout(false);
             this.panel23.PerformLayout();
+            this.panel34.ResumeLayout(false);
+            this.panel34.PerformLayout();
             this.pnlNameFilterContainer.ResumeLayout(false);
-            this.panel5.ResumeLayout(false);
-            this.panel5.PerformLayout();
+            this.panel35.ResumeLayout(false);
+            this.panel35.PerformLayout();
             this.pnlLabelFilter.ResumeLayout(false);
             this.pnlLabelFilter.PerformLayout();
+            this.panel4.ResumeLayout(false);
             this.gbStudentInfo.ResumeLayout(false);
             this.pnlThirdDataContainer.ResumeLayout(false);
             this.panel17.ResumeLayout(false);
@@ -986,7 +1018,7 @@
             this.pnlBrithdateContainer.PerformLayout();
             this.pblNameContainer.ResumeLayout(false);
             this.pblNameContainer.PerformLayout();
-            this.panel4.ResumeLayout(false);
+            this.panel33.ResumeLayout(false);
             this.pnlButtonContainer.ResumeLayout(false);
             this.pnlPictureContainer.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
@@ -999,23 +1031,22 @@
         private System.Windows.Forms.Panel pnlHeader;
         private System.Windows.Forms.Button btnAddNewStudent;
         private System.Windows.Forms.Button btnRefresh;
-        private System.Windows.Forms.Label lblStudentNumbers;
-        private System.Windows.Forms.Panel pnlTotalStudent;
         private System.Windows.Forms.Panel panel2;
-        private System.Windows.Forms.Label lblTotalStudent;
         private System.Windows.Forms.Panel panel3;
         private System.Windows.Forms.Panel pnlBtnsHeader;
         private System.Windows.Forms.Panel panel1;
         private System.Windows.Forms.Panel pnlSearchFilterContainer;
-        private System.Windows.Forms.GroupBox gbSearchFilter;
         private System.Windows.Forms.Panel pnlStudentListContainer;
         private System.Windows.Forms.ListView lvwStudentsList;
         private System.Windows.Forms.ColumnHeader chStudentID;
         private System.Windows.Forms.ColumnHeader chStudentName;
+        private System.Windows.Forms.ColumnHeader chGender;
+        private System.Windows.Forms.ColumnHeader chBrithdate;
         private System.Windows.Forms.ColumnHeader chDepartment;
         private System.Windows.Forms.ColumnHeader chAcademicLevel;
         private System.Windows.Forms.ColumnHeader chPhoneNumber;
         private System.Windows.Forms.ColumnHeader chStatus;
+        private System.Windows.Forms.Panel panel4;
         private System.Windows.Forms.GroupBox gbStudentInfo;
         private System.Windows.Forms.Panel pnlThirdDataContainer;
         private System.Windows.Forms.Panel panel17;
@@ -1070,35 +1101,39 @@
         private System.Windows.Forms.Label lblBridthdate;
         private System.Windows.Forms.Panel pblNameContainer;
         private System.Windows.Forms.Label lblStudentName;
-        private System.Windows.Forms.Panel panel4;
+        private System.Windows.Forms.Panel panel33;
         private System.Windows.Forms.Panel pnlButtonContainer;
         private System.Windows.Forms.Button btnViewFullDetials;
         private System.Windows.Forms.Panel pnlPictureContainer;
         private System.Windows.Forms.PictureBox pictureBox1;
-        private System.Windows.Forms.Panel pnlNameFilterContainer;
-        private System.Windows.Forms.Panel pnlLabelFilter;
-        private System.Windows.Forms.Label lblNameFilter;
         private System.Windows.Forms.Panel panel5;
-        private System.Windows.Forms.TextBox textBox1;
-        private System.Windows.Forms.Panel panel27;
-        private System.Windows.Forms.Panel panel28;
-        private System.Windows.Forms.Panel panel29;
-        private System.Windows.Forms.Label lblDepartmentFilter;
-        private System.Windows.Forms.Panel pnlStudentIDFIlter;
-        private System.Windows.Forms.Panel panel18;
-        private System.Windows.Forms.TextBox txtStudentIDFilter;
-        private System.Windows.Forms.Panel panel23;
-        private System.Windows.Forms.Label lblStudentIDFilter;
         private System.Windows.Forms.Panel panel16;
+        private System.Windows.Forms.GroupBox gbSearchFilter;
+        private System.Windows.Forms.Panel panel32;
+        private System.Windows.Forms.Button btnClear;
+        private System.Windows.Forms.Panel panel18;
         private System.Windows.Forms.Panel panel30;
         private System.Windows.Forms.ComboBox cmbAdemicLevelFilter;
         private System.Windows.Forms.Panel panel31;
         private System.Windows.Forms.Label lblAdemicLevelFilter;
+        private System.Windows.Forms.Panel panel27;
+        private System.Windows.Forms.Panel panel28;
         private System.Windows.Forms.ComboBox cmbDepartments;
-        private System.Windows.Forms.Panel panel32;
-        private System.Windows.Forms.Button button2;
-        private System.Windows.Forms.ColumnHeader chGender;
-        private System.Windows.Forms.ColumnHeader chBrithdate;
+        private System.Windows.Forms.Panel panel29;
+        private System.Windows.Forms.Label lblDepartmentFilter;
+        private System.Windows.Forms.Panel pnlStudentIDFIlter;
+        private System.Windows.Forms.Panel panel23;
+        private System.Windows.Forms.TextBox txtStudentIDFilter;
+        private System.Windows.Forms.Panel panel34;
+        private System.Windows.Forms.Label lblStudentIDFilter;
+        private System.Windows.Forms.Panel pnlNameFilterContainer;
+        private System.Windows.Forms.Panel panel35;
+        private System.Windows.Forms.TextBox txtNameFilter;
+        private System.Windows.Forms.Panel pnlLabelFilter;
+        private System.Windows.Forms.Label lblNameFilter;
+        private System.Windows.Forms.Panel panel36;
+        private System.Windows.Forms.Label lblStudentNumbers;
+        private System.Windows.Forms.Button btnTotalStudents;
     }
 }
 

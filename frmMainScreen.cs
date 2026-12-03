@@ -12,8 +12,39 @@ namespace SimpleStudentManagementSystemScreen
 {
     public partial class frmMainScreen : Form
     {
-        public frmAddNewStudent FrmAddNewStudent = new frmAddNewStudent();
-   
+        private frmAddNewStudent FrmAddNewStudent = new frmAddNewStudent();
+        private clsStudent student = new clsStudent();
+        private void UpdateTotalStudents(uint TotalStudents) 
+        {
+            lblStudentNumbers.Text = TotalStudents.ToString();
+        }
+        private void AddStudentDataIntoListViewItem(clsStudent student)
+        {
+            ListViewItem item = new ListViewItem(student._ID.Trim());
+            item.SubItems.Add(student._Name.Trim());
+            item.SubItems.Add(student._Gender.Trim());
+            item.SubItems.Add(student._Brithdate.ToString("MM/dd/yyyy").Trim());
+            item.SubItems.Add(student._Department.Trim());
+            item.SubItems.Add(student._AcademicLevel.Trim());
+            item.SubItems.Add(student._PhoneNumber.Trim());
+            item.SubItems.Add(student._Status.Trim());
+            item.SubItems[7].ForeColor = Color.Red;
+            lvwStudentsList.Items.Add(item);
+
+        }
+        private void LoadStudentsIntoStudentsViewList()
+        {
+            lvwStudentsList.Items.Clear();
+            List<clsStudent> students = student.GetAllStudents();
+           
+            foreach(clsStudent student in students)
+            {
+                AddStudentDataIntoListViewItem(student);
+            }
+
+            UpdateTotalStudents(Convert.ToUInt32(students.Count));
+        }
+
         public frmMainScreen()
         {
             InitializeComponent();
@@ -30,12 +61,15 @@ namespace SimpleStudentManagementSystemScreen
 
             btnAddNewStudent.Image = new Bitmap(PlusIcon_20x20, 15, 15);
 
-            
+            LoadStudentsIntoStudentsViewList();
         }
 
         private void btnAddNewStudent_Click(object sender, EventArgs e)
         {
             FrmAddNewStudent.ShowDialog(this);
+            LoadStudentsIntoStudentsViewList();
         }
+
+        
     }
 }

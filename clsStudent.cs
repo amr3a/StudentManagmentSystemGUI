@@ -61,7 +61,7 @@ namespace SimpleStudentManagementSystemScreen
         public string _Status { get; set; }
         public string _PhotoLocation { get; set; }
         
-        private clsStudent()
+        public clsStudent()
         {
             this._ID = "ST-000";
             this._Name = "";
@@ -118,6 +118,19 @@ namespace SimpleStudentManagementSystemScreen
 
             string WriteJson = JsonConvert.SerializeObject(students, Formatting.Indented);
             File.WriteAllText(FilePath, WriteJson);
+        }
+        public List<clsStudent> GetAllStudents()
+        {
+            string ReadJson = File.ReadAllText(FilePath);
+            List<clsStudent> students = new List<clsStudent>();
+            if (string.IsNullOrEmpty(ReadJson))
+            {
+                return students;
+            }
+
+            students = JsonConvert.DeserializeObject<List<clsStudent>>(ReadJson);
+
+            return students;
         }
 
     }
