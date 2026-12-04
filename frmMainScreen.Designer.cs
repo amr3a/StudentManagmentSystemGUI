@@ -31,8 +31,6 @@
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmMainScreen));
             this.pnlHeader = new System.Windows.Forms.Panel();
             this.pnlBtnsHeader = new System.Windows.Forms.Panel();
-            this.btnAddNewStudent = new System.Windows.Forms.Button();
-            this.btnRefresh = new System.Windows.Forms.Button();
             this.panel3 = new System.Windows.Forms.Panel();
             this.panel36 = new System.Windows.Forms.Panel();
             this.lblStudentNumbers = new System.Windows.Forms.Label();
@@ -132,8 +130,10 @@
             this.lblStudentName = new System.Windows.Forms.Label();
             this.panel33 = new System.Windows.Forms.Panel();
             this.pnlButtonContainer = new System.Windows.Forms.Panel();
-            this.btnViewFullDetials = new System.Windows.Forms.Button();
             this.pnlPictureContainer = new System.Windows.Forms.Panel();
+            this.btnAddNewStudent = new System.Windows.Forms.Button();
+            this.btnRefresh = new System.Windows.Forms.Button();
+            this.btnViewFullDetials = new System.Windows.Forms.Button();
             this.pbStudentImage = new System.Windows.Forms.PictureBox();
             this.pnlHeader.SuspendLayout();
             this.pnlBtnsHeader.SuspendLayout();
@@ -211,23 +211,6 @@
             this.pnlBtnsHeader.Controls.Add(this.btnRefresh);
             resources.ApplyResources(this.pnlBtnsHeader, "pnlBtnsHeader");
             this.pnlBtnsHeader.Name = "pnlBtnsHeader";
-            // 
-            // btnAddNewStudent
-            // 
-            resources.ApplyResources(this.btnAddNewStudent, "btnAddNewStudent");
-            this.btnAddNewStudent.BackColor = System.Drawing.Color.Gainsboro;
-            this.btnAddNewStudent.Image = global::SimpleStudentManagementSystemScreen.Properties.Resources.PlusIcon_20x20;
-            this.btnAddNewStudent.Name = "btnAddNewStudent";
-            this.btnAddNewStudent.UseVisualStyleBackColor = false;
-            this.btnAddNewStudent.Click += new System.EventHandler(this.btnAddNewStudent_Click);
-            // 
-            // btnRefresh
-            // 
-            this.btnRefresh.BackColor = System.Drawing.Color.Gainsboro;
-            resources.ApplyResources(this.btnRefresh, "btnRefresh");
-            this.btnRefresh.Image = global::SimpleStudentManagementSystemScreen.Properties.Resources.RefreshIcon;
-            this.btnRefresh.Name = "btnRefresh";
-            this.btnRefresh.UseVisualStyleBackColor = false;
             // 
             // panel3
             // 
@@ -900,6 +883,29 @@
             resources.ApplyResources(this.pnlButtonContainer, "pnlButtonContainer");
             this.pnlButtonContainer.Name = "pnlButtonContainer";
             // 
+            // pnlPictureContainer
+            // 
+            this.pnlPictureContainer.Controls.Add(this.pbStudentImage);
+            resources.ApplyResources(this.pnlPictureContainer, "pnlPictureContainer");
+            this.pnlPictureContainer.Name = "pnlPictureContainer";
+            // 
+            // btnAddNewStudent
+            // 
+            resources.ApplyResources(this.btnAddNewStudent, "btnAddNewStudent");
+            this.btnAddNewStudent.BackColor = System.Drawing.Color.Gainsboro;
+            this.btnAddNewStudent.Image = global::SimpleStudentManagementSystemScreen.Properties.Resources.PlusIcon_20x20;
+            this.btnAddNewStudent.Name = "btnAddNewStudent";
+            this.btnAddNewStudent.UseVisualStyleBackColor = false;
+            this.btnAddNewStudent.Click += new System.EventHandler(this.btnAddNewStudent_Click);
+            // 
+            // btnRefresh
+            // 
+            this.btnRefresh.BackColor = System.Drawing.Color.Gainsboro;
+            resources.ApplyResources(this.btnRefresh, "btnRefresh");
+            this.btnRefresh.Image = global::SimpleStudentManagementSystemScreen.Properties.Resources.RefreshIcon;
+            this.btnRefresh.Name = "btnRefresh";
+            this.btnRefresh.UseVisualStyleBackColor = false;
+            // 
             // btnViewFullDetials
             // 
             this.btnViewFullDetials.BackColor = System.Drawing.Color.Gainsboro;
@@ -908,12 +914,7 @@
             this.btnViewFullDetials.Image = global::SimpleStudentManagementSystemScreen.Properties.Resources.EyeIcon_1_20x20;
             this.btnViewFullDetials.Name = "btnViewFullDetials";
             this.btnViewFullDetials.UseVisualStyleBackColor = false;
-            // 
-            // pnlPictureContainer
-            // 
-            this.pnlPictureContainer.Controls.Add(this.pbStudentImage);
-            resources.ApplyResources(this.pnlPictureContainer, "pnlPictureContainer");
-            this.pnlPictureContainer.Name = "pnlPictureContainer";
+            this.btnViewFullDetials.Click += new System.EventHandler(this.btnViewFullDetials_Click);
             // 
             // pbStudentImage
             // 

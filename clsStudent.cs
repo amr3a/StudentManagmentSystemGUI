@@ -8,7 +8,7 @@ using Newtonsoft.Json;
 namespace SimpleStudentManagementSystemScreen
 {
    
-    internal class clsStudent
+    public class clsStudent
     {
         private string FilePath = "E:\\Users\\amr7a\\Desktop\\ProgrammingAdviceCourse\\Course14\\SimpleStudentManagementSystemScreen\\Resources\\Data\\StudentsData.json";
 

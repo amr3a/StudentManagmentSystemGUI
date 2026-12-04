@@ -889,7 +889,7 @@
             // 
             // gbStudentPhoto
             // 
-            this.gbStudentPhoto.BackColor = System.Drawing.Color.WhiteSmoke;
+            this.gbStudentPhoto.BackColor = System.Drawing.Color.White;
             this.gbStudentPhoto.Controls.Add(this.btnRemove);
             this.gbStudentPhoto.Controls.Add(this.btnBrowse);
             this.gbStudentPhoto.Controls.Add(this.pbNewImage);

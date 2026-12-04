@@ -13,6 +13,7 @@ namespace SimpleStudentManagementSystemScreen
     public partial class frmMainScreen : Form
     {
         private frmAddNewStudent FrmAddNewStudent = new frmAddNewStudent();
+        private frmViewStudentDetails frmViewStudentDetails = new frmViewStudentDetails();
         private clsStudent student = new clsStudent();
         private void UpdateTotalStudents(uint TotalStudents) 
         {
@@ -99,6 +100,11 @@ namespace SimpleStudentManagementSystemScreen
                     ShowStudentInfo();
                 }
             }
+        }
+
+        private void btnViewFullDetials_Click(object sender, EventArgs e)
+        {
+            frmViewStudentDetails.ShowScreen(student);
         }
     }
 }

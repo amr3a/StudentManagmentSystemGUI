@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "E:\\Users\\amr7a\\Desktop\\ProgrammingAdviceCourse\\Course14\\SimpleStudentManagementSystemScreen\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{84B9DE4E-E5A4-478A-8AD2-CC4236E10872}|SimpleStudentManagementSystemScreen.csproj|e:\\users\\amr7a\\desktop\\programmingadvicecourse\\course14\\simplestudentmanagementsystemscreen\\frmviewstudentdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{84B9DE4E-E5A4-478A-8AD2-CC4236E10872}|SimpleStudentManagementSystemScreen.csproj|solutionrelative:frmviewstudentdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{84B9DE4E-E5A4-478A-8AD2-CC4236E10872}|SimpleStudentManagementSystemScreen.csproj|E:\\Users\\amr7a\\Desktop\\ProgrammingAdviceCourse\\Course14\\SimpleStudentManagementSystemScreen\\frmmainscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{84B9DE4E-E5A4-478A-8AD2-CC4236E10872}|SimpleStudentManagementSystemScreen.csproj|solutionrelative:frmmainscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -11,24 +15,28 @@
       "RelativeMoniker": "D:0:0:{84B9DE4E-E5A4-478A-8AD2-CC4236E10872}|SimpleStudentManagementSystemScreen.csproj|solutionrelative:frmaddnewstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{84B9DE4E-E5A4-478A-8AD2-CC4236E10872}|SimpleStudentManagementSystemScreen.csproj|E:\\Users\\amr7a\\Desktop\\ProgrammingAdviceCourse\\Course14\\SimpleStudentManagementSystemScreen\\frmaddnewstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{84B9DE4E-E5A4-478A-8AD2-CC4236E10872}|SimpleStudentManagementSystemScreen.csproj|solutionrelative:frmaddnewstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{84B9DE4E-E5A4-478A-8AD2-CC4236E10872}|SimpleStudentManagementSystemScreen.csproj|E:\\Users\\amr7a\\Desktop\\ProgrammingAdviceCourse\\Course14\\SimpleStudentManagementSystemScreen\\clsstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{84B9DE4E-E5A4-478A-8AD2-CC4236E10872}|SimpleStudentManagementSystemScreen.csproj|solutionrelative:clsstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{84B9DE4E-E5A4-478A-8AD2-CC4236E10872}|SimpleStudentManagementSystemScreen.csproj|E:\\Users\\amr7a\\Desktop\\ProgrammingAdviceCourse\\Course14\\SimpleStudentManagementSystemScreen\\frmmainscreen.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{84B9DE4E-E5A4-478A-8AD2-CC4236E10872}|SimpleStudentManagementSystemScreen.csproj|solutionrelative:frmmainscreen.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{84B9DE4E-E5A4-478A-8AD2-CC4236E10872}|SimpleStudentManagementSystemScreen.csproj|e:\\users\\amr7a\\desktop\\programmingadvicecourse\\course14\\simplestudentmanagementsystemscreen\\frmmainscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{84B9DE4E-E5A4-478A-8AD2-CC4236E10872}|SimpleStudentManagementSystemScreen.csproj|solutionrelative:frmmainscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{84B9DE4E-E5A4-478A-8AD2-CC4236E10872}|SimpleStudentManagementSystemScreen.csproj|E:\\Users\\amr7a\\Desktop\\ProgrammingAdviceCourse\\Course14\\SimpleStudentManagementSystemScreen\\frmviewstudentdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84B9DE4E-E5A4-478A-8AD2-CC4236E10872}|SimpleStudentManagementSystemScreen.csproj|solutionrelative:frmviewstudentdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{84B9DE4E-E5A4-478A-8AD2-CC4236E10872}|SimpleStudentManagementSystemScreen.csproj|E:\\Users\\amr7a\\Desktop\\ProgrammingAdviceCourse\\Course14\\SimpleStudentManagementSystemScreen\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{84B9DE4E-E5A4-478A-8AD2-CC4236E10872}|SimpleStudentManagementSystemScreen.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{84B9DE4E-E5A4-478A-8AD2-CC4236E10872}|SimpleStudentManagementSystemScreen.csproj|E:\\Users\\amr7a\\Desktop\\ProgrammingAdviceCourse\\Course14\\SimpleStudentManagementSystemScreen\\frmaddnewstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{84B9DE4E-E5A4-478A-8AD2-CC4236E10872}|SimpleStudentManagementSystemScreen.csproj|solutionrelative:frmaddnewstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{84B9DE4E-E5A4-478A-8AD2-CC4236E10872}|SimpleStudentManagementSystemScreen.csproj|E:\\Users\\amr7a\\Desktop\\ProgrammingAdviceCourse\\Course14\\SimpleStudentManagementSystemScreen\\frmviewstudentdetails.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84B9DE4E-E5A4-478A-8AD2-CC4236E10872}|SimpleStudentManagementSystemScreen.csproj|solutionrelative:frmviewstudentdetails.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84B9DE4E-E5A4-478A-8AD2-CC4236E10872}|SimpleStudentManagementSystemScreen.csproj|E:\\Users\\amr7a\\Desktop\\ProgrammingAdviceCourse\\Course14\\SimpleStudentManagementSystemScreen\\frmmainscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{84B9DE4E-E5A4-478A-8AD2-CC4236E10872}|SimpleStudentManagementSystemScreen.csproj|solutionrelative:frmmainscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -38,7 +46,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Bookmark",
@@ -54,7 +62,45 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 7,
+              "Title": "frmViewStudentDetails.Designer.cs",
+              "DocumentMoniker": "E:\\Users\\amr7a\\Desktop\\ProgrammingAdviceCourse\\Course14\\SimpleStudentManagementSystemScreen\\frmViewStudentDetails.Designer.cs",
+              "RelativeDocumentMoniker": "frmViewStudentDetails.Designer.cs",
+              "ToolTip": "E:\\Users\\amr7a\\Desktop\\ProgrammingAdviceCourse\\Course14\\SimpleStudentManagementSystemScreen\\frmViewStudentDetails.Designer.cs",
+              "RelativeToolTip": "frmViewStudentDetails.Designer.cs",
+              "ViewState": "AgIAAKkAAAAAAAAAAAAEwLIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T10:58:28.799Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmViewStudentDetails.cs",
+              "DocumentMoniker": "E:\\Users\\amr7a\\Desktop\\ProgrammingAdviceCourse\\Course14\\SimpleStudentManagementSystemScreen\\frmViewStudentDetails.cs",
+              "RelativeDocumentMoniker": "frmViewStudentDetails.cs",
+              "ToolTip": "E:\\Users\\amr7a\\Desktop\\ProgrammingAdviceCourse\\Course14\\SimpleStudentManagementSystemScreen\\frmViewStudentDetails.cs",
+              "RelativeToolTip": "frmViewStudentDetails.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwBoAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T10:58:18.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmViewStudentDetails.cs [Design]",
+              "DocumentMoniker": "E:\\Users\\amr7a\\Desktop\\ProgrammingAdviceCourse\\Course14\\SimpleStudentManagementSystemScreen\\frmViewStudentDetails.cs",
+              "RelativeDocumentMoniker": "frmViewStudentDetails.cs",
+              "ToolTip": "E:\\Users\\amr7a\\Desktop\\ProgrammingAdviceCourse\\Course14\\SimpleStudentManagementSystemScreen\\frmViewStudentDetails.cs [Design]",
+              "RelativeToolTip": "frmViewStudentDetails.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T10:08:29.661Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "frmMainScreen.cs [Design]",
               "DocumentMoniker": "E:\\Users\\amr7a\\Desktop\\ProgrammingAdviceCourse\\Course14\\SimpleStudentManagementSystemScreen\\frmMainScreen.cs",
               "RelativeDocumentMoniker": "frmMainScreen.cs",
@@ -66,58 +112,45 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "frmMainScreen.Designer.cs",
-              "DocumentMoniker": "E:\\Users\\amr7a\\Desktop\\ProgrammingAdviceCourse\\Course14\\SimpleStudentManagementSystemScreen\\frmMainScreen.Designer.cs",
-              "RelativeDocumentMoniker": "frmMainScreen.Designer.cs",
-              "ToolTip": "E:\\Users\\amr7a\\Desktop\\ProgrammingAdviceCourse\\Course14\\SimpleStudentManagementSystemScreen\\frmMainScreen.Designer.cs",
-              "RelativeToolTip": "frmMainScreen.Designer.cs",
-              "ViewState": "AgIAABIAAAAAAAAAAAAYwBYAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T11:55:58.142Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "Program.cs",
               "DocumentMoniker": "E:\\Users\\amr7a\\Desktop\\ProgrammingAdviceCourse\\Course14\\SimpleStudentManagementSystemScreen\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "E:\\Users\\amr7a\\Desktop\\ProgrammingAdviceCourse\\Course14\\SimpleStudentManagementSystemScreen\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-25T16:17:41.54Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "clsStudent.cs",
               "DocumentMoniker": "E:\\Users\\amr7a\\Desktop\\ProgrammingAdviceCourse\\Course14\\SimpleStudentManagementSystemScreen\\clsStudent.cs",
               "RelativeDocumentMoniker": "clsStudent.cs",
               "ToolTip": "E:\\Users\\amr7a\\Desktop\\ProgrammingAdviceCourse\\Course14\\SimpleStudentManagementSystemScreen\\clsStudent.cs",
               "RelativeToolTip": "clsStudent.cs",
-              "ViewState": "AgIAAIwAAAAAAAAAAAAiwFsAAAARAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-26T11:17:24.831Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "frmMainScreen.cs",
               "DocumentMoniker": "E:\\Users\\amr7a\\Desktop\\ProgrammingAdviceCourse\\Course14\\SimpleStudentManagementSystemScreen\\frmMainScreen.cs",
               "RelativeDocumentMoniker": "frmMainScreen.cs",
               "ToolTip": "E:\\Users\\amr7a\\Desktop\\ProgrammingAdviceCourse\\Course14\\SimpleStudentManagementSystemScreen\\frmMainScreen.cs",
               "RelativeToolTip": "frmMainScreen.cs",
-              "ViewState": "AgIAAEYAAAAAAAAAAAApwFcAAAAIAAAAAAAAAA==",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAmwGoAAAA2AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-19T13:35:09.553Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 3,
               "Title": "frmAddNewStudent.cs [Design]",
               "DocumentMoniker": "E:\\Users\\amr7a\\Desktop\\ProgrammingAdviceCourse\\Course14\\SimpleStudentManagementSystemScreen\\frmAddNewStudent.cs",
               "RelativeDocumentMoniker": "frmAddNewStudent.cs",
@@ -129,13 +162,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "frmAddNewStudent.cs",
               "DocumentMoniker": "E:\\Users\\amr7a\\Desktop\\ProgrammingAdviceCourse\\Course14\\SimpleStudentManagementSystemScreen\\frmAddNewStudent.cs",
               "RelativeDocumentMoniker": "frmAddNewStudent.cs",
               "ToolTip": "E:\\Users\\amr7a\\Desktop\\ProgrammingAdviceCourse\\Course14\\SimpleStudentManagementSystemScreen\\frmAddNewStudent.cs",
               "RelativeToolTip": "frmAddNewStudent.cs",
-              "ViewState": "AgIAACMAAAAAAAAAAAAmwEEAAAAiAAAAAAAAAA==",
+              "ViewState": "AgIAACYAAAAAAAAAAAAmwDoAAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-28T01:32:58.529Z",
               "EditorCaption": ""
