@@ -15,6 +15,22 @@ namespace SimpleStudentManagementSystemScreen
         private frmAddNewStudent FrmAddNewStudent = new frmAddNewStudent();
         private frmViewStudentDetails frmViewStudentDetails = new frmViewStudentDetails();
         private clsStudent student = new clsStudent();
+        private bool IsStudentsListEmpty()
+        {
+            return lvwStudentsList.Items.Count == 0;
+        }
+        private void LoadDefualtData()
+        {
+            if(IsStudentsListEmpty())
+            {
+                return;
+            }
+
+            lvwStudentsList.Items[0].Selected = true;
+            lvwStudentsList.Items[0].Focused = true;
+            lvwStudentsList.Focus();
+
+        }
         private void UpdateTotalStudents(uint TotalStudents) 
         {
             lblStudentNumbers.Text = TotalStudents.ToString();
@@ -63,12 +79,14 @@ namespace SimpleStudentManagementSystemScreen
             btnAddNewStudent.Image = new Bitmap(PlusIcon_20x20, 15, 15);
 
             LoadStudentsIntoStudentsViewList();
+            LoadDefualtData();
         }
 
         private void btnAddNewStudent_Click(object sender, EventArgs e)
         {
             FrmAddNewStudent.ShowDialog(this);
             LoadStudentsIntoStudentsViewList();
+            lvwStudentsList.Items.las
         }
         private void ShowStudentInfo()
         {
@@ -104,7 +122,14 @@ namespace SimpleStudentManagementSystemScreen
 
         private void btnViewFullDetials_Click(object sender, EventArgs e)
         {
-            frmViewStudentDetails.ShowScreen(student);
+            student = frmViewStudentDetails.ShowScreen(student);
+            ShowStudentInfo();
+            LoadStudentsIntoStudentsViewList();
+        }
+
+        private void btnRefresh_Click(object sender, EventArgs e)
+        {
+            LoadDefualtData();
         }
     }
 }

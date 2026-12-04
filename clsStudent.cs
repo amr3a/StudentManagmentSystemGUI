@@ -76,7 +76,24 @@ namespace SimpleStudentManagementSystemScreen
             this._Status = "";
             this._PhotoLocation = "";
         }
+        private void _SaveStudentDataIntoFile(List<clsStudent> students)
+        {
+            string WriteJson = JsonConvert.SerializeObject(students, Formatting.Indented);
+            File.WriteAllText(FilePath, WriteJson);
+        }
+        private List<clsStudent> _LoadStudentsDataFromFile()
+        {
+            string ReadJson = File.ReadAllText(FilePath);
+            List<clsStudent> students = new List<clsStudent>();
+            if (string.IsNullOrEmpty(ReadJson))
+            {
+                return students;
+            }
 
+            students = JsonConvert.DeserializeObject<List<clsStudent>>(ReadJson);
+
+            return students;
+        }
         public bool IsEmpty()
         {
             return this._ID == "ST-000";
@@ -122,36 +139,23 @@ namespace SimpleStudentManagementSystemScreen
         }
         public void AddNew()
         {
-            string ReadJson = File.ReadAllText(FilePath);
-            List<clsStudent> students = new List<clsStudent>();
-
-            if(string.IsNullOrEmpty(ReadJson))
+            List<clsStudent> students = _LoadStudentsDataFromFile();
+            if (students.Count == 0)
             {
               this._ID += "1";
             }
             else
             {
-                students = JsonConvert.DeserializeObject<List<clsStudent>>(ReadJson);
                 GenerateID(students.Last()._ID);
             }
 
             students.Add(this);
 
-            string WriteJson = JsonConvert.SerializeObject(students, Formatting.Indented);
-            File.WriteAllText(FilePath, WriteJson);
+            _SaveStudentDataIntoFile(students);
         }
         public List<clsStudent> GetAllStudents()
         {
-            string ReadJson = File.ReadAllText(FilePath);
-            List<clsStudent> students = new List<clsStudent>();
-            if (string.IsNullOrEmpty(ReadJson))
-            {
-                return students;
-            }
-
-            students = JsonConvert.DeserializeObject<List<clsStudent>>(ReadJson);
-
-            return students;
+            return _LoadStudentsDataFromFile();
         }
         public clsStudent Find(string ID)
         {
@@ -165,6 +169,23 @@ namespace SimpleStudentManagementSystemScreen
             }
 
             return new clsStudent();
+        }
+        public bool Update()
+        {
+            List<clsStudent> students = GetAllStudents();
+            bool DataUpdated = false;
+            for (int i = 0; i < students.Count; i++)
+            {
+                if (students[i]._ID == this._ID)
+                {
+                    students[i] = this;
+                    DataUpdated = true;
+                }
+            }
+
+            _SaveStudentDataIntoFile(students);
+
+            return DataUpdated;
         }
     }
 }

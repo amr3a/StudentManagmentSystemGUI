@@ -943,6 +943,10 @@
             this.pbNewImage.TabIndex = 2;
             this.pbNewImage.TabStop = false;
             // 
+            // ofdBrowseStudentImage
+            // 
+            this.ofdBrowseStudentImage.Title = "Choose Student`s Photo";
+            // 
             // frmAddNewStudent
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 17F);

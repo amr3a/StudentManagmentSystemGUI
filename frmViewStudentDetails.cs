@@ -12,11 +12,13 @@ namespace SimpleStudentManagementSystemScreen
 {
     public partial class frmViewStudentDetails : Form
     {
+        clsStudent student = new clsStudent();
+        frmUpdateStudent UpdateStudentScreen = new frmUpdateStudent();
         public frmViewStudentDetails()
         {
             InitializeComponent();
         }
-        public void SetStudentData(clsStudent student)
+        public void SetStudentData()
         {
             lblStudentName.Text = student._Name;
             lblStudentID.Text = student._ID;
@@ -29,18 +31,26 @@ namespace SimpleStudentManagementSystemScreen
             lblStudentAcademicLevel.Text = student._AcademicLevel;
             lblStudentStatus.Text = student._Status;
             lblStudentGender.Text = student._Gender;
+            lblStudentAddress.Text = student._Address;
             lblStudentEnrollmentDate.Text = student._EnrollmentDate.ToString("MM/dd/yyyy");
         }
-        public void ShowScreen(clsStudent student)
+        public clsStudent ShowScreen(clsStudent Student)
         {
-            SetStudentData(student);
+            student = Student;
+            SetStudentData();
             this.ShowDialog();
-           
+            return student;
         }
 
         private void btnClose_Click(object sender, EventArgs e)
         {
             this.Close();
+        }
+
+        private void btnEditStudent_Click(object sender, EventArgs e)
+        {
+            this.Close();
+            student = UpdateStudentScreen.ShowScreen(student);
         }
     }
 }

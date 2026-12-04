@@ -198,6 +198,7 @@
             this.btnEditStudent.TabIndex = 4;
             this.btnEditStudent.Text = "Edit Student";
             this.btnEditStudent.UseVisualStyleBackColor = false;
+            this.btnEditStudent.Click += new System.EventHandler(this.btnEditStudent_Click);
             // 
             // pnlLeftConatiner
             // 
