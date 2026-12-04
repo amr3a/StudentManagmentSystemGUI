@@ -69,7 +69,36 @@ namespace SimpleStudentManagementSystemScreen
             FrmAddNewStudent.ShowDialog(this);
             LoadStudentsIntoStudentsViewList();
         }
+        private void ShowStudentInfo()
+        {
+            pbStudentImage.ImageLocation = student._PhotoLocation;
+            txtStudentName.Text = student._Name;
+            txtBrithdate.Text = student._Brithdate.ToString("MM/dd/yyyy");
+            txtEmail.Text = student._Email;
+            txtDepartment.Text = student._Department;
+            txtStudentID.Text = student._ID;
+            txtAge.Text = student.GetAge();
+            txtPhoneNumber.Text = student._PhoneNumber;
+            txtAdemicLevel.Text = student._AcademicLevel;
+            txtStatus.Text = student._Status;
+            txtGender.Text = student._Gender;
+            txtEnrollmentDate.Text = student._EnrollmentDate.ToString("MM/dd/yyyy");
+        }
+        private void lvwStudentsList_ItemSelectionChanged(object sender, ListViewItemSelectionChangedEventArgs e)
+        {
+            if(e.IsSelected)
+            {
+                student = student.Find(e.Item.SubItems[0].Text);
 
-        
+                if(student.IsEmpty())
+                {
+                    Application.Exit();
+                }
+                else
+                {
+                    ShowStudentInfo();
+                }
+            }
+        }
     }
 }

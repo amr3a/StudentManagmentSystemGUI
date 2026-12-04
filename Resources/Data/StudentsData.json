@@ -26,5 +26,19 @@
     "_EnrollmentDate": "2022-09-03T00:00:00",
     "_Status": "Graduated",
     "_PhotoLocation": "E:\\Users\\amr7a\\Desktop\\ProgrammingAdviceCourse\\Course14\\SimpleStudentManagementSystemScreen\\Resources\\Images\\FemaleStudent.jpg"
+  },
+  {
+    "_ID": "ST-0003",
+    "_Name": "Sami Hiader Ahmed Mohammed",
+    "_Brithdate": "2003-12-04T00:00:00",
+    "_Gender": "Male",
+    "_Email": "SamiMohammed@gmail.com",
+    "_PhoneNumber": "+967730331231",
+    "_Address": "Taiz - Alhoban ",
+    "_Department": "Computer Science",
+    "_AcademicLevel": "Fourth Level",
+    "_EnrollmentDate": "2022-09-03T00:00:00",
+    "_Status": "Active",
+    "_PhotoLocation": "E:\\Users\\amr7a\\Desktop\\ProgrammingAdviceCourse\\Course14\\SimpleStudentManagementSystemScreen\\Resources\\Images\\MaleStudent.jpg"
   }
 ]

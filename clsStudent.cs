@@ -61,6 +61,7 @@ namespace SimpleStudentManagementSystemScreen
         public string _Status { get; set; }
         public string _PhotoLocation { get; set; }
         
+
         public clsStudent()
         {
             this._ID = "ST-000";
@@ -74,6 +75,26 @@ namespace SimpleStudentManagementSystemScreen
             this._EnrollmentDate = DateTime.Today;
             this._Status = "";
             this._PhotoLocation = "";
+        }
+
+        public bool IsEmpty()
+        {
+            return this._ID == "ST-000";
+        }
+        public string GetAge()
+        {
+            int age = DateTime.Today.Year - _Brithdate.Year;
+
+            if(DateTime.Today.Month < _Brithdate.Month)
+            {
+                age--;
+            }
+            else if (DateTime.Today.Month == _Brithdate.Month && DateTime.Today.Day < _Brithdate.Day)
+            {
+                age--;
+            }
+
+            return age.ToString();
         }
         public clsStudent(string name,DateTime brithdate, string gender, string email, 
             string phoneNumber, string address, string department, string academicLevel,
@@ -132,6 +153,18 @@ namespace SimpleStudentManagementSystemScreen
 
             return students;
         }
+        public clsStudent Find(string ID)
+        {
+            List<clsStudent> students = GetAllStudents();
 
+            foreach(clsStudent student in students) 
+            {
+                if (student._ID == ID)
+                    return student;
+                
+            }
+
+            return new clsStudent();
+        }
     }
 }

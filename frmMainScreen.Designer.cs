@@ -87,7 +87,7 @@
             this.txtStatus = new System.Windows.Forms.TextBox();
             this.panel22 = new System.Windows.Forms.Panel();
             this.panel24 = new System.Windows.Forms.Panel();
-            this.label6 = new System.Windows.Forms.Label();
+            this.lblEnrollmentDate = new System.Windows.Forms.Label();
             this.panel25 = new System.Windows.Forms.Panel();
             this.lblGender = new System.Windows.Forms.Label();
             this.panel26 = new System.Windows.Forms.Panel();
@@ -134,7 +134,7 @@
             this.pnlButtonContainer = new System.Windows.Forms.Panel();
             this.btnViewFullDetials = new System.Windows.Forms.Button();
             this.pnlPictureContainer = new System.Windows.Forms.Panel();
-            this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            this.pbStudentImage = new System.Windows.Forms.PictureBox();
             this.pnlHeader.SuspendLayout();
             this.pnlBtnsHeader.SuspendLayout();
             this.panel3.SuspendLayout();
@@ -194,7 +194,7 @@
             this.panel33.SuspendLayout();
             this.pnlButtonContainer.SuspendLayout();
             this.pnlPictureContainer.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pbStudentImage)).BeginInit();
             this.SuspendLayout();
             // 
             // pnlHeader
@@ -299,6 +299,7 @@
             this.lvwStudentsList.Scrollable = false;
             this.lvwStudentsList.UseCompatibleStateImageBehavior = false;
             this.lvwStudentsList.View = System.Windows.Forms.View.Details;
+            this.lvwStudentsList.ItemSelectionChanged += new System.Windows.Forms.ListViewItemSelectionChangedEventHandler(this.lvwStudentsList_ItemSelectionChanged);
             // 
             // chStudentID
             // 
@@ -603,15 +604,15 @@
             // 
             // panel24
             // 
-            this.panel24.Controls.Add(this.label6);
+            this.panel24.Controls.Add(this.lblEnrollmentDate);
             resources.ApplyResources(this.panel24, "panel24");
             this.panel24.Name = "panel24";
             // 
-            // label6
+            // lblEnrollmentDate
             // 
-            resources.ApplyResources(this.label6, "label6");
-            this.label6.ForeColor = System.Drawing.Color.DimGray;
-            this.label6.Name = "label6";
+            resources.ApplyResources(this.lblEnrollmentDate, "lblEnrollmentDate");
+            this.lblEnrollmentDate.ForeColor = System.Drawing.Color.DimGray;
+            this.lblEnrollmentDate.Name = "lblEnrollmentDate";
             // 
             // panel25
             // 
@@ -910,16 +911,16 @@
             // 
             // pnlPictureContainer
             // 
-            this.pnlPictureContainer.Controls.Add(this.pictureBox1);
+            this.pnlPictureContainer.Controls.Add(this.pbStudentImage);
             resources.ApplyResources(this.pnlPictureContainer, "pnlPictureContainer");
             this.pnlPictureContainer.Name = "pnlPictureContainer";
             // 
-            // pictureBox1
+            // pbStudentImage
             // 
-            resources.ApplyResources(this.pictureBox1, "pictureBox1");
-            this.pictureBox1.Image = global::SimpleStudentManagementSystemScreen.Properties.Resources.MaleStudent;
-            this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.TabStop = false;
+            resources.ApplyResources(this.pbStudentImage, "pbStudentImage");
+            this.pbStudentImage.Image = global::SimpleStudentManagementSystemScreen.Properties.Resources.MaleStudent;
+            this.pbStudentImage.Name = "pbStudentImage";
+            this.pbStudentImage.TabStop = false;
             // 
             // frmMainScreen
             // 
@@ -1021,7 +1022,7 @@
             this.panel33.ResumeLayout(false);
             this.pnlButtonContainer.ResumeLayout(false);
             this.pnlPictureContainer.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pbStudentImage)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -1058,7 +1059,7 @@
         private System.Windows.Forms.TextBox txtStatus;
         private System.Windows.Forms.Panel panel22;
         private System.Windows.Forms.Panel panel24;
-        private System.Windows.Forms.Label label6;
+        private System.Windows.Forms.Label lblEnrollmentDate;
         private System.Windows.Forms.Panel panel25;
         private System.Windows.Forms.Label lblGender;
         private System.Windows.Forms.Panel panel26;
@@ -1105,7 +1106,7 @@
         private System.Windows.Forms.Panel pnlButtonContainer;
         private System.Windows.Forms.Button btnViewFullDetials;
         private System.Windows.Forms.Panel pnlPictureContainer;
-        private System.Windows.Forms.PictureBox pictureBox1;
+        private System.Windows.Forms.PictureBox pbStudentImage;
         private System.Windows.Forms.Panel panel5;
         private System.Windows.Forms.Panel panel16;
         private System.Windows.Forms.GroupBox gbSearchFilter;
