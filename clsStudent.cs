@@ -60,7 +60,6 @@ namespace SimpleStudentManagementSystemScreen
         public DateTime _EnrollmentDate { get; set; }
         public string _Status { get; set; }
         public string _PhotoLocation { get; set; }
-        
 
         public clsStudent()
         {
@@ -180,6 +179,24 @@ namespace SimpleStudentManagementSystemScreen
                 {
                     students[i] = this;
                     DataUpdated = true;
+                }
+            }
+
+            _SaveStudentDataIntoFile(students);
+
+            return DataUpdated;
+        }
+
+        public bool Delete()
+        {
+            List<clsStudent> students = GetAllStudents();
+            bool DataUpdated = false;
+            for (int i = 0; i < students.Count; i++)
+            {
+                if (students[i]._ID == this._ID)
+                {
+                    students.Remove(students[i]);
+                     DataUpdated = true;
                 }
             }
 

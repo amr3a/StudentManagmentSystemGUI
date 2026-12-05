@@ -13,3 +13,4 @@ E:\Users\amr7a\Desktop\ProgrammingAdviceCourse\Course14\SimpleStudentManagementS
 E:\Users\amr7a\Desktop\ProgrammingAdviceCourse\Course14\SimpleStudentManagementSystemScreen\obj\Debug\SimpleSt.0546E91C.Up2Date
 E:\Users\amr7a\Desktop\ProgrammingAdviceCourse\Course14\SimpleStudentManagementSystemScreen\obj\Debug\SimpleStudentManagementSystemScreen.frmViewStudentDetails.resources
 E:\Users\amr7a\Desktop\ProgrammingAdviceCourse\Course14\SimpleStudentManagementSystemScreen\obj\Debug\SimpleStudentManagementSystemScreen.frmUpdateStudent.resources
+E:\Users\amr7a\Desktop\ProgrammingAdviceCourse\Course14\SimpleStudentManagementSystemScreen\obj\Debug\SimpleStudentManagementSystemScreen.frmMessageBox.resources

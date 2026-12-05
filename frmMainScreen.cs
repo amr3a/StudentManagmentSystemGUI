@@ -8,12 +8,15 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using static System.Windows.Forms.VisualStyles.VisualStyleElement;
 namespace SimpleStudentManagementSystemScreen
 {
     public partial class frmMainScreen : Form
     {
         private frmAddNewStudent FrmAddNewStudent = new frmAddNewStudent();
         private frmViewStudentDetails frmViewStudentDetails = new frmViewStudentDetails();
+        private frmUpdateStudent frmUpdateStudent = new frmUpdateStudent();
+        private frmMessageBox frmMessageBox = new frmMessageBox();
         private clsStudent student = new clsStudent();
         private bool IsStudentsListEmpty()
         {
@@ -78,6 +81,10 @@ namespace SimpleStudentManagementSystemScreen
 
             btnAddNewStudent.Image = new Bitmap(PlusIcon_20x20, 15, 15);
 
+            Image EyeIcon_1_20x20 = Properties.Resources.EyeIcon_1_20x20;
+
+            btnViewFullDetials.Image = new Bitmap(EyeIcon_1_20x20, 20, 20);
+
             LoadStudentsIntoStudentsViewList();
             LoadDefualtData();
         }
@@ -86,7 +93,7 @@ namespace SimpleStudentManagementSystemScreen
         {
             FrmAddNewStudent.ShowDialog(this);
             LoadStudentsIntoStudentsViewList();
-            lvwStudentsList.Items.las
+            
         }
         private void ShowStudentInfo()
         {
@@ -119,17 +126,58 @@ namespace SimpleStudentManagementSystemScreen
                 }
             }
         }
-
-        private void btnViewFullDetials_Click(object sender, EventArgs e)
+        private void ViewStudentDetails()
         {
             student = frmViewStudentDetails.ShowScreen(student);
             ShowStudentInfo();
             LoadStudentsIntoStudentsViewList();
+        }
+        private void btnViewFullDetials_Click(object sender, EventArgs e)
+        {
+            ViewStudentDetails();
         }
 
         private void btnRefresh_Click(object sender, EventArgs e)
         {
             LoadDefualtData();
         }
+
+        private bool IsThereSelectedSTudentsInList()
+        {
+            return lvwStudentsList.SelectedItems.Count == 0;
+        }
+        private void viewToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            ViewStudentDetails();
+        }
+        private void EditToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            student = frmUpdateStudent.ShowScreen(student);
+            ShowStudentInfo();
+        }
+        private void deleteStudentToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            frmMessageBox.ShowScreen(student);
+            LoadStudentsIntoStudentsViewList();
+            LoadDefualtData();
+        }
+        private void cmsStudentItem_Opening(object sender, CancelEventArgs e)
+        {
+            if (lvwStudentsList.SelectedItems.Count == 0)
+            {
+                viewToolStripMenuItem.Visible = false;
+                EditToolStripMenuItem.Visible = false;
+                deleteStudentToolStripMenuItem.Visible = false;
+
+            }
+            else
+            {
+                viewToolStripMenuItem.Visible = true;
+                EditToolStripMenuItem.Visible = true;
+                deleteStudentToolStripMenuItem.Visible = true;
+            }
+        }
+
+       
     }
 }

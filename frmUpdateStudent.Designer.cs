@@ -198,6 +198,7 @@
             this.btnRemove.TabIndex = 4;
             this.btnRemove.Text = "Remove";
             this.btnRemove.UseVisualStyleBackColor = false;
+            this.btnRemove.Click += new System.EventHandler(this.btnRemove_Click);
             // 
             // btnBrowse
             // 
@@ -224,7 +225,6 @@
             this.pbImage.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.pbImage.TabIndex = 2;
             this.pbImage.TabStop = false;
-            this.pbImage.LocationChanged += new System.EventHandler(this.pbImage_LocationChanged);
             // 
             // pnlLeftContainer
             // 

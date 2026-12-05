@@ -83,6 +83,36 @@ namespace SimpleStudentManagementSystemScreen.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap noun_Delete_4059731__700 {
+            get {
+                object obj = ResourceManager.GetObject("noun_Delete_4059731_@700", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap noun_Pencil_2774728__700 {
+            get {
+                object obj = ResourceManager.GetObject("noun_Pencil_2774728_@700", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap noun_Warning_5612520__700 {
+            get {
+                object obj = ResourceManager.GetObject("noun_Warning_5612520_@700", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap PlusIcon_20x20 {
             get {
                 object obj = ResourceManager.GetObject("PlusIcon_20x20", resourceCulture);

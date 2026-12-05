@@ -128,17 +128,17 @@ namespace SimpleStudentManagementSystemScreen
             if (ofdBrowseStudentImage.ShowDialog() == DialogResult.OK)
             {
                 pbImage.ImageLocation = ofdBrowseStudentImage.FileName;
-
+                student._PhotoLocation = pbImage.ImageLocation;
             }
         }
         private void btnRemove_Click(object sender, EventArgs e)
         {
             GetDefaultImage();
-        }
-
-        private void pbImage_LocationChanged(object sender, EventArgs e)
-        {
             student._PhotoLocation = pbImage.ImageLocation;
         }
+
+      
+
+      
     }
 }
