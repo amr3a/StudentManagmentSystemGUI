@@ -32,6 +32,8 @@
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmMainScreen));
             this.pnlHeader = new System.Windows.Forms.Panel();
             this.pnlBtnsHeader = new System.Windows.Forms.Panel();
+            this.btnAddNewStudent = new System.Windows.Forms.Button();
+            this.btnRefresh = new System.Windows.Forms.Button();
             this.panel3 = new System.Windows.Forms.Panel();
             this.panel36 = new System.Windows.Forms.Panel();
             this.lblStudentNumbers = new System.Windows.Forms.Label();
@@ -49,6 +51,9 @@
             this.chPhoneNumber = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
             this.chStatus = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
             this.cmsStudent = new System.Windows.Forms.ContextMenuStrip(this.components);
+            this.addStudentsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.viewToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.EditToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.deleteStudentToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.pnlSearchFilterContainer = new System.Windows.Forms.Panel();
             this.panel5 = new System.Windows.Forms.Panel();
@@ -133,13 +138,8 @@
             this.lblStudentName = new System.Windows.Forms.Label();
             this.panel33 = new System.Windows.Forms.Panel();
             this.pnlButtonContainer = new System.Windows.Forms.Panel();
-            this.pnlPictureContainer = new System.Windows.Forms.Panel();
-            this.addStudentsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.viewToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.EditToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.btnAddNewStudent = new System.Windows.Forms.Button();
-            this.btnRefresh = new System.Windows.Forms.Button();
             this.btnViewFullDetials = new System.Windows.Forms.Button();
+            this.pnlPictureContainer = new System.Windows.Forms.Panel();
             this.pbStudentImage = new System.Windows.Forms.PictureBox();
             this.pnlHeader.SuspendLayout();
             this.pnlBtnsHeader.SuspendLayout();
@@ -218,6 +218,24 @@
             this.pnlBtnsHeader.Controls.Add(this.btnRefresh);
             resources.ApplyResources(this.pnlBtnsHeader, "pnlBtnsHeader");
             this.pnlBtnsHeader.Name = "pnlBtnsHeader";
+            // 
+            // btnAddNewStudent
+            // 
+            resources.ApplyResources(this.btnAddNewStudent, "btnAddNewStudent");
+            this.btnAddNewStudent.BackColor = System.Drawing.Color.Gainsboro;
+            this.btnAddNewStudent.Image = global::SimpleStudentManagementSystemScreen.Properties.Resources.PlusIcon_20x20;
+            this.btnAddNewStudent.Name = "btnAddNewStudent";
+            this.btnAddNewStudent.UseVisualStyleBackColor = false;
+            this.btnAddNewStudent.Click += new System.EventHandler(this.btnAddNewStudent_Click);
+            // 
+            // btnRefresh
+            // 
+            this.btnRefresh.BackColor = System.Drawing.Color.Gainsboro;
+            resources.ApplyResources(this.btnRefresh, "btnRefresh");
+            this.btnRefresh.Image = global::SimpleStudentManagementSystemScreen.Properties.Resources.RefreshIcon;
+            this.btnRefresh.Name = "btnRefresh";
+            this.btnRefresh.UseVisualStyleBackColor = false;
+            this.btnRefresh.Click += new System.EventHandler(this.btnRefresh_Click);
             // 
             // panel3
             // 
@@ -335,6 +353,27 @@
             this.cmsStudent.Name = "contextMenuStrip1";
             resources.ApplyResources(this.cmsStudent, "cmsStudent");
             this.cmsStudent.Opening += new System.ComponentModel.CancelEventHandler(this.cmsStudentItem_Opening);
+            // 
+            // addStudentsToolStripMenuItem
+            // 
+            this.addStudentsToolStripMenuItem.Image = global::SimpleStudentManagementSystemScreen.Properties.Resources.PlusIcon_20x20;
+            this.addStudentsToolStripMenuItem.Name = "addStudentsToolStripMenuItem";
+            resources.ApplyResources(this.addStudentsToolStripMenuItem, "addStudentsToolStripMenuItem");
+            this.addStudentsToolStripMenuItem.Click += new System.EventHandler(this.addStudentsToolStripMenuItem_Click);
+            // 
+            // viewToolStripMenuItem
+            // 
+            this.viewToolStripMenuItem.Image = global::SimpleStudentManagementSystemScreen.Properties.Resources.EyeIcon_1_20x20;
+            this.viewToolStripMenuItem.Name = "viewToolStripMenuItem";
+            resources.ApplyResources(this.viewToolStripMenuItem, "viewToolStripMenuItem");
+            this.viewToolStripMenuItem.Click += new System.EventHandler(this.viewToolStripMenuItem_Click);
+            // 
+            // EditToolStripMenuItem
+            // 
+            this.EditToolStripMenuItem.Image = global::SimpleStudentManagementSystemScreen.Properties.Resources.noun_Pencil_2774728__700;
+            this.EditToolStripMenuItem.Name = "EditToolStripMenuItem";
+            resources.ApplyResources(this.EditToolStripMenuItem, "EditToolStripMenuItem");
+            this.EditToolStripMenuItem.Click += new System.EventHandler(this.EditToolStripMenuItem_Click);
             // 
             // deleteStudentToolStripMenuItem
             // 
@@ -910,50 +949,6 @@
             resources.ApplyResources(this.pnlButtonContainer, "pnlButtonContainer");
             this.pnlButtonContainer.Name = "pnlButtonContainer";
             // 
-            // pnlPictureContainer
-            // 
-            this.pnlPictureContainer.Controls.Add(this.pbStudentImage);
-            resources.ApplyResources(this.pnlPictureContainer, "pnlPictureContainer");
-            this.pnlPictureContainer.Name = "pnlPictureContainer";
-            // 
-            // addStudentsToolStripMenuItem
-            // 
-            this.addStudentsToolStripMenuItem.Image = global::SimpleStudentManagementSystemScreen.Properties.Resources.PlusIcon_20x20;
-            this.addStudentsToolStripMenuItem.Name = "addStudentsToolStripMenuItem";
-            resources.ApplyResources(this.addStudentsToolStripMenuItem, "addStudentsToolStripMenuItem");
-            // 
-            // viewToolStripMenuItem
-            // 
-            this.viewToolStripMenuItem.Image = global::SimpleStudentManagementSystemScreen.Properties.Resources.EyeIcon_1_20x20;
-            this.viewToolStripMenuItem.Name = "viewToolStripMenuItem";
-            resources.ApplyResources(this.viewToolStripMenuItem, "viewToolStripMenuItem");
-            this.viewToolStripMenuItem.Click += new System.EventHandler(this.viewToolStripMenuItem_Click);
-            // 
-            // EditToolStripMenuItem
-            // 
-            this.EditToolStripMenuItem.Image = global::SimpleStudentManagementSystemScreen.Properties.Resources.noun_Pencil_2774728__700;
-            this.EditToolStripMenuItem.Name = "EditToolStripMenuItem";
-            resources.ApplyResources(this.EditToolStripMenuItem, "EditToolStripMenuItem");
-            this.EditToolStripMenuItem.Click += new System.EventHandler(this.EditToolStripMenuItem_Click);
-            // 
-            // btnAddNewStudent
-            // 
-            resources.ApplyResources(this.btnAddNewStudent, "btnAddNewStudent");
-            this.btnAddNewStudent.BackColor = System.Drawing.Color.Gainsboro;
-            this.btnAddNewStudent.Image = global::SimpleStudentManagementSystemScreen.Properties.Resources.PlusIcon_20x20;
-            this.btnAddNewStudent.Name = "btnAddNewStudent";
-            this.btnAddNewStudent.UseVisualStyleBackColor = false;
-            this.btnAddNewStudent.Click += new System.EventHandler(this.btnAddNewStudent_Click);
-            // 
-            // btnRefresh
-            // 
-            this.btnRefresh.BackColor = System.Drawing.Color.Gainsboro;
-            resources.ApplyResources(this.btnRefresh, "btnRefresh");
-            this.btnRefresh.Image = global::SimpleStudentManagementSystemScreen.Properties.Resources.RefreshIcon;
-            this.btnRefresh.Name = "btnRefresh";
-            this.btnRefresh.UseVisualStyleBackColor = false;
-            this.btnRefresh.Click += new System.EventHandler(this.btnRefresh_Click);
-            // 
             // btnViewFullDetials
             // 
             this.btnViewFullDetials.BackColor = System.Drawing.Color.Gainsboro;
@@ -963,6 +958,12 @@
             this.btnViewFullDetials.Name = "btnViewFullDetials";
             this.btnViewFullDetials.UseVisualStyleBackColor = false;
             this.btnViewFullDetials.Click += new System.EventHandler(this.btnViewFullDetials_Click);
+            // 
+            // pnlPictureContainer
+            // 
+            this.pnlPictureContainer.Controls.Add(this.pbStudentImage);
+            resources.ApplyResources(this.pnlPictureContainer, "pnlPictureContainer");
+            this.pnlPictureContainer.Name = "pnlPictureContainer";
             // 
             // pbStudentImage
             // 

@@ -3082,9 +3082,6 @@
         D///+B////5//////////////////3////8=
 </value>
   </data>
-  <data name="$this.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
-    <value>NoControl</value>
-  </data>
   <data name="$this.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>3, 4, 3, 4</value>
   </data>
@@ -3139,12 +3136,6 @@
   <data name="&gt;&gt;chStatus.Type" xml:space="preserve">
     <value>System.Windows.Forms.ColumnHeader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
-  <data name="&gt;&gt;deleteStudentToolStripMenuItem.Name" xml:space="preserve">
-    <value>deleteStudentToolStripMenuItem</value>
-  </data>
-  <data name="&gt;&gt;deleteStudentToolStripMenuItem.Type" xml:space="preserve">
-    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
   <data name="&gt;&gt;addStudentsToolStripMenuItem.Name" xml:space="preserve">
     <value>addStudentsToolStripMenuItem</value>
   </data>
@@ -3161,6 +3152,12 @@
     <value>EditToolStripMenuItem</value>
   </data>
   <data name="&gt;&gt;EditToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;deleteStudentToolStripMenuItem.Name" xml:space="preserve">
+    <value>deleteStudentToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;deleteStudentToolStripMenuItem.Type" xml:space="preserve">
     <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;$this.Name" xml:space="preserve">

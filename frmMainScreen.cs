@@ -88,12 +88,15 @@ namespace SimpleStudentManagementSystemScreen
             LoadStudentsIntoStudentsViewList();
             LoadDefualtData();
         }
-
-        private void btnAddNewStudent_Click(object sender, EventArgs e)
+        private void AddNewStudent()
         {
             FrmAddNewStudent.ShowDialog(this);
             LoadStudentsIntoStudentsViewList();
-            
+        }
+        private void btnAddNewStudent_Click(object sender, EventArgs e)
+        {
+            AddNewStudent();
+
         }
         private void ShowStudentInfo()
         {
@@ -178,6 +181,9 @@ namespace SimpleStudentManagementSystemScreen
             }
         }
 
-       
+        private void addStudentsToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            AddNewStudent();
+        }
     }
 }

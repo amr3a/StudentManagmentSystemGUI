@@ -12,5 +12,19 @@
     "_EnrollmentDate": "2022-09-03T00:00:00",
     "_Status": "Active",
     "_PhotoLocation": "E:\\Users\\amr7a\\Desktop\\My Files\\photo.jpg"
+  },
+  {
+    "_ID": "ST-0002",
+    "_Name": "Ammar Abdulhabib Ahmed Mahyoub",
+    "_Brithdate": "2011-03-29T00:00:00",
+    "_Gender": "Male",
+    "_Email": "ammarhabib@gmail.com",
+    "_PhoneNumber": "+967780886168",
+    "_Address": "Taiz - Alhoban",
+    "_Department": "Business Administration",
+    "_AcademicLevel": "First Level",
+    "_EnrollmentDate": "2026-09-12T00:00:00",
+    "_Status": "Active",
+    "_PhotoLocation": "E:\\Users\\amr7a\\Desktop\\ProgrammingAdviceCourse\\Course14\\SimpleStudentManagementSystemScreen\\Resources\\Images\\MaleStudent.jpg"
   }
 ]
