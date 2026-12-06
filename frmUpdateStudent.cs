@@ -14,6 +14,7 @@ namespace SimpleStudentManagementSystemScreen
     public partial class frmUpdateStudent : Form
     {
         private clsStudent student = new clsStudent();
+        public bool IsDataUpdated = false;
         public frmUpdateStudent()
         {
             InitializeComponent();
@@ -70,7 +71,7 @@ namespace SimpleStudentManagementSystemScreen
 
         private void btnSave_Click(object sender, EventArgs e)
         {
-            student.Update();
+            IsDataUpdated = student.Update();
             this.Close();
         }
 

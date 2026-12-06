@@ -39,6 +39,10 @@
             this.lblStudentNumbers = new System.Windows.Forms.Label();
             this.btnTotalStudents = new System.Windows.Forms.Button();
             this.panel2 = new System.Windows.Forms.Panel();
+            this.panel38 = new System.Windows.Forms.Panel();
+            this.lblDevelopedby = new System.Windows.Forms.Label();
+            this.panel37 = new System.Windows.Forms.Panel();
+            this.lblShowedStudents = new System.Windows.Forms.Label();
             this.panel1 = new System.Windows.Forms.Panel();
             this.pnlStudentListContainer = new System.Windows.Forms.Panel();
             this.lvwStudentsList = new System.Windows.Forms.ListView();
@@ -141,15 +145,13 @@
             this.btnViewFullDetials = new System.Windows.Forms.Button();
             this.pnlPictureContainer = new System.Windows.Forms.Panel();
             this.pbStudentImage = new System.Windows.Forms.PictureBox();
-            this.lblShowedStudents = new System.Windows.Forms.Label();
-            this.panel37 = new System.Windows.Forms.Panel();
-            this.panel38 = new System.Windows.Forms.Panel();
-            this.lblDevelopedby = new System.Windows.Forms.Label();
             this.pnlHeader.SuspendLayout();
             this.pnlBtnsHeader.SuspendLayout();
             this.panel3.SuspendLayout();
             this.panel36.SuspendLayout();
             this.panel2.SuspendLayout();
+            this.panel38.SuspendLayout();
+            this.panel37.SuspendLayout();
             this.panel1.SuspendLayout();
             this.pnlStudentListContainer.SuspendLayout();
             this.cmsStudent.SuspendLayout();
@@ -207,8 +209,6 @@
             this.pnlButtonContainer.SuspendLayout();
             this.pnlPictureContainer.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pbStudentImage)).BeginInit();
-            this.panel37.SuspendLayout();
-            this.panel38.SuspendLayout();
             this.SuspendLayout();
             // 
             // pnlHeader
@@ -282,6 +282,32 @@
             this.panel2.Controls.Add(this.panel37);
             resources.ApplyResources(this.panel2, "panel2");
             this.panel2.Name = "panel2";
+            // 
+            // panel38
+            // 
+            this.panel38.Controls.Add(this.lblDevelopedby);
+            resources.ApplyResources(this.panel38, "panel38");
+            this.panel38.Name = "panel38";
+            // 
+            // lblDevelopedby
+            // 
+            resources.ApplyResources(this.lblDevelopedby, "lblDevelopedby");
+            this.lblDevelopedby.BackColor = System.Drawing.Color.RoyalBlue;
+            this.lblDevelopedby.ForeColor = System.Drawing.Color.White;
+            this.lblDevelopedby.Name = "lblDevelopedby";
+            // 
+            // panel37
+            // 
+            this.panel37.Controls.Add(this.lblShowedStudents);
+            resources.ApplyResources(this.panel37, "panel37");
+            this.panel37.Name = "panel37";
+            // 
+            // lblShowedStudents
+            // 
+            resources.ApplyResources(this.lblShowedStudents, "lblShowedStudents");
+            this.lblShowedStudents.BackColor = System.Drawing.Color.RoyalBlue;
+            this.lblShowedStudents.ForeColor = System.Drawing.Color.White;
+            this.lblShowedStudents.Name = "lblShowedStudents";
             // 
             // panel1
             // 
@@ -437,6 +463,7 @@
             this.btnClear.ForeColor = System.Drawing.Color.Black;
             this.btnClear.Name = "btnClear";
             this.btnClear.UseVisualStyleBackColor = false;
+            this.btnClear.Click += new System.EventHandler(this.btnClear_Click);
             // 
             // panel18
             // 
@@ -463,7 +490,7 @@
             resources.GetString("cmbAdemicLevelFilter.Items4"),
             resources.GetString("cmbAdemicLevelFilter.Items5")});
             this.cmbAdemicLevelFilter.Name = "cmbAdemicLevelFilter";
-            this.cmbAdemicLevelFilter.SelectedIndexChanged += new System.EventHandler(this.cmbAdemicLevelFilter_SelectedIndexChanged);
+            this.cmbAdemicLevelFilter.SelectedValueChanged += new System.EventHandler(this.FilterStudentByDepartment_AdemicLevel);
             // 
             // panel31
             // 
@@ -503,7 +530,7 @@
             resources.GetString("cmbDepartmentsFilter.Items5"),
             resources.GetString("cmbDepartmentsFilter.Items6")});
             this.cmbDepartmentsFilter.Name = "cmbDepartmentsFilter";
-            this.cmbDepartmentsFilter.SelectedValueChanged += new System.EventHandler(this.cmbDepartmentsFilter_SelectedValueChanged);
+            this.cmbDepartmentsFilter.SelectedValueChanged += new System.EventHandler(this.FilterStudentByDepartment_AdemicLevel);
             // 
             // panel29
             // 
@@ -990,32 +1017,6 @@
             this.pbStudentImage.Name = "pbStudentImage";
             this.pbStudentImage.TabStop = false;
             // 
-            // lblShowedStudents
-            // 
-            resources.ApplyResources(this.lblShowedStudents, "lblShowedStudents");
-            this.lblShowedStudents.BackColor = System.Drawing.Color.RoyalBlue;
-            this.lblShowedStudents.ForeColor = System.Drawing.Color.White;
-            this.lblShowedStudents.Name = "lblShowedStudents";
-            // 
-            // panel37
-            // 
-            this.panel37.Controls.Add(this.lblShowedStudents);
-            resources.ApplyResources(this.panel37, "panel37");
-            this.panel37.Name = "panel37";
-            // 
-            // panel38
-            // 
-            this.panel38.Controls.Add(this.lblDevelopedby);
-            resources.ApplyResources(this.panel38, "panel38");
-            this.panel38.Name = "panel38";
-            // 
-            // lblDevelopedby
-            // 
-            resources.ApplyResources(this.lblDevelopedby, "lblDevelopedby");
-            this.lblDevelopedby.BackColor = System.Drawing.Color.RoyalBlue;
-            this.lblDevelopedby.ForeColor = System.Drawing.Color.White;
-            this.lblDevelopedby.Name = "lblDevelopedby";
-            // 
             // frmMainScreen
             // 
             resources.ApplyResources(this, "$this");
@@ -1034,6 +1035,10 @@
             this.panel36.ResumeLayout(false);
             this.panel36.PerformLayout();
             this.panel2.ResumeLayout(false);
+            this.panel38.ResumeLayout(false);
+            this.panel38.PerformLayout();
+            this.panel37.ResumeLayout(false);
+            this.panel37.PerformLayout();
             this.panel1.ResumeLayout(false);
             this.pnlStudentListContainer.ResumeLayout(false);
             this.cmsStudent.ResumeLayout(false);
@@ -1119,10 +1124,6 @@
             this.pnlButtonContainer.ResumeLayout(false);
             this.pnlPictureContainer.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.pbStudentImage)).EndInit();
-            this.panel37.ResumeLayout(false);
-            this.panel37.PerformLayout();
-            this.panel38.ResumeLayout(false);
-            this.panel38.PerformLayout();
             this.ResumeLayout(false);
 
         }

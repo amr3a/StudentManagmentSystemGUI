@@ -48,7 +48,6 @@ namespace SimpleStudentManagementSystemScreen
             item.SubItems.Add(student._AcademicLevel.Trim());
             item.SubItems.Add(student._PhoneNumber.Trim());
             item.SubItems.Add(student._Status.Trim());
-            item.SubItems[7].ForeColor = Color.Red;
             lvwStudentsList.Items.Add(item);
 
         }
@@ -66,20 +65,29 @@ namespace SimpleStudentManagementSystemScreen
                 AddStudentDataIntoListViewItem(student);
             }
 
-            UpdateTotalStudents(Convert.ToUInt32(students.Count));
+            UpdateTotalStudents(Convert.ToUInt32(lvwStudentsList.Items.Count));
             UpdateShowedStudnts();
         }
-
+        private void AddNewStudentsIntoList()
+        {
+            AddStudentDataIntoListViewItem(student);
+            UpdateTotalStudents(Convert.ToUInt32(lvwStudentsList.Items.Count));
+            UpdateShowedStudnts();
+        }
         public frmMainScreen()
         {
             InitializeComponent();
             FrmAddNewStudent.StartPosition = FormStartPosition.CenterParent;
-         
+            
         }
         private void DefualFiltertValues()
         {
-            cmbAdemicLevelFilter.SelectedIndex = 0;
-            cmbDepartmentsFilter.SelectedIndex = 0;
+            cmbDepartmentsFilter.Text = "All Departments".Trim();
+            cmbAdemicLevelFilter.Text = "All Levels".Trim();
+            txtNameFilter.Text = txtNameFilter.Tag.ToString().Trim();
+            txtStudentIDFilter.Text = txtStudentIDFilter.Tag.ToString().Trim();
+            txtStudentIDFilter.ForeColor = txtNameFilter.ForeColor = Color.DarkGray;
+   
         }
         private void frmMainScreen_Load(object sender, EventArgs e)
         {
@@ -96,7 +104,7 @@ namespace SimpleStudentManagementSystemScreen
 
             LoadStudentsIntoStudentsViewList();
             LoadDefualtData();
-            DefualFiltertValues();
+         
         }
         private void FoucsOnNewStudent()
         {
@@ -107,9 +115,17 @@ namespace SimpleStudentManagementSystemScreen
         }
         private void AddNewStudent()
         {
-            FrmAddNewStudent.ShowDialog(this);
-            LoadStudentsIntoStudentsViewList();
-            FoucsOnNewStudent();
+            student = FrmAddNewStudent.ShowScreen();
+            if (student.IsEmpty())
+            {
+              LoadDefualtData();
+            }
+            else
+            {
+              AddNewStudentsIntoList();
+              FoucsOnNewStudent();
+            }
+        
         }
         private void btnAddNewStudent_Click(object sender, EventArgs e)
         {
@@ -149,9 +165,13 @@ namespace SimpleStudentManagementSystemScreen
         }
         private void ViewStudentDetails()
         {
-            student = frmViewStudentDetails.ShowScreen(student);
-            ShowStudentInfo();
-            LoadStudentsIntoStudentsViewList();
+          if(frmViewStudentDetails.ShowScreen(student))
+          {
+             ShowStudentInfo();
+             LoadStudentsIntoStudentsViewList();
+
+          }
+    
         }
         private void btnViewFullDetials_Click(object sender, EventArgs e)
         {
@@ -229,54 +249,33 @@ namespace SimpleStudentManagementSystemScreen
         {
             ChangeTextBoxValue((System.Windows.Forms.TextBox)sender);
         }
-
-        private void FilterStudentsByDepartment()
+        private void LoadStudentsByDepartment_AdemicLevel(bool AllDepartments, bool AllLevels)
         {
             lvwStudentsList.Items.Clear();
             List<clsStudent> students = student.GetAllStudents();
 
             foreach (clsStudent student in students)
             {
-                if(cmbDepartmentsFilter.SelectedItem.ToString() == student._Department)
-                    AddStudentDataIntoListViewItem(student);
+                if(AllDepartments)
+                {
+                    if (cmbAdemicLevelFilter.SelectedItem.ToString() == student._AcademicLevel)
+                        AddStudentDataIntoListViewItem(student);
+                }
+                else if(AllLevels)
+                {
+                    if (cmbDepartmentsFilter.SelectedItem.ToString() == student._Department)
+                        AddStudentDataIntoListViewItem(student);
+                }
+                else
+                {
+                    if (cmbDepartmentsFilter.SelectedItem.ToString() == student._Department && cmbAdemicLevelFilter.SelectedItem.ToString() == student._AcademicLevel)
+                        AddStudentDataIntoListViewItem(student);
+                }
+               
             }
             UpdateShowedStudnts();
         }
-        private void cmbDepartmentsFilter_SelectedValueChanged(object sender, EventArgs e)
-        {
-            if(cmbDepartmentsFilter.SelectedItem.ToString().Trim() == "All Departments".Trim())
-            {
-                LoadStudentsIntoStudentsViewList();
-            }
-            else
-            {
-                FilterStudentsByDepartment();
-            }
-           
-        }
-        private void FilterStudentsByAcademicLevels()
-        {
-            lvwStudentsList.Items.Clear();
-            List<clsStudent> students = student.GetAllStudents();
 
-            foreach (clsStudent student in students)
-            {
-                if (cmbAdemicLevelFilter.SelectedItem.ToString() == student._AcademicLevel)
-                    AddStudentDataIntoListViewItem(student);
-            }
-            UpdateShowedStudnts();
-        }
-        private void cmbAdemicLevelFilter_SelectedIndexChanged(object sender, EventArgs e)
-        {
-            if (cmbAdemicLevelFilter.SelectedItem.ToString().Trim() == "All Levels".Trim())
-            {
-                LoadStudentsIntoStudentsViewList();
-            }
-            else
-            {
-                FilterStudentsByAcademicLevels();
-            }
-        }
         private void SearchByName()
         {
             lvwStudentsList.Items.Clear();
@@ -318,6 +317,41 @@ namespace SimpleStudentManagementSystemScreen
             }
             else
                 SearchByStudentID();
+        }
+
+        private void FilterStudentByDepartment_AdemicLevel(object sender, EventArgs e)
+        {
+            bool IsAllDepartmentsOrNull = (cmbDepartmentsFilter.SelectedItem == null);
+            bool IsAllLevelsOrNull = (cmbAdemicLevelFilter.SelectedItem == null);
+            if (cmbDepartmentsFilter.SelectedItem.ToString() == "All Departments".Trim() && IsAllLevelsOrNull)
+            {
+                LoadStudentsIntoStudentsViewList();
+            }
+            else if(IsAllDepartmentsOrNull && cmbAdemicLevelFilter.SelectedItem.ToString().Trim() == "All Levels".Trim())
+            {
+                LoadStudentsIntoStudentsViewList();
+            }
+            else if(cmbDepartmentsFilter.SelectedItem.ToString() == "All Departments".Trim() && cmbAdemicLevelFilter.SelectedItem.ToString().Trim() == "All Levels".Trim())
+            {
+                LoadStudentsIntoStudentsViewList();
+            }
+            else if (cmbDepartmentsFilter.SelectedItem.ToString().Trim() == "All Departments".Trim())
+            {
+                LoadStudentsByDepartment_AdemicLevel(true, false);
+            }
+            else if (cmbAdemicLevelFilter.SelectedItem.ToString().Trim() == "All Levels")
+            {
+                LoadStudentsByDepartment_AdemicLevel(false, true);
+            }
+            else
+            {
+                LoadStudentsByDepartment_AdemicLevel(false, false);
+            }
+        }
+
+        private void btnClear_Click(object sender, EventArgs e)
+        {
+            DefualFiltertValues();
         }
     }
 }

@@ -13,6 +13,7 @@ namespace SimpleStudentManagementSystemScreen
 {
     public partial class frmAddNewStudent : Form
     {
+        private clsStudent student = new clsStudent();
         public frmAddNewStudent()
         {
             InitializeComponent();
@@ -28,6 +29,32 @@ namespace SimpleStudentManagementSystemScreen
             {
                 pbNewImage.ImageLocation = Path.GetFullPath(Path.Combine(Application.StartupPath, @"..\..\", "Resources", "Images", "FemaleStudent.jpg"));
             }
+        }
+        private void LoadDefualtData()
+        {
+            txtNewFirstName.Text = "";
+            txtNewSecondName.Text = "";
+            txtNewThirdName.Text = "";
+            txtNewFourthName.Text = "";
+
+            txtNewEmail.Text = "";
+            txtNewPhoneNumber.Text = "";
+            txtNewAddress.Text = "";
+
+            cmbNewGender.SelectedIndex = 0;
+            cmbNewDepartments.SelectedIndex = 0;
+            cmbNewAdemicLevel.SelectedIndex = 0;
+            cmbNewStatus.SelectedIndex = 0;
+
+            dtpNewBrithdate.Value = new DateTime(2000, 1, 1);
+            dtpNewEnrollmentDate.Value = new DateTime(2026, 9, 15); ;
+
+        }
+        public clsStudent ShowScreen()
+        {
+            LoadDefualtData();
+            this.ShowDialog();
+            return student;
         }
         private void btnBrowse_Click(object sender, EventArgs e)
         {
@@ -56,7 +83,9 @@ namespace SimpleStudentManagementSystemScreen
                 pbNewImage.ImageLocation.ToString());
 
             NewStudent.AddNew();
+            student = NewStudent;
             this.Close();
+
         }
 
         private void cmbNewGender_SelectedIndexChanged(object sender, EventArgs e)

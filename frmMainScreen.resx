@@ -513,6 +513,150 @@
   <data name="&gt;&gt;panel2.ZOrder" xml:space="preserve">
     <value>1</value>
   </data>
+  <data name="&gt;&gt;lblDevelopedby.Name" xml:space="preserve">
+    <value>lblDevelopedby</value>
+  </data>
+  <data name="&gt;&gt;lblDevelopedby.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblDevelopedby.Parent" xml:space="preserve">
+    <value>panel38</value>
+  </data>
+  <data name="&gt;&gt;lblDevelopedby.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="panel38.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Left</value>
+  </data>
+  <data name="panel38.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="panel38.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>13, 5, 0, 0</value>
+  </data>
+  <data name="panel38.Size" type="System.Drawing.Size, System.Drawing">
+    <value>203, 32</value>
+  </data>
+  <data name="panel38.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;panel38.Name" xml:space="preserve">
+    <value>panel38</value>
+  </data>
+  <data name="&gt;&gt;panel38.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;panel38.Parent" xml:space="preserve">
+    <value>panel2</value>
+  </data>
+  <data name="&gt;&gt;panel38.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="lblDevelopedby.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblDevelopedby.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Left</value>
+  </data>
+  <data name="lblDevelopedby.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblDevelopedby.Location" type="System.Drawing.Point, System.Drawing">
+    <value>13, 5</value>
+  </data>
+  <data name="lblDevelopedby.Size" type="System.Drawing.Size, System.Drawing">
+    <value>148, 20</value>
+  </data>
+  <data name="lblDevelopedby.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblDevelopedby.Text" xml:space="preserve">
+    <value>Developed by amr3a</value>
+  </data>
+  <data name="&gt;&gt;lblDevelopedby.Name" xml:space="preserve">
+    <value>lblDevelopedby</value>
+  </data>
+  <data name="&gt;&gt;lblDevelopedby.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblDevelopedby.Parent" xml:space="preserve">
+    <value>panel38</value>
+  </data>
+  <data name="&gt;&gt;lblDevelopedby.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;lblShowedStudents.Name" xml:space="preserve">
+    <value>lblShowedStudents</value>
+  </data>
+  <data name="&gt;&gt;lblShowedStudents.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblShowedStudents.Parent" xml:space="preserve">
+    <value>panel37</value>
+  </data>
+  <data name="&gt;&gt;lblShowedStudents.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="panel37.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Right</value>
+  </data>
+  <data name="panel37.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1576, 0</value>
+  </data>
+  <data name="panel37.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 5, 13, 0</value>
+  </data>
+  <data name="panel37.Size" type="System.Drawing.Size, System.Drawing">
+    <value>196, 32</value>
+  </data>
+  <data name="panel37.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;panel37.Name" xml:space="preserve">
+    <value>panel37</value>
+  </data>
+  <data name="&gt;&gt;panel37.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;panel37.Parent" xml:space="preserve">
+    <value>panel2</value>
+  </data>
+  <data name="&gt;&gt;panel37.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="lblShowedStudents.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblShowedStudents.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Right</value>
+  </data>
+  <data name="lblShowedStudents.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblShowedStudents.Location" type="System.Drawing.Point, System.Drawing">
+    <value>14, 5</value>
+  </data>
+  <data name="lblShowedStudents.Size" type="System.Drawing.Size, System.Drawing">
+    <value>169, 20</value>
+  </data>
+  <data name="lblShowedStudents.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblShowedStudents.Text" xml:space="preserve">
+    <value>Showing 0 of 0 Students</value>
+  </data>
+  <data name="&gt;&gt;lblShowedStudents.Name" xml:space="preserve">
+    <value>lblShowedStudents</value>
+  </data>
+  <data name="&gt;&gt;lblShowedStudents.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblShowedStudents.Parent" xml:space="preserve">
+    <value>panel37</value>
+  </data>
+  <data name="&gt;&gt;lblShowedStudents.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
   <data name="&gt;&gt;lvwStudentsList.Name" xml:space="preserve">
     <value>lvwStudentsList</value>
   </data>
@@ -551,6 +695,33 @@
   </data>
   <data name="&gt;&gt;pnlStudentListContainer.ZOrder" xml:space="preserve">
     <value>0</value>
+  </data>
+  <data name="btnClear.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Stretch</value>
+  </data>
+  <data name="btnClear.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Top</value>
+  </data>
+  <data name="btnClear.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt</value>
+  </data>
+  <data name="btnClear.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnClear.Location" type="System.Drawing.Point, System.Drawing">
+    <value>20, 8</value>
+  </data>
+  <data name="btnClear.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 0, 0</value>
+  </data>
+  <data name="btnClear.Size" type="System.Drawing.Size, System.Drawing">
+    <value>130, 36</value>
+  </data>
+  <data name="btnClear.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="btnClear.Text" xml:space="preserve">
+    <value>Clear Filters</value>
   </data>
   <data name="&gt;&gt;btnClear.Name" xml:space="preserve">
     <value>btnClear</value>
@@ -687,48 +858,6 @@
   <data name="&gt;&gt;panel27.ZOrder" xml:space="preserve">
     <value>2</value>
   </data>
-  <data name="txtStudentIDFilter.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
-    <value>Right</value>
-  </data>
-  <data name="txtStudentIDFilter.Location" type="System.Drawing.Point, System.Drawing">
-    <value>5, 9</value>
-  </data>
-  <data name="txtStudentIDFilter.Size" type="System.Drawing.Size, System.Drawing">
-    <value>232, 27</value>
-  </data>
-  <data name="txtStudentIDFilter.TabIndex" type="System.Int32, mscorlib">
-    <value>0</value>
-  </data>
-  <data name="txtStudentIDFilter.Text" xml:space="preserve">
-    <value>Search By Student`s ID</value>
-  </data>
-  <data name="&gt;&gt;txtStudentIDFilter.Name" xml:space="preserve">
-    <value>txtStudentIDFilter</value>
-  </data>
-  <data name="&gt;&gt;txtStudentIDFilter.Type" xml:space="preserve">
-    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;txtStudentIDFilter.Parent" xml:space="preserve">
-    <value>panel23</value>
-  </data>
-  <data name="&gt;&gt;txtStudentIDFilter.ZOrder" xml:space="preserve">
-    <value>0</value>
-  </data>
-  <data name="panel23.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
-    <value>Fill</value>
-  </data>
-  <data name="panel23.Location" type="System.Drawing.Point, System.Drawing">
-    <value>83, 0</value>
-  </data>
-  <data name="panel23.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>7, 9, 3, 0</value>
-  </data>
-  <data name="panel23.Size" type="System.Drawing.Size, System.Drawing">
-    <value>240, 64</value>
-  </data>
-  <data name="panel23.TabIndex" type="System.Int32, mscorlib">
-    <value>1</value>
-  </data>
   <data name="&gt;&gt;panel23.Name" xml:space="preserve">
     <value>panel23</value>
   </data>
@@ -739,33 +868,6 @@
     <value>pnlStudentIDFIlter</value>
   </data>
   <data name="&gt;&gt;panel23.ZOrder" xml:space="preserve">
-    <value>0</value>
-  </data>
-  <data name="&gt;&gt;lblStudentIDFilter.Name" xml:space="preserve">
-    <value>lblStudentIDFilter</value>
-  </data>
-  <data name="&gt;&gt;lblStudentIDFilter.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lblStudentIDFilter.Parent" xml:space="preserve">
-    <value>panel34</value>
-  </data>
-  <data name="&gt;&gt;lblStudentIDFilter.ZOrder" xml:space="preserve">
-    <value>0</value>
-  </data>
-  <data name="panel34.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
-    <value>Left</value>
-  </data>
-  <data name="panel34.Location" type="System.Drawing.Point, System.Drawing">
-    <value>0, 0</value>
-  </data>
-  <data name="panel34.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>9, 14, 0, 0</value>
-  </data>
-  <data name="panel34.Size" type="System.Drawing.Size, System.Drawing">
-    <value>83, 64</value>
-  </data>
-  <data name="panel34.TabIndex" type="System.Int32, mscorlib">
     <value>0</value>
   </data>
   <data name="&gt;&gt;panel34.Name" xml:space="preserve">
@@ -1140,45 +1242,6 @@
   <data name="deleteStudentToolStripMenuItem.Text" xml:space="preserve">
     <value>Delete Student</value>
   </data>
-  <data name="btnClear.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
-    <value>Stretch</value>
-  </data>
-  <data name="btnClear.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
-    <value>Top</value>
-  </data>
-  <data name="btnClear.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Segoe UI, 9pt</value>
-  </data>
-  <data name="btnClear.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
-    <value>NoControl</value>
-  </data>
-  <data name="btnClear.Location" type="System.Drawing.Point, System.Drawing">
-    <value>20, 8</value>
-  </data>
-  <data name="btnClear.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>0, 0, 0, 0</value>
-  </data>
-  <data name="btnClear.Size" type="System.Drawing.Size, System.Drawing">
-    <value>130, 36</value>
-  </data>
-  <data name="btnClear.TabIndex" type="System.Int32, mscorlib">
-    <value>2</value>
-  </data>
-  <data name="btnClear.Text" xml:space="preserve">
-    <value>Clear Filters</value>
-  </data>
-  <data name="&gt;&gt;btnClear.Name" xml:space="preserve">
-    <value>btnClear</value>
-  </data>
-  <data name="&gt;&gt;btnClear.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;btnClear.Parent" xml:space="preserve">
-    <value>panel32</value>
-  </data>
-  <data name="&gt;&gt;btnClear.ZOrder" xml:space="preserve">
-    <value>0</value>
-  </data>
   <data name="&gt;&gt;cmbAdemicLevelFilter.Name" xml:space="preserve">
     <value>cmbAdemicLevelFilter</value>
   </data>
@@ -1247,6 +1310,9 @@
   </data>
   <data name="cmbAdemicLevelFilter.TabIndex" type="System.Int32, mscorlib">
     <value>0</value>
+  </data>
+  <data name="cmbAdemicLevelFilter.Text" xml:space="preserve">
+    <value>All Levels</value>
   </data>
   <data name="&gt;&gt;cmbAdemicLevelFilter.Name" xml:space="preserve">
     <value>cmbAdemicLevelFilter</value>
@@ -1404,6 +1470,9 @@
   <data name="cmbDepartmentsFilter.TabIndex" type="System.Int32, mscorlib">
     <value>0</value>
   </data>
+  <data name="cmbDepartmentsFilter.Text" xml:space="preserve">
+    <value>All Departments</value>
+  </data>
   <data name="&gt;&gt;cmbDepartmentsFilter.Name" xml:space="preserve">
     <value>cmbDepartmentsFilter</value>
   </data>
@@ -1487,6 +1556,111 @@
   </data>
   <data name="&gt;&gt;lblDepartmentFilter.ZOrder" xml:space="preserve">
     <value>0</value>
+  </data>
+  <data name="&gt;&gt;txtStudentIDFilter.Name" xml:space="preserve">
+    <value>txtStudentIDFilter</value>
+  </data>
+  <data name="&gt;&gt;txtStudentIDFilter.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;txtStudentIDFilter.Parent" xml:space="preserve">
+    <value>panel23</value>
+  </data>
+  <data name="&gt;&gt;txtStudentIDFilter.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="panel23.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="panel23.Location" type="System.Drawing.Point, System.Drawing">
+    <value>83, 0</value>
+  </data>
+  <data name="panel23.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>7, 9, 3, 0</value>
+  </data>
+  <data name="panel23.Size" type="System.Drawing.Size, System.Drawing">
+    <value>240, 64</value>
+  </data>
+  <data name="panel23.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;panel23.Name" xml:space="preserve">
+    <value>panel23</value>
+  </data>
+  <data name="&gt;&gt;panel23.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;panel23.Parent" xml:space="preserve">
+    <value>pnlStudentIDFIlter</value>
+  </data>
+  <data name="&gt;&gt;panel23.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="txtStudentIDFilter.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Right</value>
+  </data>
+  <data name="txtStudentIDFilter.Location" type="System.Drawing.Point, System.Drawing">
+    <value>5, 9</value>
+  </data>
+  <data name="txtStudentIDFilter.Size" type="System.Drawing.Size, System.Drawing">
+    <value>232, 27</value>
+  </data>
+  <data name="txtStudentIDFilter.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="txtStudentIDFilter.Text" xml:space="preserve">
+    <value>Search By Student`s ID</value>
+  </data>
+  <data name="&gt;&gt;txtStudentIDFilter.Name" xml:space="preserve">
+    <value>txtStudentIDFilter</value>
+  </data>
+  <data name="&gt;&gt;txtStudentIDFilter.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;txtStudentIDFilter.Parent" xml:space="preserve">
+    <value>panel23</value>
+  </data>
+  <data name="&gt;&gt;txtStudentIDFilter.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;lblStudentIDFilter.Name" xml:space="preserve">
+    <value>lblStudentIDFilter</value>
+  </data>
+  <data name="&gt;&gt;lblStudentIDFilter.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblStudentIDFilter.Parent" xml:space="preserve">
+    <value>panel34</value>
+  </data>
+  <data name="&gt;&gt;lblStudentIDFilter.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="panel34.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Left</value>
+  </data>
+  <data name="panel34.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="panel34.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>9, 14, 0, 0</value>
+  </data>
+  <data name="panel34.Size" type="System.Drawing.Size, System.Drawing">
+    <value>83, 64</value>
+  </data>
+  <data name="panel34.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;panel34.Name" xml:space="preserve">
+    <value>panel34</value>
+  </data>
+  <data name="&gt;&gt;panel34.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;panel34.Parent" xml:space="preserve">
+    <value>pnlStudentIDFIlter</value>
+  </data>
+  <data name="&gt;&gt;panel34.ZOrder" xml:space="preserve">
+    <value>1</value>
   </data>
   <data name="lblStudentIDFilter.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -3988,150 +4162,6 @@
     <value>pnlPictureContainer</value>
   </data>
   <data name="&gt;&gt;pbStudentImage.ZOrder" xml:space="preserve">
-    <value>0</value>
-  </data>
-  <data name="lblShowedStudents.AutoSize" type="System.Boolean, mscorlib">
-    <value>True</value>
-  </data>
-  <data name="lblShowedStudents.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
-    <value>Right</value>
-  </data>
-  <data name="lblShowedStudents.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
-    <value>NoControl</value>
-  </data>
-  <data name="lblShowedStudents.Location" type="System.Drawing.Point, System.Drawing">
-    <value>14, 5</value>
-  </data>
-  <data name="lblShowedStudents.Size" type="System.Drawing.Size, System.Drawing">
-    <value>169, 20</value>
-  </data>
-  <data name="lblShowedStudents.TabIndex" type="System.Int32, mscorlib">
-    <value>0</value>
-  </data>
-  <data name="lblShowedStudents.Text" xml:space="preserve">
-    <value>Showing 0 of 0 Students</value>
-  </data>
-  <data name="&gt;&gt;lblShowedStudents.Name" xml:space="preserve">
-    <value>lblShowedStudents</value>
-  </data>
-  <data name="&gt;&gt;lblShowedStudents.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lblShowedStudents.Parent" xml:space="preserve">
-    <value>panel37</value>
-  </data>
-  <data name="&gt;&gt;lblShowedStudents.ZOrder" xml:space="preserve">
-    <value>0</value>
-  </data>
-  <data name="&gt;&gt;lblShowedStudents.Name" xml:space="preserve">
-    <value>lblShowedStudents</value>
-  </data>
-  <data name="&gt;&gt;lblShowedStudents.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lblShowedStudents.Parent" xml:space="preserve">
-    <value>panel37</value>
-  </data>
-  <data name="&gt;&gt;lblShowedStudents.ZOrder" xml:space="preserve">
-    <value>0</value>
-  </data>
-  <data name="panel37.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
-    <value>Right</value>
-  </data>
-  <data name="panel37.Location" type="System.Drawing.Point, System.Drawing">
-    <value>1576, 0</value>
-  </data>
-  <data name="panel37.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>0, 5, 13, 0</value>
-  </data>
-  <data name="panel37.Size" type="System.Drawing.Size, System.Drawing">
-    <value>196, 32</value>
-  </data>
-  <data name="panel37.TabIndex" type="System.Int32, mscorlib">
-    <value>0</value>
-  </data>
-  <data name="&gt;&gt;panel37.Name" xml:space="preserve">
-    <value>panel37</value>
-  </data>
-  <data name="&gt;&gt;panel37.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;panel37.Parent" xml:space="preserve">
-    <value>panel2</value>
-  </data>
-  <data name="&gt;&gt;panel37.ZOrder" xml:space="preserve">
-    <value>1</value>
-  </data>
-  <data name="&gt;&gt;lblDevelopedby.Name" xml:space="preserve">
-    <value>lblDevelopedby</value>
-  </data>
-  <data name="&gt;&gt;lblDevelopedby.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lblDevelopedby.Parent" xml:space="preserve">
-    <value>panel38</value>
-  </data>
-  <data name="&gt;&gt;lblDevelopedby.ZOrder" xml:space="preserve">
-    <value>0</value>
-  </data>
-  <data name="panel38.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
-    <value>Left</value>
-  </data>
-  <data name="panel38.Location" type="System.Drawing.Point, System.Drawing">
-    <value>0, 0</value>
-  </data>
-  <data name="panel38.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>13, 5, 0, 0</value>
-  </data>
-  <data name="panel38.Size" type="System.Drawing.Size, System.Drawing">
-    <value>203, 32</value>
-  </data>
-  <data name="panel38.TabIndex" type="System.Int32, mscorlib">
-    <value>1</value>
-  </data>
-  <data name="&gt;&gt;panel38.Name" xml:space="preserve">
-    <value>panel38</value>
-  </data>
-  <data name="&gt;&gt;panel38.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;panel38.Parent" xml:space="preserve">
-    <value>panel2</value>
-  </data>
-  <data name="&gt;&gt;panel38.ZOrder" xml:space="preserve">
-    <value>0</value>
-  </data>
-  <data name="lblDevelopedby.AutoSize" type="System.Boolean, mscorlib">
-    <value>True</value>
-  </data>
-  <data name="lblDevelopedby.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
-    <value>Left</value>
-  </data>
-  <data name="lblDevelopedby.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
-    <value>NoControl</value>
-  </data>
-  <data name="lblDevelopedby.Location" type="System.Drawing.Point, System.Drawing">
-    <value>13, 5</value>
-  </data>
-  <data name="lblDevelopedby.Size" type="System.Drawing.Size, System.Drawing">
-    <value>148, 20</value>
-  </data>
-  <data name="lblDevelopedby.TabIndex" type="System.Int32, mscorlib">
-    <value>0</value>
-  </data>
-  <data name="lblDevelopedby.Text" xml:space="preserve">
-    <value>Developed by amr3a</value>
-  </data>
-  <data name="&gt;&gt;lblDevelopedby.Name" xml:space="preserve">
-    <value>lblDevelopedby</value>
-  </data>
-  <data name="&gt;&gt;lblDevelopedby.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;lblDevelopedby.Parent" xml:space="preserve">
-    <value>panel38</value>
-  </data>
-  <data name="&gt;&gt;lblDevelopedby.ZOrder" xml:space="preserve">
     <value>0</value>
   </data>
   <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">

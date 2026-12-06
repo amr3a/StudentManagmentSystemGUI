@@ -34,12 +34,14 @@ namespace SimpleStudentManagementSystemScreen
             lblStudentAddress.Text = student._Address;
             lblStudentEnrollmentDate.Text = student._EnrollmentDate.ToString("MM/dd/yyyy");
         }
-        public clsStudent ShowScreen(clsStudent Student)
+        public bool ShowScreen(clsStudent Student)
         {
             student = Student;
             SetStudentData();
             this.ShowDialog();
-            return student;
+            Student = student;
+
+            return UpdateStudentScreen.IsDataUpdated;
         }
 
         private void btnClose_Click(object sender, EventArgs e)
