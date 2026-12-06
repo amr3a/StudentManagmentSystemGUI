@@ -68,7 +68,7 @@
             this.lblAdemicLevelFilter = new System.Windows.Forms.Label();
             this.panel27 = new System.Windows.Forms.Panel();
             this.panel28 = new System.Windows.Forms.Panel();
-            this.cmbDepartments = new System.Windows.Forms.ComboBox();
+            this.cmbDepartmentsFilter = new System.Windows.Forms.ComboBox();
             this.panel29 = new System.Windows.Forms.Panel();
             this.lblDepartmentFilter = new System.Windows.Forms.Label();
             this.pnlStudentIDFIlter = new System.Windows.Forms.Panel();
@@ -141,10 +141,15 @@
             this.btnViewFullDetials = new System.Windows.Forms.Button();
             this.pnlPictureContainer = new System.Windows.Forms.Panel();
             this.pbStudentImage = new System.Windows.Forms.PictureBox();
+            this.lblShowedStudents = new System.Windows.Forms.Label();
+            this.panel37 = new System.Windows.Forms.Panel();
+            this.panel38 = new System.Windows.Forms.Panel();
+            this.lblDevelopedby = new System.Windows.Forms.Label();
             this.pnlHeader.SuspendLayout();
             this.pnlBtnsHeader.SuspendLayout();
             this.panel3.SuspendLayout();
             this.panel36.SuspendLayout();
+            this.panel2.SuspendLayout();
             this.panel1.SuspendLayout();
             this.pnlStudentListContainer.SuspendLayout();
             this.cmsStudent.SuspendLayout();
@@ -202,6 +207,8 @@
             this.pnlButtonContainer.SuspendLayout();
             this.pnlPictureContainer.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pbStudentImage)).BeginInit();
+            this.panel37.SuspendLayout();
+            this.panel38.SuspendLayout();
             this.SuspendLayout();
             // 
             // pnlHeader
@@ -271,6 +278,8 @@
             // panel2
             // 
             this.panel2.BackColor = System.Drawing.Color.RoyalBlue;
+            this.panel2.Controls.Add(this.panel38);
+            this.panel2.Controls.Add(this.panel37);
             resources.ApplyResources(this.panel2, "panel2");
             this.panel2.Name = "panel2";
             // 
@@ -305,7 +314,6 @@
             this.lvwStudentsList.HideSelection = false;
             this.lvwStudentsList.MultiSelect = false;
             this.lvwStudentsList.Name = "lvwStudentsList";
-            this.lvwStudentsList.Scrollable = false;
             this.lvwStudentsList.UseCompatibleStateImageBehavior = false;
             this.lvwStudentsList.View = System.Windows.Forms.View.Details;
             this.lvwStudentsList.ItemSelectionChanged += new System.Windows.Forms.ListViewItemSelectionChangedEventHandler(this.lvwStudentsList_ItemSelectionChanged);
@@ -455,6 +463,7 @@
             resources.GetString("cmbAdemicLevelFilter.Items4"),
             resources.GetString("cmbAdemicLevelFilter.Items5")});
             this.cmbAdemicLevelFilter.Name = "cmbAdemicLevelFilter";
+            this.cmbAdemicLevelFilter.SelectedIndexChanged += new System.EventHandler(this.cmbAdemicLevelFilter_SelectedIndexChanged);
             // 
             // panel31
             // 
@@ -477,23 +486,24 @@
             // 
             // panel28
             // 
-            this.panel28.Controls.Add(this.cmbDepartments);
+            this.panel28.Controls.Add(this.cmbDepartmentsFilter);
             resources.ApplyResources(this.panel28, "panel28");
             this.panel28.Name = "panel28";
             // 
-            // cmbDepartments
+            // cmbDepartmentsFilter
             // 
-            resources.ApplyResources(this.cmbDepartments, "cmbDepartments");
-            this.cmbDepartments.FormattingEnabled = true;
-            this.cmbDepartments.Items.AddRange(new object[] {
-            resources.GetString("cmbDepartments.Items"),
-            resources.GetString("cmbDepartments.Items1"),
-            resources.GetString("cmbDepartments.Items2"),
-            resources.GetString("cmbDepartments.Items3"),
-            resources.GetString("cmbDepartments.Items4"),
-            resources.GetString("cmbDepartments.Items5"),
-            resources.GetString("cmbDepartments.Items6")});
-            this.cmbDepartments.Name = "cmbDepartments";
+            resources.ApplyResources(this.cmbDepartmentsFilter, "cmbDepartmentsFilter");
+            this.cmbDepartmentsFilter.FormattingEnabled = true;
+            this.cmbDepartmentsFilter.Items.AddRange(new object[] {
+            resources.GetString("cmbDepartmentsFilter.Items"),
+            resources.GetString("cmbDepartmentsFilter.Items1"),
+            resources.GetString("cmbDepartmentsFilter.Items2"),
+            resources.GetString("cmbDepartmentsFilter.Items3"),
+            resources.GetString("cmbDepartmentsFilter.Items4"),
+            resources.GetString("cmbDepartmentsFilter.Items5"),
+            resources.GetString("cmbDepartmentsFilter.Items6")});
+            this.cmbDepartmentsFilter.Name = "cmbDepartmentsFilter";
+            this.cmbDepartmentsFilter.SelectedValueChanged += new System.EventHandler(this.cmbDepartmentsFilter_SelectedValueChanged);
             // 
             // panel29
             // 
@@ -525,6 +535,10 @@
             resources.ApplyResources(this.txtStudentIDFilter, "txtStudentIDFilter");
             this.txtStudentIDFilter.ForeColor = System.Drawing.Color.DarkGray;
             this.txtStudentIDFilter.Name = "txtStudentIDFilter";
+            this.txtStudentIDFilter.Tag = "Search By Student`s ID";
+            this.txtStudentIDFilter.TextChanged += new System.EventHandler(this.txtStudentIDFilter_TextChanged);
+            this.txtStudentIDFilter.Enter += new System.EventHandler(this.MakeTextBoxEmpty);
+            this.txtStudentIDFilter.Leave += new System.EventHandler(this.AssignTextBoxDefualtValue);
             // 
             // panel34
             // 
@@ -556,6 +570,10 @@
             resources.ApplyResources(this.txtNameFilter, "txtNameFilter");
             this.txtNameFilter.ForeColor = System.Drawing.Color.DarkGray;
             this.txtNameFilter.Name = "txtNameFilter";
+            this.txtNameFilter.Tag = "Search By Name";
+            this.txtNameFilter.TextChanged += new System.EventHandler(this.txtNameFilter_TextChanged);
+            this.txtNameFilter.Enter += new System.EventHandler(this.MakeTextBoxEmpty);
+            this.txtNameFilter.Leave += new System.EventHandler(this.AssignTextBoxDefualtValue);
             // 
             // pnlLabelFilter
             // 
@@ -972,6 +990,32 @@
             this.pbStudentImage.Name = "pbStudentImage";
             this.pbStudentImage.TabStop = false;
             // 
+            // lblShowedStudents
+            // 
+            resources.ApplyResources(this.lblShowedStudents, "lblShowedStudents");
+            this.lblShowedStudents.BackColor = System.Drawing.Color.RoyalBlue;
+            this.lblShowedStudents.ForeColor = System.Drawing.Color.White;
+            this.lblShowedStudents.Name = "lblShowedStudents";
+            // 
+            // panel37
+            // 
+            this.panel37.Controls.Add(this.lblShowedStudents);
+            resources.ApplyResources(this.panel37, "panel37");
+            this.panel37.Name = "panel37";
+            // 
+            // panel38
+            // 
+            this.panel38.Controls.Add(this.lblDevelopedby);
+            resources.ApplyResources(this.panel38, "panel38");
+            this.panel38.Name = "panel38";
+            // 
+            // lblDevelopedby
+            // 
+            resources.ApplyResources(this.lblDevelopedby, "lblDevelopedby");
+            this.lblDevelopedby.BackColor = System.Drawing.Color.RoyalBlue;
+            this.lblDevelopedby.ForeColor = System.Drawing.Color.White;
+            this.lblDevelopedby.Name = "lblDevelopedby";
+            // 
             // frmMainScreen
             // 
             resources.ApplyResources(this, "$this");
@@ -989,6 +1033,7 @@
             this.panel3.ResumeLayout(false);
             this.panel36.ResumeLayout(false);
             this.panel36.PerformLayout();
+            this.panel2.ResumeLayout(false);
             this.panel1.ResumeLayout(false);
             this.pnlStudentListContainer.ResumeLayout(false);
             this.cmsStudent.ResumeLayout(false);
@@ -1074,6 +1119,10 @@
             this.pnlButtonContainer.ResumeLayout(false);
             this.pnlPictureContainer.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.pbStudentImage)).EndInit();
+            this.panel37.ResumeLayout(false);
+            this.panel37.PerformLayout();
+            this.panel38.ResumeLayout(false);
+            this.panel38.PerformLayout();
             this.ResumeLayout(false);
 
         }
@@ -1169,7 +1218,7 @@
         private System.Windows.Forms.Label lblAdemicLevelFilter;
         private System.Windows.Forms.Panel panel27;
         private System.Windows.Forms.Panel panel28;
-        private System.Windows.Forms.ComboBox cmbDepartments;
+        private System.Windows.Forms.ComboBox cmbDepartmentsFilter;
         private System.Windows.Forms.Panel panel29;
         private System.Windows.Forms.Label lblDepartmentFilter;
         private System.Windows.Forms.Panel pnlStudentIDFIlter;
@@ -1191,6 +1240,10 @@
         private System.Windows.Forms.ToolStripMenuItem deleteStudentToolStripMenuItem;
         private System.Windows.Forms.ListView lvwStudentsList;
         private System.Windows.Forms.ToolStripMenuItem addStudentsToolStripMenuItem;
+        private System.Windows.Forms.Panel panel37;
+        private System.Windows.Forms.Label lblShowedStudents;
+        private System.Windows.Forms.Panel panel38;
+        private System.Windows.Forms.Label lblDevelopedby;
     }
 }
 

@@ -52,6 +52,10 @@ namespace SimpleStudentManagementSystemScreen
             lvwStudentsList.Items.Add(item);
 
         }
+        private void UpdateShowedStudnts()
+        {
+            lblShowedStudents.Text = "Showing " + lvwStudentsList.Items.Count + " of " + lblStudentNumbers.Text;
+        }
         private void LoadStudentsIntoStudentsViewList()
         {
             lvwStudentsList.Items.Clear();
@@ -63,6 +67,7 @@ namespace SimpleStudentManagementSystemScreen
             }
 
             UpdateTotalStudents(Convert.ToUInt32(students.Count));
+            UpdateShowedStudnts();
         }
 
         public frmMainScreen()
@@ -71,7 +76,11 @@ namespace SimpleStudentManagementSystemScreen
             FrmAddNewStudent.StartPosition = FormStartPosition.CenterParent;
          
         }
-
+        private void DefualFiltertValues()
+        {
+            cmbAdemicLevelFilter.SelectedIndex = 0;
+            cmbDepartmentsFilter.SelectedIndex = 0;
+        }
         private void frmMainScreen_Load(object sender, EventArgs e)
         {
             Image RefreshIcon = Properties.Resources.RefreshIcon;
@@ -87,11 +96,20 @@ namespace SimpleStudentManagementSystemScreen
 
             LoadStudentsIntoStudentsViewList();
             LoadDefualtData();
+            DefualFiltertValues();
+        }
+        private void FoucsOnNewStudent()
+        {
+            int index = lvwStudentsList.Items.Count - 1;
+            lvwStudentsList.Items[index].Selected = true;
+            lvwStudentsList.Items[index].Focused = true;
+            lvwStudentsList.Focus();
         }
         private void AddNewStudent()
         {
             FrmAddNewStudent.ShowDialog(this);
             LoadStudentsIntoStudentsViewList();
+            FoucsOnNewStudent();
         }
         private void btnAddNewStudent_Click(object sender, EventArgs e)
         {
@@ -184,6 +202,122 @@ namespace SimpleStudentManagementSystemScreen
         private void addStudentsToolStripMenuItem_Click(object sender, EventArgs e)
         {
             AddNewStudent();
+        }
+        void ChangeTextBoxValue(System.Windows.Forms.TextBox textBox)
+        {
+           
+            if(textBox.Text == textBox.Tag.ToString())
+            {
+                textBox.ForeColor = Color.Black;
+                textBox.Text = "";
+               
+            }
+            else if(textBox.Text == "")
+            {
+                textBox.ForeColor = Color.DarkGray;
+                textBox.Text = textBox.Tag.ToString();
+                
+            }
+
+        }
+        private void MakeTextBoxEmpty(object sender, EventArgs e)
+        {
+            ChangeTextBoxValue((System.Windows.Forms.TextBox)sender); 
+        }
+
+        private void AssignTextBoxDefualtValue(object sender, EventArgs e)
+        {
+            ChangeTextBoxValue((System.Windows.Forms.TextBox)sender);
+        }
+
+        private void FilterStudentsByDepartment()
+        {
+            lvwStudentsList.Items.Clear();
+            List<clsStudent> students = student.GetAllStudents();
+
+            foreach (clsStudent student in students)
+            {
+                if(cmbDepartmentsFilter.SelectedItem.ToString() == student._Department)
+                    AddStudentDataIntoListViewItem(student);
+            }
+            UpdateShowedStudnts();
+        }
+        private void cmbDepartmentsFilter_SelectedValueChanged(object sender, EventArgs e)
+        {
+            if(cmbDepartmentsFilter.SelectedItem.ToString().Trim() == "All Departments".Trim())
+            {
+                LoadStudentsIntoStudentsViewList();
+            }
+            else
+            {
+                FilterStudentsByDepartment();
+            }
+           
+        }
+        private void FilterStudentsByAcademicLevels()
+        {
+            lvwStudentsList.Items.Clear();
+            List<clsStudent> students = student.GetAllStudents();
+
+            foreach (clsStudent student in students)
+            {
+                if (cmbAdemicLevelFilter.SelectedItem.ToString() == student._AcademicLevel)
+                    AddStudentDataIntoListViewItem(student);
+            }
+            UpdateShowedStudnts();
+        }
+        private void cmbAdemicLevelFilter_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            if (cmbAdemicLevelFilter.SelectedItem.ToString().Trim() == "All Levels".Trim())
+            {
+                LoadStudentsIntoStudentsViewList();
+            }
+            else
+            {
+                FilterStudentsByAcademicLevels();
+            }
+        }
+        private void SearchByName()
+        {
+            lvwStudentsList.Items.Clear();
+            List<clsStudent> students = student.GetAllStudents();
+
+            foreach (clsStudent student in students)
+            {
+                if (student._Name.IndexOf(txtNameFilter.Text) != -1)
+                    AddStudentDataIntoListViewItem(student);
+            }
+            UpdateShowedStudnts();
+        }
+        private void txtNameFilter_TextChanged(object sender, EventArgs e)
+        {
+            if(txtNameFilter.Text == txtNameFilter.Tag.ToString() || txtNameFilter.Text == "")
+            {
+                LoadStudentsIntoStudentsViewList();
+            }
+            else
+                SearchByName();
+        }
+        private void SearchByStudentID()
+        {
+            lvwStudentsList.Items.Clear();
+            List<clsStudent> students = student.GetAllStudents();
+
+            foreach (clsStudent student in students)
+            {
+                if (student._ID.IndexOf(txtStudentIDFilter.Text) != -1)
+                    AddStudentDataIntoListViewItem(student);
+            }
+            UpdateShowedStudnts();
+        }
+        private void txtStudentIDFilter_TextChanged(object sender, EventArgs e)
+        {
+            if (txtStudentIDFilter.Text == txtStudentIDFilter.Tag.ToString() || txtStudentIDFilter.Text == "")
+            {
+                LoadStudentsIntoStudentsViewList();
+            }
+            else
+                SearchByStudentID();
         }
     }
 }
