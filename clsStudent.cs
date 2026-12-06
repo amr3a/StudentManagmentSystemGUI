@@ -5,12 +5,13 @@ using System.Text;
 using System.Threading.Tasks;
 using System.IO;
 using Newtonsoft.Json;
+using System.Windows.Forms;
 namespace SimpleStudentManagementSystemScreen
 {
    
     public class clsStudent
     {
-        private string FilePath = "E:\\Users\\amr7a\\Desktop\\ProgrammingAdviceCourse\\Course14\\SimpleStudentManagementSystemScreen\\Resources\\Data\\StudentsData.json";
+        private string FilePath = Path.GetFullPath(Path.Combine(Application.StartupPath, @"..\..\", "Resources", "Data", "StudentsData.json"));
 
         public enum enGender 
         { 

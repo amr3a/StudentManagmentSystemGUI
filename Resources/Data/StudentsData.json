@@ -70,34 +70,6 @@
     "_PhotoLocation": "E:\\Users\\amr7a\\Desktop\\ProgrammingAdviceCourse\\Course14\\SimpleStudentManagementSystemScreen\\Resources\\Images\\MaleStudent.jpg"
   },
   {
-    "_ID": "ST-00006",
-    "_Name": "Mariam Saleh Ahmed Ali",
-    "_Brithdate": "2004-05-14T00:00:00",
-    "_Gender": "Female",
-    "_Email": "mariam.saleh.ali@gmail.com",
-    "_PhoneNumber": "+967712345006",
-    "_Address": "Hodeidah, Yemen",
-    "_Department": "Architecture",
-    "_AcademicLevel": "Second Level",
-    "_EnrollmentDate": "2025-09-15T00:00:00",
-    "_Status": "Active",
-    "_PhotoLocation": "E:\\Users\\amr7a\\Desktop\\ProgrammingAdviceCourse\\Course14\\SimpleStudentManagementSystemScreen\\Resources\\Images\\FemaleStudent.jpg"
-  },
-  {
-    "_ID": "ST-00007",
-    "_Name": "Yasser Mohammed Abdullah Saleh",
-    "_Brithdate": "2003-02-09T00:00:00",
-    "_Gender": "Male",
-    "_Email": "yasser.mohammed.saleh@gmail.com",
-    "_PhoneNumber": "+967712345007",
-    "_Address": "Dhamar, Yemen",
-    "_Department": "Computer Science",
-    "_AcademicLevel": "Third Level",
-    "_EnrollmentDate": "2024-09-15T00:00:00",
-    "_Status": "Suspended",
-    "_PhotoLocation": "E:\\Users\\amr7a\\Desktop\\ProgrammingAdviceCourse\\Course14\\SimpleStudentManagementSystemScreen\\Resources\\Images\\MaleStudent.jpg"
-  },
-  {
     "_ID": "ST-00008",
     "_Name": "Amal Ibrahim Ahmed Mohammed",
     "_Brithdate": "2005-08-26T00:00:00",
@@ -105,7 +77,7 @@
     "_Email": "amal.ibrahim.mohammed@gmail.com",
     "_PhoneNumber": "+967712345008",
     "_Address": "Taiz, Yemen",
-    "_Department": "Information Technology",
+    "_Department": "Computer Science",
     "_AcademicLevel": "First Level",
     "_EnrollmentDate": "2026-09-15T00:00:00",
     "_Status": "Active",
@@ -124,48 +96,6 @@
     "_EnrollmentDate": "2025-09-15T00:00:00",
     "_Status": "Graduated",
     "_PhotoLocation": "E:\\Users\\amr7a\\Desktop\\ProgrammingAdviceCourse\\Course14\\SimpleStudentManagementSystemScreen\\Resources\\Images\\MaleStudent.jpg"
-  },
-  {
-    "_ID": "ST-00010",
-    "_Name": "Hiba Abdullah Saleh Ahmed",
-    "_Brithdate": "2004-04-03T00:00:00",
-    "_Gender": "Female",
-    "_Email": "hiba.abdullah.ahmed@gmail.com",
-    "_PhoneNumber": "+967712345010",
-    "_Address": "Ibb, Yemen",
-    "_Department": "Electrical Engineering",
-    "_AcademicLevel": "Second Level",
-    "_EnrollmentDate": "2025-09-15T00:00:00",
-    "_Status": "Inactive",
-    "_PhotoLocation": "E:\\Users\\amr7a\\Desktop\\ProgrammingAdviceCourse\\Course14\\SimpleStudentManagementSystemScreen\\Resources\\Images\\FemaleStudent.jpg"
-  },
-  {
-    "_ID": "ST-00011",
-    "_Name": "Mohammed Naser Ahmed Ali",
-    "_Brithdate": "2003-06-22T00:00:00",
-    "_Gender": "Male",
-    "_Email": "mohammed.naser.ali@gmail.com",
-    "_PhoneNumber": "+967712345011",
-    "_Address": "Sanaa, Yemen",
-    "_Department": "Business Administration",
-    "_AcademicLevel": "Third Level",
-    "_EnrollmentDate": "2024-09-15T00:00:00",
-    "_Status": "Active",
-    "_PhotoLocation": "E:\\Users\\amr7a\\Desktop\\ProgrammingAdviceCourse\\Course14\\SimpleStudentManagementSystemScreen\\Resources\\Images\\MaleStudent.jpg"
-  },
-  {
-    "_ID": "ST-00012",
-    "_Name": "Rania Khalid Mohammed Hassan",
-    "_Brithdate": "2005-10-11T00:00:00",
-    "_Gender": "Female",
-    "_Email": "rania.khalid.hassan@gmail.com",
-    "_PhoneNumber": "+967712345012",
-    "_Address": "Taiz, Yemen",
-    "_Department": "Architecture",
-    "_AcademicLevel": "First Level",
-    "_EnrollmentDate": "2026-09-15T00:00:00",
-    "_Status": "Active",
-    "_PhotoLocation": "E:\\Users\\amr7a\\Desktop\\ProgrammingAdviceCourse\\Course14\\SimpleStudentManagementSystemScreen\\Resources\\Images\\FemaleStudent.jpg"
   },
   {
     "_ID": "ST-00013",
@@ -460,19 +390,5 @@
     "_EnrollmentDate": "2022-09-15T00:00:00",
     "_Status": "Active",
     "_PhotoLocation": "E:\\Users\\amr7a\\Desktop\\My Files\\Bm\\IMG_9566.JPG"
-  },
-  {
-    "_ID": "ST-00034",
-    "_Name": "Reem Abdullah Mohammed Al-Harazi",
-    "_Brithdate": "2000-01-01T00:00:00",
-    "_Gender": "Female",
-    "_Email": "reem.alharazi@gmail.com",
-    "_PhoneNumber": "+967771234567",
-    "_Address": "Taiz - Al-Hawban",
-    "_Department": "Information Technology",
-    "_AcademicLevel": "Third Level",
-    "_EnrollmentDate": "2023-09-15T00:00:00",
-    "_Status": "Active",
-    "_PhotoLocation": "E:\\Users\\amr7a\\Desktop\\ProgrammingAdviceCourse\\Course14\\SimpleStudentManagementSystemScreen\\Resources\\Images\\FemaleStudent.jpg"
   }
 ]

@@ -18,20 +18,21 @@ namespace SimpleStudentManagementSystemScreen
         private frmUpdateStudent frmUpdateStudent = new frmUpdateStudent();
         private frmMessageBox frmMessageBox = new frmMessageBox();
         private clsStudent student = new clsStudent();
+
+        private int SelectedIndex = 0;
         private bool IsStudentsListEmpty()
         {
             return lvwStudentsList.Items.Count == 0;
         }
-        private void LoadDefualtData()
+        private void DefualtSelectedRowInStudentList()
         {
             if(IsStudentsListEmpty())
             {
                 return;
             }
-
-            lvwStudentsList.Items[0].Selected = true;
-            lvwStudentsList.Items[0].Focused = true;
-            lvwStudentsList.Focus();
+            lvwStudentsList.Items[SelectedIndex].Selected = true;
+            //lvwStudentsList.Items[SelectedIndex].Focused = true;
+            //lvwStudentsList.Focus();
 
         }
         private void UpdateTotalStudents(uint TotalStudents) 
@@ -57,6 +58,7 @@ namespace SimpleStudentManagementSystemScreen
         }
         private void LoadStudentsIntoStudentsViewList()
         {
+            SetSelectedRowInList();
             lvwStudentsList.Items.Clear();
             List<clsStudent> students = student.GetAllStudents();
            
@@ -103,7 +105,7 @@ namespace SimpleStudentManagementSystemScreen
             btnViewFullDetials.Image = new Bitmap(EyeIcon_1_20x20, 20, 20);
 
             LoadStudentsIntoStudentsViewList();
-            LoadDefualtData();
+            DefualtSelectedRowInStudentList();
          
         }
         private void FoucsOnNewStudent()
@@ -118,7 +120,7 @@ namespace SimpleStudentManagementSystemScreen
             student = FrmAddNewStudent.ShowScreen();
             if (student.IsEmpty())
             {
-              LoadDefualtData();
+                DefualtSelectedRowInStudentList();
             }
             else
             {
@@ -180,7 +182,7 @@ namespace SimpleStudentManagementSystemScreen
 
         private void btnRefresh_Click(object sender, EventArgs e)
         {
-            LoadDefualtData();
+            DefualtSelectedRowInStudentList();
         }
 
         private bool IsThereSelectedSTudentsInList()
@@ -200,7 +202,7 @@ namespace SimpleStudentManagementSystemScreen
         {
             frmMessageBox.ShowScreen(student);
             LoadStudentsIntoStudentsViewList();
-            LoadDefualtData();
+            DefualtSelectedRowInStudentList();
         }
         private void cmsStudentItem_Opening(object sender, CancelEventArgs e)
         {
@@ -251,6 +253,7 @@ namespace SimpleStudentManagementSystemScreen
         }
         private void LoadStudentsByDepartment_AdemicLevel(bool AllDepartments, bool AllLevels)
         {
+            SetSelectedRowInList();
             lvwStudentsList.Items.Clear();
             List<clsStudent> students = student.GetAllStudents();
 
@@ -276,8 +279,24 @@ namespace SimpleStudentManagementSystemScreen
             UpdateShowedStudnts();
         }
 
+        private void SetSelectedRowInList()
+        {
+           if(IsStudentsListEmpty())
+            {
+                if (lvwStudentsList.SelectedIndices.Count == 0)
+                {
+                    SelectedIndex = 0;
+                }
+                else
+                {
+                    SelectedIndex = lvwStudentsList.SelectedIndices[0];
+                }
+            }
+           
+        }
         private void SearchByName()
         {
+            SetSelectedRowInList();
             lvwStudentsList.Items.Clear();
             List<clsStudent> students = student.GetAllStudents();
 
@@ -287,18 +306,24 @@ namespace SimpleStudentManagementSystemScreen
                     AddStudentDataIntoListViewItem(student);
             }
             UpdateShowedStudnts();
+            DefualtSelectedRowInStudentList();
         }
         private void txtNameFilter_TextChanged(object sender, EventArgs e)
         {
-            if(txtNameFilter.Text == txtNameFilter.Tag.ToString() || txtNameFilter.Text == "")
+            if (txtNameFilter.Text == txtNameFilter.Tag.ToString() || txtNameFilter.Text == "")
             {
-                LoadStudentsIntoStudentsViewList();
+                
             }
             else
+            {
                 SearchByName();
+
+            }  
+
         }
         private void SearchByStudentID()
         {
+            SetSelectedRowInList();
             lvwStudentsList.Items.Clear();
             List<clsStudent> students = student.GetAllStudents();
 
@@ -308,12 +333,12 @@ namespace SimpleStudentManagementSystemScreen
                     AddStudentDataIntoListViewItem(student);
             }
             UpdateShowedStudnts();
+            DefualtSelectedRowInStudentList();
         }
         private void txtStudentIDFilter_TextChanged(object sender, EventArgs e)
         {
             if (txtStudentIDFilter.Text == txtStudentIDFilter.Tag.ToString() || txtStudentIDFilter.Text == "")
-            {
-                LoadStudentsIntoStudentsViewList();
+            {  
             }
             else
                 SearchByStudentID();
@@ -335,6 +360,14 @@ namespace SimpleStudentManagementSystemScreen
             {
                 LoadStudentsIntoStudentsViewList();
             }
+            else if (IsAllDepartmentsOrNull)
+            {
+                LoadStudentsByDepartment_AdemicLevel(true, false);
+            }
+            else if (IsAllLevelsOrNull)
+            {
+                LoadStudentsByDepartment_AdemicLevel(false, true);
+            }
             else if (cmbDepartmentsFilter.SelectedItem.ToString().Trim() == "All Departments".Trim())
             {
                 LoadStudentsByDepartment_AdemicLevel(true, false);
@@ -347,6 +380,8 @@ namespace SimpleStudentManagementSystemScreen
             {
                 LoadStudentsByDepartment_AdemicLevel(false, false);
             }
+            DefualtSelectedRowInStudentList();
+
         }
 
         private void btnClear_Click(object sender, EventArgs e)
