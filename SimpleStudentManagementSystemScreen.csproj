@@ -136,9 +136,6 @@
     <None Include="Resources\Icons\RefreshIcon.png" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="Resources\Icons\EyeIcon.png" />
-  </ItemGroup>
-  <ItemGroup>
     <None Include="Resources\Icons\EyeIcon_1_20x20.png" />
   </ItemGroup>
   <ItemGroup>
