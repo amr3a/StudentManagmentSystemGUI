@@ -10,19 +10,25 @@ Simple Student Management System provides a straightforward way to manage studen
 
 The screenshots below illustrate the application's interface and demonstrate its main functionalities.
 1. Main Screen
-![SimpleStudentManagementSystemScreen_LaenRd9YnL](assets/SimpleStudentManagementSystemScreen_LaenRd9YnL.png)
+![Main Screen](https://github.com/user-attachments/assets/5dbcb56d-8e35-4020-88ae-d6983e595498)
 
 2. Add New Student Screen
-![jSU1AuOIsP](assets/jSU1AuOIsP.png)
+![Add New Student](https://github.com/user-attachments/assets/56b1d94a-604c-4414-8699-fa2408690070)
+
+![Add New Student Form](https://github.com/user-attachments/assets/e2f7e4b8-dd1d-424a-b7b1-2240505b1f58)
+
 
 1. View Full Details
-![TZBRBcR1SG](assets/TZBRBcR1SG.png)
+![View Student Details](https://github.com/user-attachments/assets/798b8737-e6e3-4033-83f4-605e000bfe3f)
+
 
 2. Edit Student Screen
-![ftOHrOVrYc](assets/ftOHrOVrYc.png)
+![Edit Student](https://github.com/user-attachments/assets/ebf9a2db-4b35-43e5-870b-20a7537e01dc)
+
 
 1. Delete Student 
-![8Sg8Gk5eL8](assets/8Sg8Gk5eL8.png)
+![Delete Student](https://github.com/user-attachments/assets/8c16a5af-f25e-46bb-a924-74ee699aa8e6)
+
 
 ---
 ## Project Structure
