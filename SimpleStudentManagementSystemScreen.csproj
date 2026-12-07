@@ -55,52 +55,52 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="clsStudent.cs" />
-    <Compile Include="frmMessageBox.cs">
+    <Compile Include="Classes\clsStudent.cs" />
+    <Compile Include="Forms\frmMessageBox.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="frmMessageBox.Designer.cs">
+    <Compile Include="Forms\frmMessageBox.Designer.cs">
       <DependentUpon>frmMessageBox.cs</DependentUpon>
     </Compile>
-    <Compile Include="frmUpdateStudent.cs">
+    <Compile Include="Forms\frmUpdateStudent.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="frmUpdateStudent.Designer.cs">
+    <Compile Include="Forms\frmUpdateStudent.Designer.cs">
       <DependentUpon>frmUpdateStudent.cs</DependentUpon>
     </Compile>
-    <Compile Include="frmViewStudentDetails.cs">
+    <Compile Include="Forms\frmViewStudentDetails.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="frmViewStudentDetails.Designer.cs">
+    <Compile Include="Forms\frmViewStudentDetails.Designer.cs">
       <DependentUpon>frmViewStudentDetails.cs</DependentUpon>
     </Compile>
-    <Compile Include="frmAddNewStudent.cs">
+    <Compile Include="Forms\frmAddNewStudent.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="frmAddNewStudent.Designer.cs">
+    <Compile Include="Forms\frmAddNewStudent.Designer.cs">
       <DependentUpon>frmAddNewStudent.cs</DependentUpon>
     </Compile>
-    <Compile Include="frmMainScreen.cs">
+    <Compile Include="Forms\frmMainScreen.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="frmMainScreen.Designer.cs">
+    <Compile Include="Forms\frmMainScreen.Designer.cs">
       <DependentUpon>frmMainScreen.cs</DependentUpon>
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
-    <EmbeddedResource Include="frmMessageBox.resx">
+    <EmbeddedResource Include="Forms\frmMessageBox.resx">
       <DependentUpon>frmMessageBox.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="frmUpdateStudent.resx">
+    <EmbeddedResource Include="Forms\frmUpdateStudent.resx">
       <DependentUpon>frmUpdateStudent.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="frmViewStudentDetails.resx">
+    <EmbeddedResource Include="Forms\frmViewStudentDetails.resx">
       <DependentUpon>frmViewStudentDetails.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="frmAddNewStudent.resx">
+    <EmbeddedResource Include="Forms\frmAddNewStudent.resx">
       <DependentUpon>frmAddNewStudent.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="frmMainScreen.resx">
+    <EmbeddedResource Include="Forms\frmMainScreen.resx">
       <DependentUpon>frmMainScreen.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
