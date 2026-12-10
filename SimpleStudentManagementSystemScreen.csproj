@@ -127,10 +127,6 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\Data\StudentsData.json" />
-    <None Include="Resources\Icons\icons8-plus-26.png" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\Icons\PlusIcon.png" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\Icons\RefreshIcon.png" />
