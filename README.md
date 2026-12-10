@@ -1,37 +1,58 @@
+
 # Simple Student Management System
-A Windows Forms application built with C# to manage student records through a simple and 
-user-friendly graphical interface.
+
+## Table of Contents
+
+- [Project Overview](#project-overview)
+- [Screenshots](#screenshots)
+- [Project Structure](#project-structure)
+- [Directory Description](#directory-description)
+- [Key Files Description](#key-files-description)
+- [Project Documentation](#project-documentation)
+- [How to Run](#how-to-run)
+- [About the Author](#about-the-author)
 
 ---
 
 ## Project Overview
 
-Simple Student Management System provides a straightforward way to manage student records through a desktop application. It implements the fundamental CRUD (Create, Read, Update, and Delete) operations, enabling users to add new students, browse their records in a ListView, view detailed information about individual students, update existing records, and delete them when needed. The application brings these operations together in a simple graphical interface, making student record management more organized and accessible.
+Simple Student Management System provides a straightforward way to manage student records through a desktop application. It implements the fundamental CRUD (Create, Read, Update, and Delete) operations, enabling users to add new students, browse their records in a ListView, view detailed information about individual students, update existing records, and delete them when needed.
 
-The screenshots below illustrate the application's interface and demonstrate its main functionalities.
-1. Main Screen
-![Main Screen](https://github.com/user-attachments/assets/5dbcb56d-8e35-4020-88ae-d6983e595498)
-
-2. Add New Student Screen
-![Add New Student](https://github.com/user-attachments/assets/56b1d94a-604c-4414-8699-fa2408690070)
-
-![Add New Student Form](https://github.com/user-attachments/assets/e2f7e4b8-dd1d-424a-b7b1-2240505b1f58)
-
-
-1. View Full Details
-![View Student Details](https://github.com/user-attachments/assets/798b8737-e6e3-4033-83f4-605e000bfe3f)
-
-
-2. Edit Student Screen
-![Edit Student](https://github.com/user-attachments/assets/ebf9a2db-4b35-43e5-870b-20a7537e01dc)
-
-
-1. Delete Student 
-![Delete Student](https://github.com/user-attachments/assets/8c16a5af-f25e-46bb-a924-74ee699aa8e6)
-
+The application brings these operations together in a simple graphical interface, making student record management more organized and accessible.
 
 ---
+
+## Screenshots
+
+<details>
+<summary>View Project Screenshots</summary>
+
+### 1. Main Student Screen
+
+![Main Student Screen](ProjectScreenshoots/MainStudent.png)
+
+### 2. Add New Student Screen
+
+![Add New Student Screen](ProjectScreenshoots/AddNewStudentScreen1.png)
+
+### 3. Update Student Screen
+
+![Update Student Screen](ProjectScreenshoots/UpdateScreen.png)
+
+### 4. View Student Details Screen
+
+![View Student Details Screen](ProjectScreenshoots/VeiwStudentDetails.png)
+
+### 5. Delete Student Screen
+
+![Delete Student Screen](ProjectScreenshoots/DeleteScreen.png)
+
+</details>
+
+---
+
 ## Project Structure
+
 ```text
 SimpleStudentManagementSystem/
 │
@@ -59,6 +80,7 @@ SimpleStudentManagementSystem/
 ├── Program.cs
 └── README.md
 ```
+
 ### Directory Description
 
 | Directory / File | Description |
@@ -75,3 +97,55 @@ SimpleStudentManagementSystem/
 | `Program.cs` | Contains the application entry point. |
 
 ---
+
+## Key Files Description
+
+### Classes
+
+- **clsStudent.cs:** Defines the Student class and its properties, representing student records in the application.
+
+### Forms
+
+- **frmMainScreen.cs:** Manages the main application interface and provides access to student management operations.
+- **frmAddNewStudent.cs:** Handles adding new student records.
+- **frmUpdateStudent.cs:** Handles updating existing student information.
+- **frmViewStudentDetails.cs:** Displays detailed information about a selected student.
+- **frmMessageBox.cs:** Provides custom message dialogs for displaying notifications and confirmation messages.
+
+### Resources
+
+- **StudentsData.json:** Stores student records in JSON format.
+
+---
+
+## Project Documentation
+
+Additional documentation covering the project's design, structure, and implementation is maintained in Notion.
+
+---
+
+## How to Run
+
+1. Open **Visual Studio 2022**.
+
+2. Select **Clone a repository** from the start window.
+
+3. Enter the repository URL:
+
+   `https://github.com/amr3a/StudentManagmentSystemGUI.git`
+
+4. Choose a local folder and click **Clone**.
+
+5. Open the solution file in Visual Studio.
+
+6. Select **Build → Build Solution**.
+
+7. Press **F5** to run the application.
+
+---
+
+## About the Author
+
+**Developed By:** amr3a
+
+This project was developed using C# and Windows Forms as part of my learning journey in software engineering and desktop application development.
